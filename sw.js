@@ -1,4 +1,4 @@
-const CACHE_NAME = "geofauna-v6";
+const CACHE_NAME = "geofauna-v9";
 const CORE_ASSETS = [
   "/",
   "/index.html",
@@ -14,7 +14,7 @@ const CORE_ASSETS = [
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
-    caches.open("geofauna-v8").then((cache) => cache.addAll(CORE_ASSETS))
+    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS))
   );
   self.skipWaiting();
 });
@@ -30,6 +30,9 @@ self.addEventListener("activate", (e) => {
 
 self.addEventListener("fetch", (e) => {
   if (e.request.method !== "GET") return;
+  const url = new URL(e.request.url);
+  if (url.origin !== self.location.origin) return;
+
   e.respondWith(
     caches.match(e.request).then((cached) => {
       const networked = fetch(e.request)
@@ -40,7 +43,7 @@ self.addEventListener("fetch", (e) => {
           }
           return res;
         })
-        .catch(() => cached);
+        .catch(() => cached || Response.error());
       return cached || networked;
     })
   );
