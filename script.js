@@ -18,7 +18,13 @@ let selectedType = "all";
 
 async function init() {
   const res = await fetch("/data/countries.json");
-  countries = await res.json();
+  const rawCountries = await res.json();
+countries = Array.isArray(rawCountries)
+  ? rawCountries
+  : Array.isArray(rawCountries.countries)
+    ? rawCountries.countries
+    : Object.entries(rawCountries).map(([id, val]) => ({ id, ...val }));
+
   if (countries.length && !countries.some((c) => c.id === currentCountry)) {
     currentCountry = countries[0].id;
   }
