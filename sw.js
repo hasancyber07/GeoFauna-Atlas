@@ -14,7 +14,7 @@ const CORE_ASSETS = [
 
 self.addEventListener("install", (e) => {
   e.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => cache.addAll(CORE_ASSETS))
+    caches.open("geofauna-v8").then((cache) => cache.addAll(CORE_ASSETS))
   );
   self.skipWaiting();
 });
