@@ -96,7 +96,7 @@ function renderQuiz() {
        <button type="button" data-action="next">${last ? t.finish : t.next}</button>`;
 
   box.innerHTML = `${sound}<div class="sim ${effect}">${hud}
-    <div class="scene" style="background-image:url('${image}')"><p>${s.text}</p></div>
+    <div class="scene"><img src="${image}" alt=""><p>${s.text}</p></div>
     ${body}
     <p class="credit"><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(scene.file)}" target="_blank" rel="noopener">Wikimedia Commons</a></p>
   </div>`;
