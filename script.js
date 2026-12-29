@@ -181,3 +181,6 @@ async function init() {
 }
 
 window.addEventListener("DOMContentLoaded", init);
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("/sw.js");
+}
