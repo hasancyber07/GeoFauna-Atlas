@@ -58,14 +58,19 @@ function renderControls() {
     `<button type="button" data-region="${esc(r)}" class="${r === region ? "active" : ""}">${esc(t[r])}</button>`).join("");
   const dangerBtns = ["all", "harmless", "venomous", "deadly"].map(d =>
     `<button type="button" data-danger="${esc(d)}" class="${d === dangerFilter ? "active" : ""}">${esc(t[d])}</button>`).join("");
+  const mapHtml = typeof window.renderCountryMap === "function"
+    ? window.renderCountryMap(countryId, region, t, lang)
+    : "";
 
   $("filters").innerHTML = `
+    ${mapHtml}
     <div class="filter-row">${regBtns}</div>
     <div class="filter-row">
       ${dangerBtns}
       <input type="search" id="speciesSearch" class="search-input" value="${esc(searchQuery)}" placeholder="${esc(placeholder)}">
     </div>`;
 }
+
 function renderCards() {
   const t = data.ui[lang];
   const q = searchQuery.trim().toLowerCase();
@@ -289,6 +294,30 @@ async function init() {
       renderCards();
     }
   });
+    $("filters").addEventListener("click", e => {
+    const mapZone = e.target.closest("[data-map-region]");
+    if (mapZone) {
+      const target = mapZone.dataset.mapRegion;
+      region = (region === target) ? "all" : target;
+      renderControls();
+      renderCards();
+      return;
+    }
+    const regBtn = e.target.closest("[data-region]");
+    if (regBtn) {
+      region = regBtn.dataset.region;
+      renderControls();
+      renderCards();
+      return;
+    }
+    const dangerBtn = e.target.closest("[data-danger]");
+    if (dangerBtn) {
+      dangerFilter = dangerBtn.dataset.danger;
+      renderControls();
+      renderCards();
+    }
+  });
+
 
   $("grid").addEventListener("click", e => {
     const card = e.target.closest("[data-index]");

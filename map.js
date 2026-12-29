@@ -1,0 +1,84 @@
+const COUNTRY_MAPS = {
+  azerbaijan: {
+    viewBox: "0 0 520 340",
+    zones: [
+      {
+        id: "caucasus",
+        d: "M 55,65 Q 190,25 345,75 L 330,130 Q 185,95 65,125 Z",
+        lx: 195, ly: 82
+      },
+      {
+        id: "steppe",
+        d: "M 65,125 Q 185,95 330,130 L 345,225 Q 200,240 85,195 Z",
+        lx: 205, ly: 175
+      },
+      {
+        id: "caspian",
+        d: "M 345,75 Q 435,90 455,185 Q 445,275 375,310 L 335,285 Q 365,205 330,130 Z",
+        lx: 400, ly: 195
+      },
+      {
+        id: "talysh",
+        d: "M 265,235 L 345,225 L 375,310 Q 315,325 265,295 Z",
+        lx: 318, ly: 278
+      }
+    ]
+  },
+  australia: {
+    viewBox: "0 0 520 360",
+    zones: [
+      {
+        id: "tropical",
+        d: "M 135,55 Q 260,30 375,65 L 365,130 Q 255,105 125,120 Z",
+        lx: 255, ly: 85
+      },
+      {
+        id: "outback",
+        d: "M 105,120 Q 255,105 365,130 L 360,245 Q 230,255 100,235 Z",
+        lx: 235, ly: 185
+      },
+      {
+        id: "victoria",
+        d: "M 275,245 L 405,235 L 390,305 Q 320,315 275,285 Z",
+        lx: 340, ly: 275
+      },
+      {
+        id: "coast",
+        d: "M 75,110 L 105,120 L 100,235 L 275,245 L 275,285 Q 150,295 65,250 Z M 375,65 L 435,145 L 415,255 L 365,245 L 365,130 Z",
+        lx: 135, ly: 268
+      }
+    ]
+  }
+};
+
+window.renderCountryMap = function (countryId, activeRegion, ui, lang) {
+  const cfg = COUNTRY_MAPS[countryId];
+  if (!cfg) return "";
+
+  const hint = lang === "az"
+    ? "🗺️ Bölgəyə klikləyərək canlıları süzün (yenidən kliklədikdə hamısı açılır)"
+    : "🗺️ Click a region to filter wildlife (click again to reset)";
+
+  const paths = cfg.zones.map((z) => {
+    const isActive = activeRegion === z.id;
+    const label = ui[z.id] || z.id;
+    return `
+      <g class="map-zone ${isActive ? "active" : ""}" data-map-region="${z.id}" role="button" tabindex="0">
+        <path d="${z.d}"></path>
+        <text x="${z.lx}" y="${z.ly}">${label}</text>
+      </g>
+    `;
+  }).join("");
+
+  return `
+    <div class="map-card">
+      <div class="map-head">
+        <span>${hint}</span>
+        ${activeRegion !== "all" ? `<button type="button" class="copy-btn" data-map-region="all">${ui.all}</button>` : ""}
+      </div>
+      <svg class="region-map" viewBox="${cfg.viewBox}" role="img" aria-label="Interactive region map">
+        ${paths}
+      </svg>
+    </div>
+  `;
+};
