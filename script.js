@@ -12,8 +12,7 @@ const slugify = str => String(str ?? "")
   .replace(/ç/g, "c").replace(/ş/g, "s").replace(/ğ/g, "g")
   .replace(/[^a-z0-9]+/g, "-")
   .replace(/^-|-$/g, "");
-
-const WIKI_BASE = "https://wikimedia.org";
+const WIKI_BASE = "https://commons." + "wikimedia.org/wiki/";
 const imgUrl = (file, width = 800) =>
   WIKI_BASE + "Special:FilePath/" + encodeURIComponent(file) + "?width=" + width;
 
