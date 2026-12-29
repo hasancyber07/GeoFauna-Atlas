@@ -1,186 +1,128 @@
-const escSim = (str) => String(str ?? "")
-  .replace(/&/g, "&amp;")
-  .replace(/</g, "&lt;")
-  .replace(/>/g, "&gt;")
-  .replace(/"/g, "&quot;")
-  .replace(/'/g, "&#39;");
+let simData = null;
+let sim = newSim("intro");
+let timerId, audio;
+let soundOn = true;
 
-window.renderSimulator = function (container, data, lang, wikiUrl) {
-  if (!data.sim) {
-    container.innerHTML = "";
+function newSim(screen) {
+  return { screen, index: 0, hp: 100, time: 12, picked: null, good: 0, fx: false };
+}
+
+function beep(freq, length = 0.1, delay = 0, type = "sine") {
+  if (!soundOn || !audio) return;
+  const osc = audio.createOscillator();
+  const gain = audio.createGain();
+  const start = audio.currentTime + delay;
+  osc.type = type;
+  osc.frequency.value = freq;
+  gain.gain.setValueAtTime(0.15, start);
+  gain.gain.exponentialRampToValueAtTime(0.001, start + length);
+  osc.connect(gain).connect(audio.destination);
+  osc.start(start);
+  osc.stop(start + length);
+}
+
+function startScene() {
+  Object.assign(sim, { screen: "play", time: 12, picked: null });
+  clearInterval(timerId);
+  timerId = setInterval(tick, 1000);
+  renderQuiz();
+}
+
+function tick() {
+  if (sim.screen !== "play" || location.hash !== "#quiz") return;
+  sim.time--;
+  if (sim.time <= 0) return choose(-1);
+  if (sim.time <= 5) {
+    beep(70, 0.15);
+    beep(60, 0.15, 0.2);
+    beep(900, 0.04, 0.5, "square");
+  }
+  document.getElementById("simTime").textContent = sim.time;
+}
+
+function choose(option) {
+  clearInterval(timerId);
+  const scene = simData.scenes[sim.index];
+  const ok = option === scene.answer;
+  Object.assign(sim, { screen: "result", picked: option, fx: true });
+  if (ok) {
+    sim.good++;
+    beep(520, 0.15);
+    beep(780, 0.25, 0.15);
+  } else {
+    sim.hp = Math.max(0, sim.hp - 40);
+    beep(140, 0.5, 0, "sawtooth");
+  }
+  renderQuiz();
+}
+
+// script.js-dəki eyniadlı funksiyanı əvəz edir
+function renderQuiz() {
+  if (!simData) return;
+  const t = simData.ui[lang];
+  const box = document.getElementById("quizBox");
+  document.querySelectorAll('[data-i18n="tabQuiz"]').forEach(el => { el.textContent = t.title; });
+  const sound = `<button type="button" class="mute" data-action="sound">${soundOn ? t.soundOff : t.soundOn}</button>`;
+
+  if (sim.screen === "intro") {
+    box.innerHTML = `${sound}<p>${t.intro}</p><button type="button" data-action="start">${t.start}</button>`;
     return;
   }
 
-  const u = data.sim.ui[lang];
-  const scenes = data.sim.scenes;
-  let step = -1;
-  let hp = 100;
-  let pulse = 75;
-  let timeLeft = 12;
-  let timer = null;
-  let sound = true;
-  let audioCtx = null;
+  const danger = sim.screen === "play";
+  const hud = `<div class="hud">
+    <span>❤️ ${t.hp}: ${sim.hp}%</span>
+    <span>💓 ${t.pulse}: ${danger ? 140 : 75} BPM</span>
+    ${danger ? `<span>⏱ ${t.time}: <b id="simTime">${sim.time}</b></span>` : ""}
+  </div>`;
 
-  function beep(freq, dur) {
-    if (!sound) return;
-    try {
-      audioCtx = audioCtx || new (window.AudioContext || window.webkitAudioContext)();
-      const osc = audioCtx.createOscillator();
-      const gain = audioCtx.createGain();
-      osc.frequency.value = freq;
-      gain.gain.value = 0.08;
-      osc.connect(gain);
-      gain.connect(audioCtx.destination);
-      osc.start();
-      osc.stop(audioCtx.currentTime + dur);
-    } catch (_) {}
+  if (sim.screen === "end") {
+    const title = sim.hp === 0 ? t.dead : t.ranks[Math.max(0, sim.good - 1)];
+    box.innerHTML = `${sound}${hud}<h2>${title}</h2><button type="button" data-action="start">${t.again}</button>`;
+    return;
   }
 
-  function clearTick() {
-    if (timer) {
-      clearInterval(timer);
-      timer = null;
+  const scene = simData.scenes[sim.index];
+  const s = scene[lang];
+  const ok = sim.picked === scene.answer;
+  const effect = sim.fx ? (ok ? "safe" : "hit") : "";
+  sim.fx = false;
+  const image = `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(scene.file)}?width=1200`;
+  const last = sim.hp === 0 || sim.index === simData.scenes.length - 1;
+
+  const body = danger
+    ? s.options.map((o, i) => `<button type="button" data-option="${i}">${o[0]}</button>`).join("")
+    : `<div class="feedback">${sim.picked < 0 ? `${t.frozen} ` : ""}${sim.picked < 0 ? "" : s.options[sim.picked][1]}</div>
+       <button type="button" data-action="next">${last ? t.finish : t.next}</button>`;
+
+  box.innerHTML = `${sound}<div class="sim ${effect}">${hud}
+    <div class="scene" style="background-image:url('${image}')"><p>${s.text}</p></div>
+    ${body}
+    <p class="credit"><a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(scene.file)}" target="_blank" rel="noopener">Wikimedia Commons</a></p>
+  </div>`;
+}
+
+// script.js-dəki klik funksiyasını əvəz edir
+function handleQuiz(e) {
+  const btn = e.target.closest("button");
+  if (!btn || !simData) return;
+  audio = audio || new AudioContext();
+  audio.resume();
+  const { action, option } = btn.dataset;
+
+  if (option !== undefined) return choose(Number(option));
+  if (action === "sound") soundOn = !soundOn;
+  if (action === "start") {
+    sim = newSim("play");
+    return startScene();
+  }
+  if (action === "next") {
+    if (sim.hp === 0 || sim.index === simData.scenes.length - 1) sim.screen = "end";
+    else {
+      sim.index++;
+      return startScene();
     }
   }
+  renderQuiz();
+}
 
-  function renderStart() {
-    clearTick();
-    container.innerHTML = `
-      <div class="sim-box">
-        <h2>${escSim(u.title)}</h2>
-        <p>${escSim(u.intro)}</p>
-        <button class="sim-btn" id="sim-start-btn">${escSim(u.start)}</button>
-      </div>
-    `;
-    container.querySelector("#sim-start-btn").onclick = () => {
-      step = 0;
-      hp = 100;
-      pulse = 80;
-      renderScene();
-    };
-  }
-
-  function renderScene() {
-    clearTick();
-    const raw = scenes[step];
-    const s = raw[lang];
-    const imgUrl = wikiUrl(raw.file, 1000);
-    timeLeft = 12;
-
-    container.innerHTML = `
-      <div class="sim-box">
-        <div class="sim-hud">
-          <span>❤️ ${escSim(u.hp)}: <strong id="sim-hp">${hp}%</strong></span>
-          <span>💓 ${escSim(u.pulse)}: <strong id="sim-pulse">${pulse} BPM</strong></span>
-          <span>⏱️ ${escSim(u.time)}: <strong id="sim-time">${timeLeft}s</strong></span>
-          <button class="sim-opt" id="sim-sound">${escSim(sound ? u.soundOff : u.soundOn)}</button>
-        </div>
-        <div class="scene">
-          <img src="${escSim(imgUrl)}" alt="">
-          <p>${escSim(s.text)}</p>
-        </div>
-        <div class="sim-options">
-          ${s.options.map((opt, idx) => `<button class="sim-opt" data-idx="${idx}">${escSim(opt[0])}</button>`).join("")}
-        </div>
-        <div id="sim-fb"></div>
-      </div>
-    `;
-
-    container.querySelector("#sim-sound").onclick = (e) => {
-      sound = !sound;
-      e.target.textContent = sound ? u.soundOff : u.soundOn;
-    };
-
-    const optBtns = container.querySelectorAll(".sim-options .sim-opt");
-    optBtns.forEach((btn) => {
-      btn.onclick = () => handleAnswer(Number(btn.dataset.idx));
-    });
-
-    timer = setInterval(() => {
-      timeLeft -= 1;
-      pulse += 5;
-      const timeEl = container.querySelector("#sim-time");
-      const pulseEl = container.querySelector("#sim-pulse");
-      if (timeEl) timeEl.textContent = `${timeLeft}s`;
-      if (pulseEl) pulseEl.textContent = `${pulse} BPM`;
-      beep(timeLeft <= 4 ? 880 : 520, 0.08);
-
-      if (timeLeft <= 0) {
-        handleAnswer(-1);
-      }
-    }, 1000);
-  }
-
-  function handleAnswer(pick) {
-    clearTick();
-    const raw = scenes[step];
-    const s = raw[lang];
-    const isCorrect = pick === raw.answer;
-    const optBtns = container.querySelectorAll(".sim-options .sim-opt");
-
-    optBtns.forEach((btn, idx) => {
-      btn.disabled = true;
-      if (idx === raw.answer) btn.classList.add("ok");
-      else if (idx === pick) btn.classList.add("bad");
-    });
-
-    let feedbackText = "";
-    if (pick === -1) {
-      hp = Math.max(0, hp - 40);
-      pulse = Math.min(185, pulse + 25);
-      feedbackText = u.frozen;
-      beep(200, 0.3);
-    } else if (isCorrect) {
-      pulse = Math.max(85, pulse - 10);
-      feedbackText = s.options[pick][1];
-      beep(660, 0.15);
-    } else {
-      hp = Math.max(0, hp - 45);
-      pulse = Math.min(190, pulse + 30);
-      feedbackText = s.options[pick][1];
-      beep(220, 0.25);
-    }
-
-    const hpEl = container.querySelector("#sim-hp");
-    const pulseEl = container.querySelector("#sim-pulse");
-    if (hpEl) hpEl.textContent = `${hp}%`;
-    if (pulseEl) pulseEl.textContent = `${pulse} BPM`;
-
-    const isLast = step >= scenes.length - 1 || hp <= 0;
-    const btnLabel = hp <= 0 ? u.finish : (isLast ? u.finish : u.next);
-
-    const fbBox = container.querySelector("#sim-fb");
-    fbBox.innerHTML = `
-      <div class="sim-feedback">${escSim(feedbackText)}</div>
-      <button class="sim-btn" id="sim-next">${escSim(btnLabel)}</button>
-    `;
-
-    fbBox.querySelector("#sim-next").onclick = () => {
-      if (hp <= 0 || step >= scenes.length - 1) {
-        renderEnd();
-      } else {
-        step += 1;
-        renderScene();
-      }
-    };
-  }
-
-  function renderEnd() {
-    clearTick();
-    let summary = u.dead;
-    if (hp > 0) {
-      const rankIdx = hp >= 90 ? 2 : hp >= 50 ? 1 : 0;
-      summary = `${u.ranks[rankIdx]} (${u.hp}: ${hp}%)`;
-    }
-    container.innerHTML = `
-      <div class="sim-box">
-        <h2>${escSim(u.title)}</h2>
-        <p>${escSim(summary)}</p>
-        <button class="sim-btn" id="sim-again">${escSim(u.again)}</button>
-      </div>
-    `;
-    container.querySelector("#sim-again").onclick = renderStart;
-  }
-
-  renderStart();
-};
