@@ -8,6 +8,7 @@ const esc = (str) => String(str ?? "")
 const wikiUrl = (file, width = 1000) =>
   `https://wikimedia.org{encodeURIComponent(file)}?width=${width}`;
 
+
 let countries = [];
 let currentCountry = "australia";
 let currentLang = "az";
