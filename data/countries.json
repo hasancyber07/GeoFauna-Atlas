@@ -1,0 +1,10 @@
+{
+  "countries": [
+    { "id": "australia", "flagUrl": "https://flagcdn.com/au.svg", "az": { "name": "Avstraliya" }, "en": { "name": "Australia" } },
+    { "id": "azerbaijan", "flagUrl": "https://flagcdn.com/az.svg", "az": { "name": "Azərbaycan" }, "en": { "name": "Azerbaijan" } }
+  ],
+  "ui": {
+    "az": { "tabProfile": "Ölkə Profili", "tabAtlas": "Flora və Fauna", "tabQuiz": "Simulyator", "tabArrival": "Ölkəyə Giriş", "all": "Hamısı", "fauna": "Fauna", "flora": "Flora", "harmless": "Zərərsiz", "venomous": "Zəhərli", "deadly": "Çox təhlükəli", "latin": "Elmi adı", "size": "Ölçüsü", "diet": "Qidalanması", "areas": "Yaşadığı ərazilər", "safety": "Təhlükəsizlik tövsiyəsi", "photo": "Foto", "noPhoto": "Şəkil əlavə edin", "empty": "Məlumat yoxdur.", "compare": "İnsanla ölçü müqayisəsi", "human": "İnsan", "aid": "Təhlükə Anında Nə Etməli?", "flag": "Bayraq", "done": "Tamamlandı" },
+    "en": { "tabProfile": "Country Profile", "tabAtlas": "Flora and Fauna", "tabQuiz": "Simulator", "tabArrival": "Arrival Guide", "all": "All", "fauna": "Fauna", "flora": "Flora", "harmless": "Harmless", "venomous": "Venomous", "deadly": "Very dangerous", "latin": "Scientific name", "size": "Size", "diet": "Diet", "areas": "Where it lives", "safety": "Safety advice", "photo": "Photo", "noPhoto": "Add a photo", "empty": "No entries.", "compare": "Size compared with a human", "human": "Human", "aid": "First Aid & Safety", "flag": "Flag", "done": "Completed" }
+  }
+}

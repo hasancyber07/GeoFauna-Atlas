@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GeoFauna Atlas</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;600&family=Noto+Serif:wght@700&display=swap">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="sim.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="logo" href="#profile">GeoFauna Atlas</a>
+    <div id="countries" class="countries"></div>
+    <nav class="tabs">
+      <a href="#profile" data-view="profile" data-i18n="tabProfile"></a>
+      <a href="#atlas" data-view="atlas" data-i18n="tabAtlas"></a>
+      <a href="#quiz" data-view="quiz" data-i18n="tabQuiz"></a>
+      <a href="#arrival" data-view="arrival" data-i18n="tabArrival"></a>
+    </nav>
+    <button id="langBtn" type="button">AZ / EN</button>
+  </header>
+
+  <main>
+    <section id="profile" class="view">
+      <div class="hero">
+        <img id="heroImg" alt="">
+        <div><h1><img class="flag" alt=""><span data-i18n="title"></span></h1><p data-i18n="intro"></p></div>
+      </div>
+      <p class="credit" id="heroCredit"></p>
+      <div id="stats" class="stats"></div>
+      <div id="sections" class="sections"></div>
+      <a class="cta" href="#atlas" data-i18n="cta"></a>
+    </section>
+
+    <section id="atlas" class="view" hidden>
+      <h1 data-i18n="tabAtlas"></h1>
+      <div id="filters" class="filters"></div>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="quiz" class="view" hidden>
+      <h1 data-i18n="tabQuiz"></h1>
+      <div id="quizBox" class="quiz" aria-live="polite"></div>
+    </section>
+
+    <section id="arrival" class="view" hidden>
+      <h1 data-i18n="tabArrival"></h1>
+      <div id="arrivalBox"></div>
+    </section>
+  </main>
+
+  <dialog id="modal">
+    <button type="button" id="closeBtn">✕</button>
+    <div id="modalBody"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+  <script src="sim.js"></script>
+</body>
+</html>

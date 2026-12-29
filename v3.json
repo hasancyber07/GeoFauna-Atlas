@@ -1,0 +1,47 @@
+{
+  "ui": {
+    "az": { "tabQuiz": "Sağqalma Testi", "compare": "İnsanla ölçü müqayisəsi", "human": "İnsan", "aid": "Təhlükə Anında Nə Etməli?", "question": "Sual", "correct": "Düzgündür!", "incorrect": "Səhvdir.", "next": "Növbəti", "result": "Nəticəni gör", "again": "Yenidən başla" },
+    "en": { "tabQuiz": "Survival Quiz", "compare": "Size compared with a human", "human": "Human", "aid": "First Aid & Safety", "question": "Question", "correct": "Correct!", "incorrect": "Not quite.", "next": "Next", "result": "See result", "again": "Start again" }
+  },
+  "extra": {
+    "Osphranter rufus": { "heightOrLengthCm": 180, "firstAid": {
+      "az": "Üzünüzü ona tərəf saxlayaraq yavaşca geri çəkilin və alçaq durun. Yıxılsanız, büzüşüb başınızı qoruyun. Dərin yara olarsa, qanaxmanı sıxın və 000-a zəng edin.",
+      "en": "Back away slowly while facing it and keep low. If knocked down, curl up and protect your head. For deep wounds, apply pressure and call 000." } },
+    "Phascolarctos cinereus": { "heightOrLengthCm": 75, "firstAid": {
+      "az": "Dişləsə və ya cırmaqlasa, yaranı sabunlu su ilə yaxşıca yuyun. Həkimə müraciət edin və tetanus peyvəndinizi yoxlayın.",
+      "en": "If bitten or scratched, wash the wound well with soap and water. See a doctor and check your tetanus vaccination." } },
+    "Crocodylus porosus": { "heightOrLengthCm": 600, "firstAid": {
+      "az": "Dərhal sudan və sahildən uzaqlaşın. Hücum olarsa, gözlərinə zərbə vuraraq müqavimət göstərin. Qanaxmanı güclü sıxın və 000-a zəng edin.",
+      "en": "Get away from the water and bank at once. If attacked, fight back and strike the eyes. Apply firm pressure to bleeding and call 000." } },
+    "Dacelo novaeguineae": { "heightOrLengthCm": 43, "firstAid": {
+      "az": "Dimdiyi ilə yaralasa, yeri sabunlu su ilə yuyun. Yara dərindirsə və ya iltihablanarsa, həkimə müraciət edin.",
+      "en": "If its beak breaks the skin, wash with soap and water. See a doctor if the wound is deep or becomes infected." } },
+    "Eucalyptus regnans": { "heightOrLengthCm": 10000, "firstAid": {
+      "az": "Evkalipt yağı udularsa, qusdurmayın və Zəhərlənmə Məlumat Mərkəzinə (13 11 26) zəng edin. Yuxululuq və ya nəfəs çətinliyi olarsa, 000-a zəng edin.",
+      "en": "If eucalyptus oil is swallowed, do not induce vomiting; call the Poisons Information Centre on 13 11 26. Call 000 for drowsiness or breathing trouble." } },
+    "Hapalochlaena lunulata": { "heightOrLengthCm": 12, "firstAid": {
+      "az": "Dərhal 000-a zəng edin və sıxıcı immobilizasiya sarğısı qoyun. Zərərçəkəni tək buraxmayın; nəfəsi dayanarsa, kömək gələnə qədər süni tənəffüs verin.",
+      "en": "Call 000 and apply a pressure immobilisation bandage. Stay with the person; if breathing stops, give rescue breaths until help arrives." } }
+  },
+  "quiz": [
+    { "answer": 1,
+      "az": { "q": "Viktoriya meşəsində iri erkək kenquru sinəsini qabardıb sizə tərəf gəlir. Nə edirsiniz?", "options": ["Qışqırıb üstünə gedirəm", "Alçaq durub yavaşca geri çəkilirəm", "Arxamı çevirib qaçıram"], "why": "Geri çəkilmək və alçaq durmaq ona meydan oxumadığınızı göstərir. Qarşıdurma hücuma səbəb ola bilər, qaçmaqda isə o sizdən sürətlidir." },
+      "en": { "q": "In a Victorian forest, a large male kangaroo puffs out its chest and approaches you. What do you do?", "options": ["Shout and move towards it", "Keep low and back away slowly", "Turn and run"], "why": "Backing away and keeping low shows you are no challenge. Confronting it can trigger an attack, and it is faster than you." } },
+    { "answer": 2,
+      "az": { "q": "Çimərlikdə kiçik, mavi halqalı səkkizayaq gördünüz. Nə edirsiniz?", "options": ["Şəkil üçün əlimə alıram", "Çubuqla suya atıram", "Toxunmuram və başqalarını xəbərdar edirəm"], "why": "Mavi halqalar xəbərdarlıq siqnalıdır. Dişləməsi ağrısız ola bilər, amma iflicə səbəb olur." },
+      "en": { "q": "You see a small octopus with blue rings at the beach. What do you do?", "options": ["Pick it up for a photo", "Flick it into the water with a stick", "Leave it alone and warn others"], "why": "The blue rings are a warning. Its bite may be painless but can cause paralysis." } },
+    { "answer": 0,
+      "az": { "q": "Şimalda isti gündür, çay sakit görünür, amma timsah xəbərdarlıq lövhəsi var. Nə edirsiniz?", "options": ["Suya girmirəm və kənardan uzaq dururam", "Yalnız dayaz yerdə çimirəm", "Ətrafa baxıb tez üzürəm"], "why": "Timsahlar bulanıq və dayaz suda görünmədən gözləyə bilir." },
+      "en": { "q": "It is hot up north and the river looks calm, but there is a crocodile warning sign. What do you do?", "options": ["Stay out and well back from the edge", "Bathe only in the shallows", "Look around and swim quickly"], "why": "Crocodiles can wait unseen in murky, shallow water." } },
+    { "answer": 1,
+      "az": { "q": "Gəzinti zamanı dostunuzu ilan sancdı. İlk addım nədir?", "options": ["Yaranı kəsib zəhəri sorursunuz", "000-a zəng edib sarğı qoyur və onu hərəkətsiz saxlayırsınız", "Yaranı yuyub maşına qədər yeridirsiniz"], "why": "Sıxıcı immobilizasiya sarğısı və hərəkətsizlik zəhərin yayılmasını ləngidir. Kəsmək, sormaq və yeritmək zərərlidir." },
+      "en": { "q": "A snake bites your friend on a hike. What is the first step?", "options": ["Cut the wound and suck out venom", "Call 000, bandage firmly and keep them still", "Wash it and walk them to the car"], "why": "A pressure immobilisation bandage and stillness slow the spread of venom. Cutting, sucking and walking cause harm." } },
+    { "answer": 2,
+      "az": { "q": "Okeanda güclü geri axın sizi sahildən uzaqlaşdırır. Nə edirsiniz?", "options": ["Birbaşa sahilə var gücümlə üzürəm", "Suyun altına dalıram", "Sakit qalıb suyun üzündə dururam və əl qaldırıb kömək istəyirəm"], "why": "Axına qarşı üzmək tez yorur. Üzün, gücünüzü qoruyun və kömək çağırın; mümkün olsa, axından yana üzün." },
+      "en": { "q": "A strong rip current is pulling you away from shore. What do you do?", "options": ["Swim straight to shore as hard as you can", "Dive under the water", "Stay calm, float and raise an arm for help"], "why": "Fighting the current exhausts you. Float, save energy and signal; if you can, swim sideways out of the rip." } }
+  ],
+  "ranks": {
+    "az": ["Şəhərdən Çıxmasan Yaxşıdır", "Diqqətli Turist", "Əsl Avstraliya Bələdçisi"],
+    "en": ["Better Stay in the City", "Careful Tourist", "True Australia Guide"]
+  }
+}

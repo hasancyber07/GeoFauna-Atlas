@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<meta charset="UTF-8">
+<p id="msg">...</p>
+<script>
+const arrival = {
+  airport: "Melbourne Airport (Tullamarine), MEL",
+  az: [
+    ["0–20 dəq", "Sərhəd və bio-təhlükəsizlik", ["Pasport nəzarətindən keçin", "Gəliş bəyannaməsini doldurun (kağız kart və ya uyğun reyslərdə rəqəmsal ATD)", "Qida, bitki, heyvan məhsulu və dərmanları bəyan edin; şübhə varsa, bəyan edin"]],
+    ["20–30 dəq", "SİM/eSIM və nəqliyyat", ["SİM və ya eSIM aktivləşdirin", "Ödəniş üçün bank kartı/telefon, yaxud Myki hazırlayın (SkyBus ayrıca biletlidir)"]],
+    ["30–60 dəq", "Şəhər mərkəzinə", ["SkyBus ilə Southern Cross stansiyasına gedin", "Free Tram Zone daxilində tramvay pulsuzdur, kartı toxundurmayın"]],
+    ["İlk gün", "Qızıl qaydalar", ["Təcili yardım: 000", "Hərəkət sol tərəflədir, yolu keçərkən əvvəl sağa baxın", "Günəşdən qorunun, yalnız bayraqlar arasında çimin"]]
+  ],
+  en: [
+    ["0–20 min", "Border and biosecurity", ["Clear passport control", "Complete your arrival declaration (paper card, or digital ATD on eligible flights)", "Declare food, plant and animal products and medicines; if in doubt, declare"]],
+    ["20–30 min", "SIM/eSIM and transport", ["Activate a SIM or eSIM", "Have a bank card/phone or a myki ready for public transport (SkyBus needs its own ticket)"]],
+    ["30–60 min", "To the city", ["Take SkyBus to Southern Cross station", "Trams are free inside the Free Tram Zone; do not tap"]],
+    ["Day one", "Golden rules", ["Emergency number: 000", "Traffic drives on the left; look right first", "Use sun protection and swim between the flags"]]
+  ]
+};
+
+Promise.all(["data.json", "v3.json", "sim.json"].map(f => fetch(f).then(r => r.json())))
+  .then(([d, v, s]) => {
+    d.species.forEach(x => Object.assign(x, v.extra[x.latin]));
+    d.regions = ["desert", "tropical", "coast", "victoria"];
+    d.sim = s;
+    d.arrival = arrival;
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(new Blob([JSON.stringify(d, null, 2)], { type: "application/json" }));
+    link.download = "australia.json";
+    link.click();
+    document.getElementById("msg").textContent = "Hazırdır: australia.json";
+  })
+  .catch(e => { document.getElementById("msg").textContent = "Xəta: " + e.message; });
+</script>

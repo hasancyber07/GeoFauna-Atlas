@@ -1,0 +1,35 @@
+{
+  "ui": {
+    "az": { "title": "Sağqalma Simulyatoru", "intro": "Üç təhlükəli an. Hər qərar üçün 12 saniyən var.", "start": "Simulyasiyaya başla", "hp": "Can", "pulse": "Nəbz", "time": "Vaxt", "frozen": "Qorxudan donub qalırsan. Vaxt bitir və yaralanırsan.", "next": "Davam et", "finish": "Nəticəni gör", "again": "Yenidən cəhd et", "dead": "Təbiətə məğlub oldun", "soundOn": "Səsi aç", "soundOff": "Səsi bağla", "ranks": ["Şəhərdən Çıxmasan Yaxşıdır", "Diqqətli Turist", "Əsl Avstraliya Bələdçisi"] },
+    "en": { "title": "Survival Simulator", "intro": "Three dangerous moments. You have 12 seconds for each decision.", "start": "Start simulation", "hp": "Health", "pulse": "Pulse", "time": "Time", "frozen": "You freeze in fear. Time runs out and you get hurt.", "next": "Continue", "finish": "See result", "again": "Try again", "dead": "Nature has beaten you", "soundOn": "Sound on", "soundOff": "Sound off", "ranks": ["Better Stay in the City", "Careful Tourist", "True Australia Guide"] }
+  },
+  "scenes": [
+    { "file": "Sherbrooke Forest Dandenong Ranges.JPG", "answer": 1,
+      "az": { "text": "Axşamçağı Melburn yaxınlığındakı meşədə cığırla gedirəm. Qəfil kolların arasından iri erkək kenquru çıxır, sinəsini qabardıb mənə yaxınlaşır...", "options": [
+        ["Qışqırıb üstünə gedirəm", "Kenquru bunu meydan oxuma sayır. Arxa ayaqlarının zərbəsi məni yerə yıxır."],
+        ["Alçaq durub yavaşca geri çəkilirəm", "Gözümü ondan çəkmədən ağacın arxasına keçirəm. O, marağını itirib otlamağa qayıdır."],
+        ["Arxamı çevirib qaçıram", "O, məndən sürətlidir. Qaçarkən yıxılıram və ayağımı zədələyirəm."] ] },
+      "en": { "text": "At dusk I am walking a forest track near Melbourne. Suddenly a large male kangaroo steps out of the bushes, puffs out its chest and comes towards me...", "options": [
+        ["I shout and move towards it", "The kangaroo takes it as a challenge. A kick from its hind legs knocks me down."],
+        ["I keep low and back away slowly", "Watching it, I slip behind a tree. It loses interest and goes back to grazing."],
+        ["I turn and run", "It is faster than me. I fall while running and hurt my leg."] ] } },
+    { "file": "Mangrove in Queensland, Australia.jpg", "answer": 0,
+      "az": { "text": "Tropik çayın sahilində istidən nəfəsim kəsilir. Suyun üzündə iki göz görürəm və onlar yavaş-yavaş yaxınlaşır...", "options": [
+        ["Sudan uzaqlaşıb hündür yerə çəkilirəm", "Sahildən xeyli aralanıram. Timsah suya qərq olub gözdən itir."],
+        ["Kənarda dayanıb video çəkirəm", "Timsah sudan ildırım kimi atılır. Güclə qaçıram, amma yaralanıram."],
+        ["Suya daş atıb onu qorxuduram", "Su sıçrayışı onu cəlb edir. O, sahilə doğru hücum edir."] ] },
+      "en": { "text": "On the bank of a tropical river the heat is stifling. I see two eyes on the surface, slowly coming closer...", "options": [
+        ["I move away from the water to higher ground", "I get well back from the bank. The crocodile sinks and disappears."],
+        ["I stay at the edge and film it", "The crocodile lunges out of the water. I barely get away, injured."],
+        ["I throw a stone to scare it", "The splash attracts it. It charges at the bank."] ] } },
+    { "file": "The twelve apostles Victoria Australia 2010.jpg", "answer": 2,
+      "az": { "text": "Okean qayalıqları arasındakı gölməçədə kiçik səkkizayaq görürəm. Üzərində parlaq mavi halqalar yanıb-sönür...", "options": [
+        ["Şəkil üçün ovcuma alıram", "Barmağımda zəif sancı hiss edirəm. Az sonra dodaqlarım keyiyir."],
+        ["Çubuqla onu kənara itələyirəm", "Səkkizayaq çubuqla yuxarı dırmaşıb əlimə çatır və dişləyir."],
+        ["Toxunmuram və başqalarını xəbərdar edirəm", "Geri çəkilib yaxınlıqdakı uşaqları uzaqlaşdırıram. Hamı təhlükəsizdir."] ] },
+      "en": { "text": "In a rock pool by the ocean I spot a small octopus. Bright blue rings are flashing on its skin...", "options": [
+        ["I scoop it up for a photo", "I feel a tiny nip on my finger. Soon my lips go numb."],
+        ["I push it aside with a stick", "The octopus climbs the stick, reaches my hand and bites."],
+        ["I leave it alone and warn others", "I step back and move nearby children away. Everyone is safe."] ] } }
+  ]
+}

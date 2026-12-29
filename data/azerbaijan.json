@@ -1,0 +1,512 @@
+{
+  "ui": {
+    "az": {
+      "tabProfile": "Ölkə Profili",
+      "tabAtlas": "Flora və Fauna",
+      "title": "Azərbaycan",
+      "flag": "Bayraq",
+      "intro": "Qafqaz dağlarından Xəzər sahilinə.",
+      "cta": "Azərbaycanın Flora və Faunasını Kəşf Et →",
+      "all": "Hamısı",
+      "caucasus": "Böyük Qafqaz",
+      "talysh": "Talış dağları",
+      "caspian": "Xəzər sahili",
+      "steppe": "Kür-Araz ovalığı",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Zərərsiz",
+      "venomous": "Zəhərli",
+      "deadly": "Çox təhlükəli",
+      "latin": "Elmi adı",
+      "size": "Ölçüsü/çəkisi",
+      "diet": "Qidalanması",
+      "areas": "Yaşadığı ərazilər",
+      "safety": "Təhlükəsizlik tövsiyəsi",
+      "photo": "Foto",
+      "empty": "Bu bölgə üzrə məlumat yoxdur.",
+      "close": "Bağla"
+    },
+    "en": {
+      "tabProfile": "Country Profile",
+      "tabAtlas": "Flora and Fauna",
+      "title": "Azerbaijan",
+      "flag": "Flag",
+      "intro": "From the Caucasus Mountains to the Caspian coast.",
+      "cta": "Explore Azerbaijan's Flora and Fauna →",
+      "all": "All",
+      "caucasus": "Greater Caucasus",
+      "talysh": "Talysh Mountains",
+      "caspian": "Caspian Coast",
+      "steppe": "Kura-Aras Lowland",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Harmless",
+      "venomous": "Venomous",
+      "deadly": "Very dangerous",
+      "latin": "Scientific name",
+      "size": "Size/weight",
+      "diet": "Diet",
+      "areas": "Where it lives",
+      "safety": "Safety advice",
+      "photo": "Photo",
+      "empty": "No entries for this region.",
+      "close": "Close"
+    }
+  },
+  "flagUrl": "https://flagcdn.com",
+  "hero": {
+    "file": "Khinalig village.jpg",
+    "credit": "Wikimedia Commons"
+  },
+  "stats": [
+    { "az": ["Paytaxt", "Bakı"], "en": ["Capital", "Baku"] },
+    { "az": ["Ən böyük şəhərlər", "Bakı, Gəncə və Sumqayıt"], "en": ["Largest cities", "Baku, Ganja and Sumgayit"] },
+    { "az": ["Əhali", "Təxminən 10,2 milyon"], "en": ["Population", "About 10.2 million"] },
+    { "az": ["Rəsmi dil", "Azərbaycan dili"], "en": ["Official language", "Azerbaijani"] },
+    { "az": ["Valyuta", "Azərbaycan manatı (AZN)"], "en": ["Currency", "Azerbaijani manat (AZN)"] },
+    { "az": ["Ərazi", "86 600 km²"], "en": ["Area", "86,600 km²"] }
+  ],
+  "sections": [
+    {
+      "az": [
+        "Tarixi icmal",
+        "Azərbaycan qədim sivilizasiyaların kəsişməsində yerləşir. Qobustan qayaüstü rəsmləri burada minilliklər əvvəl insan məskənlərinin olduğunu göstərir. Qədim Qafqaz Albaniyası, Şirvanşahlar və Səfəvilər dövrü ölkənin zəngin irsini formalaşdırıb. 1918-ci ildə müsəlman Şərqində ilk demokratik respublika kimi Azərbaycan Xalq Cümhuriyyəti quruldu, 1991-ci ildə isə müstəqillik bərpa edildi."
+      ],
+      "en": [
+        "Historical overview",
+        "Azerbaijan sits at the crossroads of ancient civilizations. Gobustan rock carvings show human settlements dating back millennia. Caucasian Albania, the Shirvanshahs, and the Safavid era shaped its rich heritage. In 1918, the Azerbaijan Democratic Republic was founded as the first secular democratic republic in the Muslim East, and independence was restored in 1991."
+      ]
+    },
+    {
+      "az": [
+        "Coğrafiya və iqlim qurşaqları",
+        "Dünyadakı 11 iqlim qurşağından 9-na Azərbaycanda rast gəlinir. Şimalda Böyük Qafqaz dağları (ən hündür zirvə Bazardüzü — 4466 m), cənub-şərqdə subtropik Talış dağları, mərkəzdə quru Kür-Araz ovalığı, şərqdə isə Xəzər dənizi sahilləri uzanır. Ölkə həmçinin dünyada ən çox palçıq vulkanlarının yerləşdiyi məkandır."
+      ],
+      "en": [
+        "Geography and climate zones",
+        "Nine of the world's eleven climate zones are found in Azerbaijan. The Greater Caucasus rises in the north (peaking at Mount Bazarduzu, 4,466 m), the subtropical Talysh Mountains lie in the south-east, the arid Kura-Aras Lowland fills the center, and the Caspian Sea borders the east. The country also hosts the highest concentration of mud volcanoes on Earth."
+      ]
+    },
+    {
+      "az": [
+        "Mədəniyyət və həyat tərzi",
+        "Qonaqpərvərlik, muğam musiqisi, xalçaçılıq və zəngin mətbəx gündəlik mədəniyyətin əsasını təşkil edir. Bakının tarixi İçərişəhər kompleksi ilə müasir memarlığı bir arada mövcuddur. Çay süfrəsi ətrafında söhbətlər və Novruz ənənələri cəmiyyətdə xüsusi yer tutur."
+      ],
+      "en": [
+        "Culture and lifestyle",
+        "Hospitality, mugham music, carpet weaving, and rich cuisine define daily culture. Baku blends the medieval walled Old City (Icherisheher) with modern architecture. Tea gatherings and Novruz spring traditions hold a special place in social life."
+      ]
+    }
+  ],
+    "species": [
+    {
+      "type": "fauna",
+      "danger": "deadly",
+      "regions": ["caucasus", "talysh"],
+      "latin": "Panthera pardus tulliana",
+      "file": "Persian Leopard (Panthera pardus saxicolor).jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Qafqaz bəbiri",
+        "text": "Qafqazın ən nadir və güclü yırtıcısı.",
+        "size": "130–190 sm (quyruqsuz), 50–70 kq",
+        "diet": "Bezoar keçisi, cüyür, çöl donuzu",
+        "areas": "Hirkan Milli Parkı, Zəngəzur və Böyük Qafqaz meşələri",
+        "safety": "Nadir hallarda insana görünür. Rastlaşsanız qaçmayın, göz təmasını saxlayaraq yavaşca geri çəkilin."
+      },
+      "en": {
+        "name": "Caucasian leopard",
+        "text": "The rarest and strongest predator of the Caucasus.",
+        "size": "130–190 cm (excluding tail), 50–70 kg",
+        "diet": "Bezoar ibex, roe deer, wild boar",
+        "areas": "Hirkan National Park, Zangezur and Greater Caucasus forests",
+        "safety": "Rarely seen by humans. If encountered, do not run; maintain eye contact and back away slowly."
+      },
+      "heightOrLengthCm": 160,
+      "firstAid": {
+        "az": "Hücum halında özünüzü iri göstərməyə çalışın, əlinizdəki əşyalarla müdafiə olunun və dərhal 112-yə zəng edin.",
+        "en": "If attacked, try to appear larger, defend yourself with any available object, and call 112 immediately."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "venomous",
+      "regions": ["steppe", "caucasus"],
+      "latin": "Macrovipera lebetina",
+      "file": "Macrovipera lebetina obtusa.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Livan gürzəsi",
+        "text": "Azərbaycanda yayılan ən təhlükəli zəhərli ilan.",
+        "size": "130–170 sm, 2–3 kq",
+        "diet": "Gəmiricilər, quşlar, kərtənkələlər",
+        "areas": "Qobustan, Abşeron, Kür-Araz ovalığı və dağətəyi qayalıqlar",
+        "safety": "Qayalıq və kolluq yerlərdə hündür boğazlı ayaqqabı geyinin, daşların altına əl salmayın."
+      },
+      "en": {
+        "name": "Blunt-nosed viper",
+        "text": "The most dangerous venomous snake in Azerbaijan.",
+        "size": "130–170 cm, 2–3 kg",
+        "diet": "Rodents, birds, lizards",
+        "areas": "Gobustan, Absheron, Kura-Aras Lowland and rocky foothills",
+        "safety": "Wear high boots in rocky and brushy areas; never reach under stones."
+      },
+      "heightOrLengthCm": 150,
+      "firstAid": {
+        "az": "Sancılan əzanı hərəkətsiz saxlayın, zəhəri sormayın və yaranı kəsməyin. Dərhal 112-yə zəng edib zərdab vurulması üçün xəstəxanaya çatdırın.",
+        "en": "Keep the bitten limb immobilized; do not suck venom or cut the wound. Call 112 immediately for antivenom treatment."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": ["caspian"],
+      "latin": "Pusa caspica",
+      "file": "Caspian seal 02.jpg",
+      "credit": "Aboutaleb Nadri, CC BY 4.0",
+      "az": {
+        "name": "Xəzər suitisi",
+        "text": "Xəzər dənizinin yeganə endemik dəniz məməlisi.",
+        "size": "120–140 sm, 50–86 kq",
+        "diet": "Kilka və digər kiçik balıqlar",
+        "areas": "Xəzər dənizi sahilləri və Abşeron arxipelaqı adaları",
+        "safety": "Sahildə dincələn suitilərə yaxınlaşmayın, stressə salmayın və yemləməyin."
+      },
+      "en": {
+        "name": "Caspian seal",
+        "text": "The only endemic marine mammal of the Caspian Sea.",
+        "size": "120–140 cm, 50–86 kg",
+        "diet": "Sprat and other small fish",
+        "areas": "Caspian Sea coast and Absheron archipelago islands",
+        "safety": "Do not approach, disturb, or feed seals resting on the shore."
+      },
+      "heightOrLengthCm": 135,
+      "firstAid": {
+        "az": "Dişləmə halında yaranı sabunlu su ilə yuyub dezinfeksiya edin və infeksiyaya qarşı həkimə müraciət edin.",
+        "en": "If bitten, wash and disinfect the wound with soap and water and consult a doctor to prevent infection."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": ["steppe"],
+      "latin": "Gazella subgutturosa",
+      "file": "Female goitered gazelle, Shirvan National Park, Azerbaijan.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Ceyran",
+        "text": "Azərbaycan çöllərinin simvolu olan sürətli məməli.",
+        "size": "95–115 sm, 18–33 kq",
+        "diet": "Çöl otları, yovşan və kol yarpaqları",
+        "areas": "Şirvan Milli Parkı, Acınohur və Qobustan çölləri",
+        "safety": "Qorunan növdür. Milli parklarda yalnız icazə verilən marşrutlardan müşahidə edin."
+      },
+      "en": {
+        "name": "Goitered gazelle",
+        "text": "A swift mammal symbolizing Azerbaijan's steppes.",
+        "size": "95–115 cm, 18–33 kg",
+        "diet": "Steppe grasses, wormwood and shrub leaves",
+        "areas": "Shirvan National Park, Ajinohur and Gobustan steppes",
+        "safety": "Protected species. Observe only from designated routes inside national parks."
+      },
+      "heightOrLengthCm": 105,
+      "firstAid": {
+        "az": "İnsanlardan uzaq duran utancaq heyvandır; fövqəladə tibbi müdaxilə tələb edən təhlükə yaratmır.",
+        "en": "A shy animal that avoids humans; poses no medical hazard requiring emergency care."
+      }
+    },
+    {
+      "type": "flora",
+      "danger": "harmless",
+      "regions": ["talysh"],
+      "latin": "Parrotia persica",
+      "file": "PARROTIA PERSICA (arbre de fer) S.Favennec.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Dəmirağac",
+        "text": "Suda batan ağır və möhkəm oduncaqlı relikt ağac.",
+        "size": "15–25 m hündürlük",
+        "diet": "Fotosintez; rütubətli meşə torpağından minerallar",
+        "areas": "Lənkəran və Astara (Hirkan meşələri)",
+        "safety": "Qırmızı Kitaba daxildir, budaqlarını qırmaq və kəsmək qadağandır."
+      },
+      "en": {
+        "name": "Persian ironwood",
+        "text": "A relict tree with heavy, dense wood that sinks in water.",
+        "size": "15–25 m tall",
+        "diet": "Photosynthesis; minerals from humid forest soil",
+        "areas": "Lankaran and Astara (Hirkan forests)",
+        "safety": "Listed in the Red Book; breaking branches or cutting is strictly prohibited."
+      },
+      "heightOrLengthCm": 2200,
+      "firstAid": {
+        "az": "Zəhərli deyil. Sıx meşəlikdə budaqlardan gözünüzü qorumaq kifayətdir.",
+        "en": "Non-toxic. Simply protect your eyes from low branches in dense forest."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "deadly",
+      "regions": ["caucasus"],
+      "latin": "Ursus arctos syriacus",
+      "file": "Syrian brown bear.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Qafqaz qonur ayısı",
+        "text": "Dağ meşələrinin ən iri yırtıcısı.",
+        "size": "150–200 sm, 100–250 kq",
+        "diet": "Meşə giləmeyvələri, bal, qoz-fındıq, balıq və kiçik heyvanlar",
+        "areas": "Quba, Qusar, İsmayıllı, Zaqatala və Şəki dağ meşələri",
+        "safety": "Meşədə səs-küy salaraq gəzin ki, ayı sizi əvvəlcədən eşitsin. Balalı ayıya qətiyyən yaxınlaşmayın."
+      },
+      "en": {
+        "name": "Caucasian brown bear",
+        "text": "The largest predator of the mountain forests.",
+        "size": "150–200 cm, 100–250 kg",
+        "diet": "Forest berries, honey, nuts, fish and small animals",
+        "areas": "Mountain forests of Quba, Qusar, Ismayilli, Zaqatala and Shaki",
+        "safety": "Make noise while hiking so bears hear you coming. Never approach a bear with cubs."
+      },
+      "heightOrLengthCm": 190,
+      "firstAid": {
+        "az": "Hücum zamanı üzüqoylu uzanıb əllərinizlə boynunuzu qoruyun. Təhlükə keçdikdən sonra dərhal 112-yə zəng edin.",
+        "en": "If attacked, lie face down and protect your neck with your hands. Call 112 once the threat passes."
+      }
+    }
+  ],
+  "regions": ["caucasus", "talysh", "caspian", "steppe"],
+  "sim": {
+    "ui": {
+      "az": {
+        "title": "Sağqalma Simulyatoru",
+        "intro": "Azərbaycan təbiətində üç kritik an. Hər qərar üçün 12 saniyən var.",
+        "start": "Simulyasiyaya başla",
+        "hp": "Can",
+        "pulse": "Nəbz",
+        "time": "Vaxt",
+        "frozen": "Qorxudan donub qalırsan. Vaxt bitir və yaralanırsan.",
+        "next": "Davam et",
+        "finish": "Nəticəni gör",
+        "again": "Yenidən cəhd et",
+        "dead": "Təbiətə məğlub oldun",
+        "soundOn": "Səsi aç",
+        "soundOff": "Səsi bağla",
+        "ranks": [
+          "Bakı Bulvarından Uzaqlaşmasan Yaxşıdır",
+          "Ehtiyatlı Səyyah",
+          "Əsl Qafqaz Bələdçisi"
+        ]
+      },
+      "en": {
+        "title": "Survival Simulator",
+        "intro": "Three critical moments in Azerbaijan's nature. You have 12 seconds for each decision.",
+        "start": "Start simulation",
+        "hp": "Health",
+        "pulse": "Pulse",
+        "time": "Time",
+        "frozen": "You freeze in fear. Time runs out and you get hurt.",
+        "next": "Continue",
+        "finish": "See result",
+        "again": "Try again",
+        "dead": "Nature has beaten you",
+        "soundOn": "Sound on",
+        "soundOff": "Sound off",
+        "ranks": [
+          "Better Stay on Baku Boulevard",
+          "Careful Traveler",
+          "True Caucasus Guide"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "file": "Syrian brown bear.jpg",
+        "answer": 1,
+        "az": {
+          "text": "Quba meşəsində cığırla irəliləyərkən 30 metr irəlidə qonur ayı ilə üz-üzə gəlirsən. Ayı arxa ayaqları üstə qalxıb havanı qoxulayır...",
+          "options": [
+            [
+              "Arxamı çevirib var gücümlə qaçıram",
+              "Ayı saatda 50 km sürətlə qaça bilir; qaçmaq onun ov instinktini oyadır və sənə çatır."
+            ],
+            [
+              "Sakit səslə danışaraq, gözümü ayırmadan yavaşca geri çəkilirəm",
+              "Ayı sənin insan olduğunu anlayır və təhlükə görmədiyi üçün meşənin dərinliyinə çəkilir."
+            ],
+            [
+              "Yaxınlıqdakı ağaca dırmaşıram",
+              "Qonur ayılar ağaca çox yaxşı dırmaşır; səni asanlıqla yaxalayır."
+            ]
+          ]
+        },
+        "en": {
+          "text": "Walking a forest trail in Quba, you come face to face with a brown bear 30 meters ahead. It stands on its hind legs sniffing the air...",
+          "options": [
+            [
+              "I turn and run as fast as I can",
+              "Bears can run up to 50 km/h; running triggers its chase instinct and it catches up."
+            ],
+            [
+              "I speak calmly and back away slowly without turning my back",
+              "The bear recognizes you are human, sees no threat, and retreats into the forest."
+            ],
+            [
+              "I climb the nearest tree",
+              "Brown bears are skilled climbers and easily reach you."
+            ]
+          ]
+        }
+      },
+      {
+        "file": "Macrovipera lebetina obtusa.jpg",
+        "answer": 0,
+        "az": {
+          "text": "Qobustan qayalıqlarında gəzərkən ayağının bir metrliyində qıvrılmış Livan gürzəsinin fışıltısını eşidirsən...",
+          "options": [
+            [
+              "Olduğum yerdə donub qalıram, sonra yavaşca geri addımlayıram",
+              "Gürzə yalnız qəfil hərəkət və təhlükə hiss edəndə sancır. Sən uzaqlaşdıqca o da qayaların arasına çəkilir."
+            ],
+            [
+              "Ayağımla daş atıb onu qovmağa çalışıram",
+              "Bu hərəkət ilanı aqressivləşdirir və ildırım sürəti ilə ayağından sancır."
+            ],
+            [
+              "Əyilib telefonla yaxından şəklini çəkirəm",
+              "Gürzə öz bədən uzunluğunun yarısı qədər irəli atıla bilir; əlindən sancılırsan."
+            ]
+          ]
+        },
+        "en": {
+          "text": "While hiking the rocky hills of Gobustan, you hear a blunt-nosed viper hissing just a meter from your foot...",
+          "options": [
+            [
+              "I freeze in place, then step back slowly",
+              "Vipers strike only when startled or threatened. As you back off, it slithers under the rocks."
+            ],
+            [
+              "I kick a stone at it to scare it away",
+              "This provokes the snake, and it strikes your leg with lightning speed."
+            ],
+            [
+              "I lean in close to take a photo with my phone",
+              "A viper can lunge half its body length; it bites your hand."
+            ]
+          ]
+        }
+      },
+      {
+        "file": "Khinalig village.jpg",
+        "answer": 2,
+        "az": {
+          "text": "Xınalıq yaylasında yüksək dağlıq ərazidə qəfil qatı duman çökür və göz-gözü görmür. Cığırı itirmək üzrəsən...",
+          "options": [
+            [
+              "İstiqaməti təxmin edib sürətlə aşağı enirəm",
+              "Dumanda sıldırım qayalıqları görmürsən və uçuruma yuvarlanmaq təhlükəsi ilə üzləşirsən."
+            ],
+            [
+              "Kömək tapmaq üçün təkbaşına fərqli tərəflərə qaçıram",
+              "Enerjini tez itirirsən və soyuq dağ havasında hipotermiya başlayır."
+            ],
+            [
+              "Olduğum yerdə dayanıram, 112-yə koordinatları göndərib küləkdən daldalanıram",
+              "Hərəkətsiz qalmaq səni sıldırımlardan qoruyur və xilasedicilər yerini dəqiq tapır."
+            ]
+          ]
+        },
+        "en": {
+          "text": "High in the mountains near Khinalug, dense fog suddenly rolls in with zero visibility. You are about to lose the trail...",
+          "options": [
+            [
+              "I guess the direction and hurry downhill",
+              "You cannot see steep cliffs in the fog and risk falling off a drop."
+            ],
+            [
+              "I run in different directions looking for help",
+              "You burn energy rapidly and hypothermia sets in in the cold mountain air."
+            ],
+            [
+              "I stay put, send my coordinates to 112, and shelter from the wind",
+              "Staying still keeps you safe from cliffs and allows rescuers to locate you accurately."
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "arrival": {
+    "airport": "Heydər Əliyev Beynəlxalq Aeroportu (GYD)",
+    "az": [
+      [
+        "0–25 dəq",
+        "Sərhəd və gömrük nəzarəti",
+        [
+          "Pasport nəzarətindən və ASAN Viza yoxlanışından keçin",
+          "Böyük məbləğdə nağd valyuta və ya xüsusi əşyalar varsa, gömrük bəyannaməsi doldurun"
+        ]
+      ],
+      [
+        "25–40 dəq",
+        "Mobil rabitə və ödəniş",
+        [
+          "Terminal çıxışında yerli operatorlardan (Azercell, Bakcell, Nar) SİM və ya eSIM alın",
+          "İctimai nəqliyyat üçün BakıKart əldə edin və balans yükləyin"
+        ]
+      ],
+      [
+        "40–70 dəq",
+        "Şəhər mərkəzinə",
+        [
+          "Aero Express avtobusu ilə birbaşa 28 May stansiyasına gedin",
+          "Taksi üçün yalnız rəsmi hava limanı taksilərindən və ya Bolt / Uber tətbiqlərindən istifadə edin"
+        ]
+      ],
+      [
+        "İlk gün",
+        "Qızıl qaydalar",
+        [
+          "Vahid təcili yardım nömrəsi: 112",
+          "Abşeron yarımadasında güclü xəzri küləyinə qarşı hazırlıqlı olun",
+          "Dağlıq bölgələrə (Quba, Şəki, Lənkəran) gedərkən hava proqnozunu yoxlayın"
+        ]
+      ]
+    ],
+    "en": [
+      [
+        "0–25 min",
+        "Border and customs control",
+        [
+          "Pass through passport control and ASAN Visa verification",
+          "Declare large amounts of cash or restricted items at customs if applicable"
+        ]
+      ],
+      [
+        "25–40 min",
+        "Mobile connectivity and payment",
+        [
+          "Get a local SIM or eSIM (Azercell, Bakcell, Nar) at the terminal exit",
+          "Purchase and top up a BakiKart for public transport"
+        ]
+      ],
+      [
+        "40–70 min",
+        "To the city center",
+        [
+          "Take the Aero Express bus directly to 28 May metro station",
+          "Use official airport taxis or Bolt / Uber apps for fixed-rate rides"
+        ]
+      ],
+      [
+        "Day one",
+        "Golden rules",
+        [
+          "Universal emergency number: 112",
+          "Be prepared for strong Khazri winds on the Absheron Peninsula",
+          "Check mountain weather forecasts before traveling to Quba, Shaki, or Lankaran"
+        ]
+      ]
+    ]
+  }
+}
+

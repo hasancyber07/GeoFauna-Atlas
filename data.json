@@ -1,0 +1,86 @@
+{
+  "ui": {
+    "az": {
+      "tabProfile": "Ölkə Profili", "tabAtlas": "Flora və Fauna", "title": "Avstraliya",
+      "flag": "Bayraq",
+      "intro": "Eyni zamanda həm ölkə, həm də bütöv bir qitə.",
+      "cta": "Avstraliyanın Flora və Faunasını Kəşf Et →",
+      "all": "Hamısı", "desert": "Səhra", "tropical": "Tropik meşə", "coast": "Sahil/Okean", "victoria": "Viktoriya/Meşəlik",
+      "fauna": "Fauna", "flora": "Flora", "harmless": "Zərərsiz", "venomous": "Zəhərli", "deadly": "Çox təhlükəli",
+      "latin": "Elmi adı", "size": "Ölçüsü/çəkisi", "diet": "Qidalanması", "areas": "Yaşadığı ərazilər", "safety": "Təhlükəsizlik tövsiyəsi",
+      "photo": "Foto", "empty": "Bu bölgə üzrə məlumat yoxdur.", "close": "Bağla"
+    },
+    "en": {
+      "tabProfile": "Country Profile", "tabAtlas": "Flora and Fauna", "title": "Australia",
+      "flag": "Flag",
+      "intro": "Both a country and an entire continent.",
+      "cta": "Explore Australia's Flora and Fauna →",
+      "all": "All", "desert": "Desert", "tropical": "Tropical forest", "coast": "Coast/Ocean", "victoria": "Victoria/Woodland",
+      "fauna": "Fauna", "flora": "Flora", "harmless": "Harmless", "venomous": "Poisonous", "deadly": "Very dangerous",
+      "latin": "Scientific name", "size": "Size/weight", "diet": "Diet", "areas": "Where it lives", "safety": "Safety advice",
+      "photo": "Photo", "empty": "No entries for this region.", "close": "Close"
+    }
+  },
+  "flagUrl": "https://flagcdn.com/au.svg",
+  "hero": { "file": "The twelve apostles Victoria Australia 2010.jpg", "credit": "Richard Mikalsen, CC BY-SA 3.0" },
+  "stats": [
+    { "az": ["Paytaxt", "Kanberra"], "en": ["Capital", "Canberra"] },
+    { "az": ["Ən böyük şəhərlər", "Sidney və Melburn"], "en": ["Largest cities", "Sydney and Melbourne"] },
+    { "az": ["Əhali", "Təxminən 28,0 milyon (30 iyun 2026)"], "en": ["Population", "About 28.0 million (30 June 2026)"] },
+    { "az": ["Rəsmi dil", "Qanunla təyin edilməyib; əsas dil ingilis dilidir"], "en": ["Official language", "None set in law; English is the main language"] },
+    { "az": ["Valyuta", "Avstraliya dolları (AUD)"], "en": ["Currency", "Australian dollar (AUD)"] },
+    { "az": ["İdarəetmə", "Federativ parlamentli konstitusiyalı monarxiya"], "en": ["Government", "Federal parliamentary constitutional monarchy"] }
+  ],
+  "sections": [
+    {
+      "az": ["Tarixi icmal", "Aborigenlər və Torres boğazı adalıları burada ən azı 60 000 ildir yaşayır. 1606-cı ildə hollandiyalı dənizçilər sahilə çıxdı, 1770-ci ildə Ceyms Kuk şərq sahilini xəritəyə saldı. 1788-ci ildə Sidneydə Britaniya koloniyası quruldu. 1850-ci illərin qızıl axını Viktoriyanı sürətlə böyütdü. 1901-ci ildə koloniyalar federasiyada birləşdi. Bu gün Avstraliya çoxmədəniyyətli ölkədir."],
+      "en": ["Historical overview", "Aboriginal and Torres Strait Islander peoples have lived here for at least 60,000 years. Dutch sailors landed in 1606 and James Cook charted the east coast in 1770. A British colony was founded at Sydney in 1788. The 1850s gold rush transformed Victoria. The colonies federated in 1901. Today Australia is a multicultural nation."]
+    },
+    {
+      "az": ["Coğrafiya və iqlim qurşaqları", "Sahə təxminən 7,7 milyon km²-dir. Şimal tropikdir və yağışlı və quraq mövsümləri var. Mərkəz səhra və yarımsəhradır. Cənub-şərq və cənub-qərb mülayimdir. Şərqdə Böyük Suayırıcı silsilə, şimal-şərqdə Böyük Sədd rifi yerləşir."],
+      "en": ["Geography and climate zones", "The area is about 7.7 million km². The north is tropical with wet and dry seasons. The centre is desert and semi-desert. The south-east and south-west are temperate. The Great Dividing Range runs down the east, and the Great Barrier Reef lies off the north-east."]
+    },
+    {
+      "az": ["Mədəniyyət və həyat tərzi", "Açıq hava, çimərlik və idman gündəlik həyatın bir hissəsidir. Viktoriyanın paytaxtı Melburn qəhvə mədəniyyəti, küçə sənəti ilə bəzənmiş dar döngələri, tramvayları, Avstraliya futbolu və Australian Open tennis turniri ilə tanınır. Bir gündə bir neçə fəsil yaşana bilər."],
+      "en": ["Culture and lifestyle", "Outdoor life, beaches and sport are part of everyday living. Melbourne, the capital of Victoria, is known for its coffee culture, street-art laneways, trams, Australian rules football and the Australian Open. Its weather can feel like several seasons in one day."]
+    }
+  ],
+  "species": [
+    {
+      "type": "fauna", "danger": "harmless", "regions": ["desert"], "latin": "Osphranter rufus",
+      "file": "Red Kangaroos at Sturt National Park NSW.jpg", "credit": "Wikimedia Commons",
+      "az": { "name": "Qırmızı kenquru", "text": "Ən iri kisəli heyvan.", "size": "Erkəklər 85 kq-a qədər", "diet": "Ot və yaşıl bitkilər", "areas": "Avstraliyanın quraq daxili əraziləri", "safety": "Yaxınlaşmayın və yemləməyin. Alatoranlıqda yolda ehtiyatla sürün." },
+      "en": { "name": "Red kangaroo", "text": "The largest marsupial.", "size": "Males up to 85 kg", "diet": "Grasses and green plants", "areas": "Arid inland Australia", "safety": "Do not approach or feed. Drive carefully at dusk." }
+    },
+    {
+      "type": "fauna", "danger": "harmless", "regions": ["victoria"], "latin": "Phascolarctos cinereus",
+      "file": "Koala climbing tree.jpg", "credit": "Diliff, CC BY-SA 3.0",
+      "az": { "name": "Koala", "text": "Günün çox hissəsini yatan kisəli heyvan.", "size": "60–85 sm, 4–15 kq", "diet": "Evkalipt yarpaqları", "areas": "Kvinslend, Yeni Cənubi Uels, Viktoriya, Cənubi Avstraliya", "safety": "Əl vurmayın. Yaralı koala görsəniz, vəhşi təbiəti xilasetmə xidmətinə zəng edin." },
+      "en": { "name": "Koala", "text": "A marsupial that sleeps most of the day.", "size": "60–85 cm, 4–15 kg", "diet": "Eucalyptus leaves", "areas": "Queensland, New South Wales, Victoria, South Australia", "safety": "Do not handle. Call a wildlife rescue service if one is injured." }
+    },
+    {
+      "type": "fauna", "danger": "deadly", "regions": ["tropical", "coast"], "latin": "Crocodylus porosus",
+      "file": "SaltwaterCrocodile('Maximo').jpg", "credit": "Wikimedia Commons",
+      "az": { "name": "Duzlu su timsahı", "text": "Dünyanın ən iri sürünəni.", "size": "Erkəklər adətən 4–5 m, bəzən 6 m; 1000 kq-a qədər", "diet": "Balıq, quş və məməlilər", "areas": "Şimali Ərazi, Kvinslend və Qərbi Avstraliyanın şimalı", "safety": "Xəbərdarlıq lövhələrinə əməl edin, üzməyin və su kənarından uzaq durun. Təcili yardım: 000." },
+      "en": { "name": "Saltwater crocodile", "text": "The world's largest reptile.", "size": "Males usually 4–5 m, sometimes 6 m; up to 1,000 kg", "diet": "Fish, birds and mammals", "areas": "Northern Territory, northern Queensland and Western Australia", "safety": "Obey warning signs, do not swim and stay away from the water's edge. Emergency: 000." }
+    },
+    {
+      "type": "fauna", "danger": "harmless", "regions": ["victoria"], "latin": "Dacelo novaeguineae",
+      "file": "Dacelo novaeguineae waterworks.jpg", "credit": "JJ Harrison, Wikimedia Commons",
+      "az": { "name": "Kookaburra", "text": "Gülüşə bənzər səsi ilə tanınır.", "size": "39–47 sm, təxminən 300–500 q", "diet": "Həşəratlar, sürünənlər, kiçik gəmiricilər", "areas": "Şərqi Avstraliya; Tasmaniya və cənub-qərbə gətirilib", "safety": "Yemləməyin. Açıq havada yeməyinizi qapa bilər." },
+      "en": { "name": "Laughing kookaburra", "text": "Known for its laughing call.", "size": "39–47 cm, about 300–500 g", "diet": "Insects, reptiles, small rodents", "areas": "Eastern Australia; introduced to Tasmania and the south-west", "safety": "Do not feed. It may snatch food outdoors." }
+    },
+    {
+      "type": "flora", "danger": "venomous", "regions": ["victoria"], "latin": "Eucalyptus regnans",
+      "file": "Sherbrooke Forest Dandenong Ranges.JPG", "credit": "Wikimedia Commons",
+      "az": { "name": "Nəhəng evkalipt", "text": "Dünyanın ən hündür çiçəkli bitkilərindən biri.", "size": "Hündürlüyü 100 m-ə yaxınlaşa bilər", "diet": "Fotosintez; torpaqdan su və minerallar", "areas": "Viktoriya və Tasmaniya", "safety": "Yarpaq və yağını udmayın, yağı uşaqlardan uzaq saxlayın. Küləkdə budaqlar düşə bilər." },
+      "en": { "name": "Mountain ash", "text": "One of the tallest flowering plants on Earth.", "size": "Can reach close to 100 m", "diet": "Photosynthesis; water and minerals from soil", "areas": "Victoria and Tasmania", "safety": "Do not swallow leaves or oil, and keep oil away from children. Branches can fall in wind." }
+    },
+    {
+      "type": "fauna", "danger": "deadly", "regions": ["coast"], "latin": "Hapalochlaena lunulata",
+      "file": "Hapalochlaena lunulata2.JPG", "credit": "Jens Petersen, CC BY 2.5",
+      "az": { "name": "Mavi halqalı səkkizayaq", "text": "Kiçik, lakin ölümcül zəhərli.", "size": "Qolları ilə birlikdə təxminən 12 sm", "diet": "Kiçik xərçəngkimilər", "areas": "Şimali Avstraliyanın dayaz suları və Hind-Sakit okean regionu", "safety": "Heç vaxt toxunmayın. Dişləsə, dərhal 000-a zəng edin, sıxıcı immobilizasiya sarğısı qoyun; nəfəs dayanarsa, süni tənəffüs verin." },
+      "en": { "name": "Blue-ringed octopus", "text": "Small but lethally venomous.", "size": "About 12 cm including arms", "diet": "Small crustaceans", "areas": "Shallow waters of northern Australia and the Indo-Pacific", "safety": "Never touch it. If bitten, call 000, apply a pressure immobilisation bandage and give rescue breaths if breathing stops." }
+    }
+  ]
+}
