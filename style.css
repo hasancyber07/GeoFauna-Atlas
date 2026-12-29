@@ -89,10 +89,10 @@ dt { color: var(--ochre); font-weight: 600; margin-top: 12px; }
 .copy-btn { padding: 6px 12px; border-radius: 999px; border: 1px solid rgba(255,255,255,.2); background: rgba(255,255,255,.07); color: inherit; font-size: .85rem; cursor: pointer; }
 .copy-btn:hover { border-color: #d4a359; }
 .map-card { width: 100%; background: rgba(255,255,255,.03); border: 1px solid rgba(255,255,255,.12); border-radius: 12px; padding: 14px; margin-bottom: 12px; }
-.map-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; font-size: .9rem; opacity: .85; margin-bottom: 8px; }
-.region-map { width: 100%; max-height: 250px; display: block; }
+.map-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; font-size: .9rem; color: #cbd5e1; margin-bottom: 8px; }
+.region-map { width: 100%; max-height: 260px; display: block; }
 .map-zone { cursor: pointer; }
-.map-zone path { fill: rgba(255,255,255,.07); stroke: rgba(212,163,89,.55); stroke-width: 2; transition: .2s; }
-.map-zone text { fill: #f4f1ea; font-size: 13px; font-weight: 600; text-anchor: middle; dominant-baseline: middle; pointer-events: none; text-shadow: 0 1px 4px #000; }
-.map-zone:hover path { fill: rgba(212,163,89,.25); stroke: #d4a359; }
-.map-zone.active path { fill: rgba(212,163,89,.42); stroke: #f6c975; stroke-width: 2.5; }
+.map-zone path { fill: #183024 !important; stroke: #d4a359 !important; stroke-width: 2 !important; transition: .2s; }
+.map-zone text { fill: #f4f1ea !important; font-size: 13px !important; font-weight: 600 !important; text-anchor: middle; dominant-baseline: middle; pointer-events: none; }
+.map-zone:hover path { fill: #244736 !important; stroke: #f6c975 !important; }
+.map-zone.active path { fill: #8c6223 !important; stroke: #ffd27d !important; stroke-width: 2.5 !important; }
