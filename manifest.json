@@ -1,0 +1,21 @@
+{
+  "name": "GeoFauna Atlas",
+  "short_name": "GeoFauna",
+  "description": "Interactive World Nature, Wildlife & Survival Atlas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0d1a14",
+  "theme_color": "#0d1a14",
+  "icons": [
+    {
+      "src": "https://flagcdn.com",
+      "sizes": "160x107",
+      "type": "image/png"
+    },
+    {
+      "src": "https://flagcdn.com",
+      "sizes": "320x213",
+      "type": "image/png"
+    }
+  ]
+}

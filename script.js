@@ -1,183 +1,263 @@
-const $ = id => document.getElementById(id);
-const imgUrl = (file, width = 800) =>
-  `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(file)}?width=${width}`;
-const media = (item, width, alt) => item.file
-  ? `<img src="${imgUrl(item.file, width)}" alt="${alt}" loading="lazy">`
-  : `<div class="noimg">${data.ui[lang].noPhoto}</div>`;
-const creditLink = item => item.file
-  ? `<a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(item.file)}" target="_blank" rel="noopener">${data.ui[lang].photo}: ${item.credit}</a>`
-  : "";
+const esc = (str) => String(str ?? "")
+  .replace(/&/g, "&amp;")
+  .replace(/</g, "&lt;")
+  .replace(/>/g, "&gt;")
+  .replace(/"/g, "&quot;")
+  .replace(/'/g, "&#39;");
 
-let data, shared;
-let lang = localStorage.getItem("lang") === "en" ? "en" : "az";
-let countryId = localStorage.getItem("country") || "australia";
-let region = "all";
-let openIndex = null;
-let loadId = 0;
+const wikiUrl = (file, width = 1000) =>
+  `https://wikimedia.org{encodeURIComponent(file)}?width=${width}`;
 
-function renderCountries() {
-  $("countries").innerHTML = shared.countries.map(c =>
-    `<button type="button" data-country="${c.id}" class="${c.id === countryId ? "active" : ""}">
-      <img src="${c.flagUrl}" alt="">${c[lang].name}</button>`).join("");
+let countries = [];
+let currentCountry = "australia";
+let currentLang = "az";
+let currentData = null;
+let selectedRegion = "all";
+let selectedType = "all";
+
+async function init() {
+  const res = await fetch("/data/countries.json");
+  countries = await res.json();
+  if (countries.length && !countries.some((c) => c.id === currentCountry)) {
+    currentCountry = countries[0].id;
+  }
+  renderCountrySwitcher();
+  bindEvents();
+  await loadCountry(currentCountry);
 }
 
-function renderProfile() {
-  const t = data.ui[lang];
-  $("stats").innerHTML = `<div><span>${t.flag}</span><img class="flag flag-large" alt=""></div>` +
-    data.stats.map(s => `<div><span>${s[lang][0]}</span><strong>${s[lang][1]}</strong></div>`).join("");
-  $("sections").innerHTML = data.sections.map(s =>
-    `<article><h2>${s[lang][0]}</h2><p>${s[lang][1]}</p></article>`).join("");
-  document.querySelectorAll(".flag").forEach(img => { img.src = data.flagUrl; img.alt = t.flag; });
-  $("heroImg").hidden = !data.hero.file;
-  if (data.hero.file) $("heroImg").src = imgUrl(data.hero.file, 1600);
-  $("heroCredit").innerHTML = creditLink(data.hero);
-}
-
-function renderCards() {
-  const t = data.ui[lang];
-  $("filters").innerHTML = ["all", ...data.regions].map(r =>
-    `<button type="button" data-region="${r}" class="${r === region ? "active" : ""}">${t[r]}</button>`).join("");
-  $("grid").innerHTML = data.species.map((s, i) => {
-    if (region !== "all" && !s.regions.includes(region)) return "";
-    return `<button type="button" class="card" data-index="${i}">${media(s, 800, s[lang].name)}
-      <div><span class="badge ${s.danger}">${t[s.danger]}</span>
-        <h3>${s[lang].name}</h3>
-        <p>${t[s.type]} | ${s.regions.map(r => t[r]).join(", ")}</p>
-        <p>${s[lang].text}</p></div></button>`;
-  }).join("") || `<p>${t.empty}</p>`;
-}
-
-function sizeChart(s) {
-  const t = data.ui[lang];
-  const size = s.heightOrLengthCm;
-  const scale = 180 / Math.max(175, size);
-  const human = 175 * scale;
-  const creature = Math.max(size * scale, 1);
-  return `<h3>${t.compare}</h3>
-    <svg class="compare" viewBox="0 0 300 230" role="img" aria-label="${t.compare}">
-      <g class="human" transform="translate(${90 - 30 * human / 175} ${195 - human}) scale(${human / 175})">
-        <circle cx="30" cy="14" r="13"/>
-        <path d="M18 30h24q9 0 9 10v55h-9V55v120H32v-65h-4v65H18V55v40H9V40q0-10 9-10z"/>
-      </g>
-      <rect class="creature" x="185" y="${195 - creature}" width="50" height="${creature}"/>
-      <text x="90" y="212">${t.human}</text><text x="90" y="226">175 cm</text>
-      <text x="210" y="212">${s[lang].name}</text><text x="210" y="226">${size} cm</text>
-    </svg>`;
-}
-
-function renderModal() {
-  if (openIndex === null) return;
-  const s = data.species[openIndex];
-  const t = data.ui[lang];
-  const rows = [["latin", `<em>${s.latin}</em>`], ...["size", "diet", "areas", "safety"].map(k => [k, s[lang][k]])];
-  $("modalBody").innerHTML = `${media(s, 1000, s[lang].name)}
-    <div><span class="badge ${s.danger}">${t[s.danger]}</span><h2>${s[lang].name}</h2>
-      <dl>${rows.map(([k, v]) => `<dt>${t[k]}</dt><dd>${v}</dd>`).join("")}</dl>
-      <div class="aid"><h3>${t.aid}</h3><p>${s.firstAid[lang]}</p></div>
-      ${sizeChart(s)}<p class="credit">${creditLink(s)}</p></div>`;
-}
-
-function renderArrival() {
-  const t = data.ui[lang];
-  let total = 0, done = 0;
-  const steps = data.arrival[lang].map(([time, title, items], i) => {
-    let complete = true;
-    const list = items.map((item, j) => {
-      const key = `check-${countryId}-${i}-${j}`;
-      const checked = localStorage.getItem(key) === "1";
-      total++;
-      if (checked) done++; else complete = false;
-      return `<label><input type="checkbox" data-key="${key}" ${checked ? "checked" : ""}><span>${item}</span></label>`;
-    }).join("");
-    return `<li class="${complete ? "done" : ""}"><small>${time}</small><h3>${title}</h3>${list}</li>`;
+function renderCountrySwitcher() {
+  const box = document.getElementById("country-switcher");
+  box.innerHTML = countries.map((c) => {
+    const label = typeof c.name === "object" ? c.name[currentLang] : (c[currentLang] || c.id);
+    const flag = c.flagUrl || c.flag || "";
+    const active = c.id === currentCountry ? "active" : "";
+    return `
+      <button class="country-btn ${active}" data-id="${esc(c.id)}">
+        ${flag ? `<img src="${esc(flag)}" alt="" width="20">` : ""}
+        <span>${esc(label)}</span>
+      </button>
+    `;
   }).join("");
-  $("arrivalBox").innerHTML = `<h2>${data.arrival.airport}</h2><p>${t.done}: ${done}/${total}</p><ol class="timeline">${steps}</ol>`;
-}
 
-function renderAll() {
-  document.documentElement.lang = lang;
-  document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = data.ui[lang][el.dataset.i18n]; });
-  renderCountries();
-  renderProfile();
-  renderCards();
-  renderModal();
-  renderArrival();
-  renderQuiz();
-}
-
-function showView() {
-  const hash = location.hash.slice(1);
-  const view = ["atlas", "quiz", "arrival"].includes(hash) ? hash : "profile";
-  document.querySelectorAll(".view").forEach(v => { v.hidden = v.id !== view; });
-  document.querySelectorAll("[data-view]").forEach(a => a.classList.toggle("active", a.dataset.view === view));
-  window.scrollTo({ top: 0 });
-}
-
-async function loadJson(path) {
-  const res = await fetch(path);
-  if (!res.ok) throw new Error(`${path}: ${res.status}`);
-  return res.json();
+  box.querySelectorAll(".country-btn").forEach((btn) => {
+    btn.onclick = () => loadCountry(btn.dataset.id);
+  });
 }
 
 async function loadCountry(id) {
-  const token = ++loadId;
-  const country = shared.countries.find(c => c.id === id) || shared.countries[0];
-  const next = await loadJson(`data/${country.id}.json`);
-  if (token !== loadId) return;
-  next.ui = { az: { ...shared.ui.az, ...next.ui.az }, en: { ...shared.ui.en, ...next.ui.en } };
-  next.flagUrl = country.flagUrl;
-  data = next;
-  countryId = country.id;
-  localStorage.setItem("country", countryId);
-  region = "all";
-  openIndex = null;
-  clearInterval(timerId);
-  sim = newSim("intro");
-  simData = data.sim;
+  currentCountry = id;
+  selectedRegion = "all";
+  selectedType = "all";
+  renderCountrySwitcher();
+  const res = await fetch(`/data/${encodeURIComponent(id)}.json`);
+  currentData = await res.json();
   renderAll();
 }
 
-function fail(err) {
-  console.error(err);
-  alert("Məlumat yüklənmədi / Could not load data: " + err.message);
-}
+function renderAll() {
+  if (!currentData) return;
+  const ui = currentData.ui[currentLang];
 
-async function init() {
-  try {
-    shared = await loadJson("data/countries.json");
-    await loadCountry(countryId);
-  } catch (err) {
-    return fail(err);
+  document.getElementById("nav-profile").textContent = ui.tabProfile;
+  document.getElementById("nav-atlas").textContent = ui.tabAtlas;
+  document.getElementById("nav-sim").textContent = currentData.sim?.ui?.[currentLang]?.title || "Sim";
+  document.getElementById("nav-arrival").textContent = currentLang === "az" ? "Ölkəyə Giriş" : "Arrival Guide";
+
+  renderProfile();
+  renderAtlas();
+  renderArrival();
+  if (typeof window.renderSimulator === "function") {
+    window.renderSimulator(document.getElementById("tab-sim"), currentData, currentLang, wikiUrl);
   }
-  $("countries").addEventListener("click", e => {
-    const btn = e.target.closest("[data-country]");
-    if (btn) loadCountry(btn.dataset.country).catch(fail);
-  });
-  $("langBtn").addEventListener("click", () => {
-    lang = lang === "az" ? "en" : "az";
-    localStorage.setItem("lang", lang);
-    renderAll();
-  });
-  $("filters").addEventListener("click", e => {
-    const btn = e.target.closest("[data-region]");
-    if (btn) { region = btn.dataset.region; renderCards(); }
-  });
-  $("grid").addEventListener("click", e => {
-    const card = e.target.closest("[data-index]");
-    if (!card) return;
-    openIndex = Number(card.dataset.index);
-    renderModal();
-    $("modal").showModal();
-  });
-  $("arrivalBox").addEventListener("change", e => {
-    localStorage.setItem(e.target.dataset.key, e.target.checked ? "1" : "0");
-    renderArrival();
-  });
-  $("quizBox").addEventListener("click", handleQuiz);
-  $("closeBtn").addEventListener("click", () => $("modal").close());
-  $("modal").addEventListener("close", () => { openIndex = null; });
-  window.addEventListener("hashchange", showView);
-  showView();
 }
 
-window.addEventListener("DOMContentLoaded", init);
+function renderProfile() {
+  const ui = currentData.ui[currentLang];
+  const heroImg = wikiUrl(currentData.hero.file, 1400);
+  const el = document.getElementById("tab-profile");
+
+  el.innerHTML = `
+    <div class="hero-card">
+      <img class="hero-bg" src="${esc(heroImg)}" alt="${esc(ui.title)}">
+      <div class="hero-overlay">
+        <div class="hero-title-row">
+          <img src="${esc(currentData.flagUrl)}" alt="${esc(ui.flag)}" class="hero-flag">
+          <h1>${esc(ui.title)}</h1>
+        </div>
+        <p>${esc(ui.intro)}</p>
+      </div>
+    </div>
+    <p class="credit">${esc(ui.photo)}: ${esc(currentData.hero.credit)}</p>
+
+    <div class="stats-grid">
+      ${currentData.stats.map((st) => `
+        <div class="stat-card">
+          <span class="stat-label">${esc(st[currentLang][0])}</span>
+          <strong class="stat-val">${esc(st[currentLang][1])}</strong>
+        </div>
+      `).join("")}
+    </div>
+
+    <div class="sections-list">
+      ${currentData.sections.map((sec) => `
+        <article class="info-section">
+          <h2>${esc(sec[currentLang][0])}</h2>
+          <p>${esc(sec[currentLang][1])}</p>
+        </article>
+      `).join("")}
+    </div>
+
+    <button class="cta-btn" id="go-atlas">${esc(ui.cta)}</button>
+  `;
+
+  el.querySelector("#go-atlas").onclick = () => switchTab("atlas");
+}
+
+function renderAtlas() {
+  const ui = currentData.ui[currentLang];
+  const el = document.getElementById("tab-atlas");
+  const regions = ["all", ...(currentData.regions || [])];
+
+  const filtered = currentData.species.filter((s) => {
+    const regOk = selectedRegion === "all" || s.regions.includes(selectedRegion);
+    const typeOk = selectedType === "all" || s.type === selectedType;
+    return regOk && typeOk;
+  });
+
+  el.innerHTML = `
+    <div class="filters">
+      <div class="filter-group">
+        ${regions.map((r) => `
+          <button class="filter-btn ${selectedRegion === r ? "active" : ""}" data-reg="${esc(r)}">
+            ${esc(ui[r] || r)}
+          </button>
+        `).join("")}
+      </div>
+      <div class="filter-group">
+        ${["all", "fauna", "flora"].map((t) => `
+          <button class="filter-btn ${selectedType === t ? "active" : ""}" data-type="${esc(t)}">
+            ${esc(ui[t] || t)}
+          </button>
+        `).join("")}
+      </div>
+    </div>
+
+    ${filtered.length === 0 ? `<p>${esc(ui.empty)}</p>` : `
+      <div class="species-grid">
+        ${filtered.map((s) => {
+          const d = s[currentLang];
+          const idx = currentData.species.indexOf(s);
+          const regNames = s.regions.map((r) => ui[r] || r).join(", ");
+          return `
+            <article class="species-card" data-idx="${idx}">
+              <img src="${esc(wikiUrl(s.file, 600))}" alt="${esc(d.name)}">
+              <div class="card-body">
+                <span class="badge ${esc(s.danger)}">${esc(ui[s.danger])}</span>
+                <h3>${esc(d.name)}</h3>
+                <small>${esc(ui[s.type])} | ${esc(regNames)}</small>
+                <p>${esc(d.text)}</p>
+              </div>
+            </article>
+          `;
+        }).join("")}
+      </div>
+    `}
+  `;
+
+  el.querySelectorAll("[data-reg]").forEach((btn) => {
+    btn.onclick = () => {
+      selectedRegion = btn.dataset.reg;
+      renderAtlas();
+    };
+  });
+
+  el.querySelectorAll("[data-type]").forEach((btn) => {
+    btn.onclick = () => {
+      selectedType = btn.dataset.type;
+      renderAtlas();
+    };
+  });
+
+  el.querySelectorAll(".species-card").forEach((card) => {
+    card.onclick = () => openSpeciesModal(currentData.species[Number(card.dataset.idx)]);
+  });
+}
+
+function openSpeciesModal(s) {
+  const ui = currentData.ui[currentLang];
+  const d = s[currentLang];
+  const modal = document.getElementById("species-modal");
+
+  modal.innerHTML = `
+    <div class="modal-inner">
+      <img src="${esc(wikiUrl(s.file, 900))}" alt="${esc(d.name)}">
+      <h2>${esc(d.name)}</h2>
+      <p><strong>${esc(ui.latin)}:</strong> <em>${esc(s.latin)}</em></p>
+      <p><strong>${esc(ui.size)}:</strong> ${esc(d.size)}</p>
+      <p><strong>${esc(ui.diet)}:</strong> ${esc(d.diet)}</p>
+      <p><strong>${esc(ui.areas)}:</strong> ${esc(d.areas)}</p>
+      <p><strong>${esc(ui.safety)}:</strong> ${esc(d.safety)}</p>
+      ${s.firstAid ? `<p><strong>112 / First Aid:</strong> ${esc(s.firstAid[currentLang])}</p>` : ""}
+      <small>${esc(ui.photo)}: ${esc(s.credit)}</small>
+      <button id="close-modal" class="cta-btn">${esc(ui.close)}</button>
+    </div>
+  `;
+
+  modal.showModal();
+  modal.querySelector("#close-modal").onclick = () => modal.close();
+}
+
+function renderArrival() {
+  const el = document.getElementById("tab-arrival");
+  const arr = currentData.arrival;
+  if (!arr) {
+    el.innerHTML = "";
+    return;
+  }
+
+  const steps = arr[currentLang] || [];
+  el.innerHTML = `
+    <div class="arrival-wrap">
+      <h2>✈️ ${esc(arr.airport)}</h2>
+      <div class="arrival-list">
+        ${steps.map(([time, title, items]) => `
+          <div class="arrival-card">
+            <span class="time-badge">${esc(time)}</span>
+            <h3>${esc(title)}</h3>
+            <ul>
+              ${items.map((item) => `<li>${esc(item)}</li>`).join("")}
+            </ul>
+          </div>
+        `).join("")}
+      </div>
+    </div>
+  `;
+}
+
+function switchTab(tabName) {
+  document.querySelectorAll(".nav-btn").forEach((b) => {
+    b.classList.toggle("active", b.dataset.tab === tabName);
+  });
+  document.querySelectorAll(".tab-panel").forEach((p) => {
+    p.classList.toggle("active", p.id === `tab-${tabName}`);
+  });
+}
+
+function bindEvents() {
+  document.querySelectorAll(".nav-btn").forEach((btn) => {
+    btn.onclick = () => switchTab(btn.dataset.tab);
+  });
+
+  document.getElementById("lang-toggle").onclick = () => {
+    currentLang = currentLang === "az" ? "en" : "az";
+    renderCountrySwitcher();
+    renderAll();
+  };
+}
+
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("/sw.js");
+}
+
+init();
