@@ -33,7 +33,7 @@ const COUNTRY_MAPS = {
         lx: 255, ly: 85
       },
       {
-        id: "outback",
+        id: "desert",
         d: "M 105,120 Q 255,105 365,130 L 360,245 Q 230,255 100,235 Z",
         lx: 235, ly: 185
       },
