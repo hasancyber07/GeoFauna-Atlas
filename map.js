@@ -48,8 +48,34 @@ const COUNTRY_MAPS = {
         lx: 135, ly: 268
       }
     ]
+  },
+  brazil: {
+    viewBox: "0 0 520 360",
+    zones: [
+      {
+        id: "amazon",
+        d: "M 75,85 Q 195,45 315,90 L 295,180 Q 185,170 85,155 Z",
+        lx: 190, ly: 125
+      },
+      {
+        id: "pantanal",
+        d: "M 135,165 L 235,175 L 225,260 Q 160,255 135,220 Z",
+        lx: 185, ly: 215
+      },
+      {
+        id: "cerrado",
+        d: "M 235,175 L 345,145 L 355,245 L 225,260 Z",
+        lx: 290, ly: 205
+      },
+      {
+        id: "atlantic",
+        d: "M 315,90 Q 425,115 445,185 Q 410,275 310,320 L 265,295 L 355,245 L 345,145 Z",
+        lx: 385, ly: 210
+      }
+    ]
   }
 };
+
 
 window.renderCountryMap = function (countryId, activeRegion, ui, lang) {
   const cfg = COUNTRY_MAPS[countryId];

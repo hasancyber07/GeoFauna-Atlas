@@ -1,0 +1,399 @@
+{
+  "ui": {
+    "az": {
+      "tabProfile": "Ölkə Profili",
+      "tabAtlas": "Flora və Fauna",
+      "title": "Braziliya",
+      "flag": "Bayraq",
+      "intro": "Amazon meşələrindən Atlantik sahillərinə uzanan biomüxtəliflik mərkəzi.",
+      "cta": "Braziliyanın Flora və Faunasını Kəşf Et →",
+      "all": "Hamısı",
+      "amazon": "Amazon meşələri",
+      "pantanal": "Pantanal bataqlığı",
+      "cerrado": "Serrado savannası",
+      "atlantic": "Atlantik sahili",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Zərərsiz",
+      "venomous": "Zəhərli",
+      "deadly": "Çox təhlükəli",
+      "latin": "Elmi adı",
+      "size": "Ölçüsü/çəkisi",
+      "diet": "Qidalanması",
+      "areas": "Yaşadığı ərazilər",
+      "safety": "Təhlükəsizlik tövsiyəsi",
+      "photo": "Foto",
+      "empty": "Bu bölgə üzrə məlumat yoxdur.",
+      "close": "Bağla"
+    },
+    "en": {
+      "tabProfile": "Country Profile",
+      "tabAtlas": "Flora and Fauna",
+      "title": "Brazil",
+      "flag": "Flag",
+      "intro": "A biodiversity powerhouse from the Amazon rainforest to the Atlantic coast.",
+      "cta": "Explore Brazil's Flora and Fauna →",
+      "all": "All",
+      "amazon": "Amazon Rainforest",
+      "pantanal": "Pantanal Wetlands",
+      "cerrado": "Cerrado Savanna",
+      "atlantic": "Atlantic Coast",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Harmless",
+      "venomous": "Venomous",
+      "deadly": "Very dangerous",
+      "latin": "Scientific name",
+      "size": "Size/weight",
+      "diet": "Diet",
+      "areas": "Where it lives",
+      "safety": "Safety advice",
+      "photo": "Photo",
+      "empty": "No entries for this region.",
+      "close": "Close"
+    }
+  },
+  "flagUrl": "https://flagcdn.com",
+  "hero": {
+    "file": "Iguazu Falls from Brazil.jpg",
+    "credit": "Wikimedia Commons"
+  },
+  "stats": [
+    { "az": ["Paytaxt", "Braziliya (Brasília)"], "en": ["Capital", "Brasília"] },
+    { "az": ["Ən böyük şəhərlər", "San-Paulu və Rio-de-Janeyro"], "en": ["Largest cities", "São Paulo and Rio de Janeiro"] },
+    { "az": ["Əhali", "Təxminən 212 milyon"], "en": ["Population", "About 212 million"] },
+    { "az": ["Rəsmi dil", "Portuqal dili"], "en": ["Official language", "Portuguese"] },
+    { "az": ["Valyuta", "Braziliya realı (BRL)"], "en": ["Currency", "Brazilian real (BRL)"] },
+    { "az": ["Ərazi", "8,51 milyon km²"], "en": ["Area", "8.51 million km²"] }
+  ],
+  "sections": [
+    {
+      "az": [
+        "Tarixi icmal",
+        "Avropalıların gəlişindən əvvəl Braziliyada milyonlarla yerli qəbilə nümayəndəsi yaşayırdı. 1500-cü ildə portuqaliyalı dənizçi Pedru Alvareş Kabral sahilə çıxdı. 1822-ci ildə ölkə Portuqaliyadan müstəqillik qazandı, 1889-cu ildə isə respublika elan edildi. Bu gün Braziliya Cənubi Amerikanın ən böyük ölkəsidir."
+      ],
+      "en": [
+        "Historical overview",
+        "Millions of Indigenous peoples lived in Brazil prior to European arrival. In 1500, Portuguese navigator Pedro Álvares Cabral claimed the land. Brazil gained independence from Portugal in 1822 and became a republic in 1889. Today it is the largest country in South America."
+      ]
+    },
+    {
+      "az": [
+        "Coğrafiya və iqlim qurşaqları",
+        "Braziliya Yer kürəsindəki ən zəngin biomüxtəlifliyə malik ölkədir. Şimalda dünyanın ən böyük tropik meşəsi olan Amazon hövzəsi, mərkəzdə geniş Serrado savannası, cənub-qərbdə dünyanın ən böyük bataqlığı olan Pantanal, şərqdə isə 7400 km-dən uzun Atlantik okeanı sahili yerləşir."
+      ],
+      "en": [
+        "Geography and climate zones",
+        "Brazil holds the highest biodiversity on Earth. The north is dominated by the Amazon Basin, the world's largest tropical rainforest; the center features the vast Cerrado savanna; the southwest hosts the Pantanal wetlands; and the east stretches along over 7,400 km of Atlantic coastline."
+      ]
+    },
+    {
+      "az": [
+        "Mədəniyyət və həyat tərzi",
+        "Samba musiqisi, karnaval ənənələri, futbol sevgisi və çimərlik mədəniyyəti Braziliya həyatının ayrılmaz hissəsidir. Rio-de-Janeyrodakı İsa Məsih heykəli və Kopakabana çimərliyi, eləcə də Amazon mətbəxinin ekzotik meyvələri ölkəni unikal edir."
+      ],
+      "en": [
+        "Culture and lifestyle",
+        "Samba music, Carnival celebrations, passion for football, and beach culture are central to Brazilian life. Rio de Janeiro's Christ the Redeemer statue and Copacabana beach, alongside exotic Amazonian cuisine, define its vibrant identity."
+      ]
+    }
+  ],
+  "species": [
+    {
+      "type": "fauna",
+      "danger": "deadly",
+      "regions": ["amazon", "pantanal"],
+      "latin": "Panthera onca",
+      "file": "Jaguar (Panthera onca palustris) male Rio Negro 2.jpg",
+      "credit": "Charles J. Sharp, CC BY-SA 4.0",
+      "az": {
+        "name": "Yaquar",
+        "text": "Amerika qitəsinin ən iri pişikkimisi və ən güclü dişləmə qüvvəsinə malik yırtıcısı.",
+        "size": "110–185 sm (quyruqsuz), 56–96 kq",
+        "diet": "Kapibara, kayman, pekari və balıqlar",
+        "areas": "Amazon meşələri və Pantanal bataqlığı",
+        "safety": "Suya yaxın ərazilərdə gecə saatlarında tək gəzməyin. Qarşılaşsanız qaçmayın, göz təmasını saxlayaraq yavaşca geri çəkilin."
+      },
+      "en": {
+        "name": "Jaguar",
+        "text": "The largest cat in the Americas with the strongest bite force among big cats.",
+        "size": "110–185 cm (excluding tail), 56–96 kg",
+        "diet": "Capybaras, caimans, peccaries, and fish",
+        "areas": "Amazon Rainforest and Pantanal Wetlands",
+        "safety": "Avoid walking alone near water at night. If encountered, do not run; maintain eye contact and back away slowly."
+      },
+      "heightOrLengthCm": 170,
+      "firstAid": {
+        "az": "Hücum halında özünüzü iri göstərməyə çalışın, əlinizdəki əşyalarla müqavimət göstərin. Qanaxmanı sıxın və təcili yardıma (192) zəng edin.",
+        "en": "If attacked, try to appear larger and fight back with any available object. Apply firm pressure to bleeding and call emergency services (192)."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "deadly",
+      "regions": ["amazon", "pantanal"],
+      "latin": "Eunectes murinus",
+      "file": "Eunectes murinus2.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Yaşıl anakonda",
+        "text": "Dünyanın ən ağır və ən iri boğucu ilanı.",
+        "size": "4,5–6 m (bəzən daha uzun), 70–150 kq",
+        "diet": "Kapibara, maral, kayman və su quşları",
+        "areas": "Amazon və Pantanalın sakit çayları, bataqlıqları",
+        "safety": "Zəhərli deyil, lakin nəhəng əzələ gücü ilə boğur. Dayaz və bulanıq sularda diqqətli olun."
+      },
+      "en": {
+        "name": "Green anaconda",
+        "text": "The heaviest and largest constrictor snake in the world.",
+        "size": "4.5–6 m (occasionally longer), 70–150 kg",
+        "diet": "Capybaras, deer, caimans, and waterbirds",
+        "areas": "Slow-moving rivers and swamps of the Amazon and Pantanal",
+        "safety": "Non-venomous, but subdues prey through immense constriction. Stay alert in shallow, murky waters."
+      },
+      "heightOrLengthCm": 550,
+      "firstAid": {
+        "az": "Əgər bədənə dolanmağa başlasa, dərhal quyruq ucundan tutub açmağa çalışın. Kömək çağırın və 192-yə zəng edin.",
+        "en": "If it begins to coil, immediately unwrap starting from the tip of the tail. Call for help and dial 192."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "venomous",
+      "regions": ["amazon"],
+      "latin": "Dendrobates tinctorius",
+      "file": "Dendrobates tinctorius - Basel Zoo 2012.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Zəhərli ağac qurbağası",
+        "text": "Parlaq rəngləri ilə yırtıcılara zəhərli olduğunu xəbərdar edən kiçik amfibiya.",
+        "size": "3–5 sm, 3–10 q",
+        "diet": "Qarışqalar, termitlər və kiçik həşəratlar",
+        "areas": "Amazon tropik meşələrinin rütubətli döşəməsi",
+        "safety": "Heç vaxt çılpaq əllə toxunmayın; dərisindəki alkaloid zəhər açıq yaradan və ya selikli qişadan keçə bilər."
+      },
+      "en": {
+        "name": "Poison dart frog",
+        "text": "A brightly colored amphibian whose vibrant skin warns predators of its toxicity.",
+        "size": "3–5 cm, 3–10 g",
+        "diet": "Ants, termites, and tiny insects",
+        "areas": "Humid forest floor of the Amazon Rainforest",
+        "safety": "Never touch with bare hands; skin toxins can enter through cuts or mucous membranes."
+      },
+      "heightOrLengthCm": 5,
+      "firstAid": {
+        "az": "Toxunduqdan sonra əllərinizi dərhal bol su ilə yuyun, gözə və ağıza vurmayın. Ürəkbulanma və ya keyimə olarsa, 192-yə zəng edin.",
+        "en": "Wash hands thoroughly with water immediately after contact; keep away from eyes and mouth. Call 192 if numbness or nausea occurs."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": ["pantanal", "cerrado", "amazon"],
+      "latin": "Hydrochoerus hydrochaeris",
+      "file": "Capybara (Hydrochoerus hydrochaeris).JPG",
+      "credit": "Charles J. Sharp, CC BY-SA 4.0",
+      "az": {
+        "name": "Kapibara",
+        "text": "Dünyanın ən iri gəmiricisi və sakit təbiətli su sevər heyvanı.",
+        "size": "105–135 sm, 35–66 kq",
+        "diet": "Su bitkiləri, otlar və ağac qabıqları",
+        "areas": "Pantanal bataqlığı və Cənubi Amerikanın çay sahilləri",
+        "safety": "Ümumiyyətlə sakitdir, lakin balaları yanında olduqda məsafə saxlayın və yemləməyin."
+      },
+      "en": {
+        "name": "Capybara",
+        "text": "The world's largest living rodent, known for its calm, semi-aquatic lifestyle.",
+        "size": "105–135 cm, 35–66 kg",
+        "diet": "Aquatic plants, grasses, and tree bark",
+        "areas": "Pantanal wetlands and riverbanks across South America",
+        "safety": "Generally docile, but keep a respectful distance when pups are present and do not feed."
+      },
+      "heightOrLengthCm": 120,
+      "firstAid": {
+        "az": "Qorxudulduqda kəskin ön dişləri ilə dişləyə bilər; yaranı sabunlu su ilə yuyub dezinfeksiya edin.",
+        "en": "Can bite with sharp incisors if cornered; wash any bite thoroughly with soap and water and disinfect."
+      }
+    },
+    {
+      "type": "flora",
+      "danger": "harmless",
+      "regions": ["amazon"],
+      "latin": "Victoria amazonica",
+      "file": "Victoria amazonica - Botanical Garden - Coimbra, Portugal - DSC02512.JPG",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Viktoriya amazonika suzanbağı",
+        "text": "Diametri 3 metrə çatan nəhəng üzən yarpaqlara malik su bitkisi.",
+        "size": "Yarpaq diametri 2,5–3 m; 40 kq-a qədər çəki saxlaya bilir",
+        "diet": "Fotosintez; çay suyundan minerallar",
+        "areas": "Amazon çayının sakit körfəzləri",
+        "safety": "Yarpaqların alt hissəsi iti tikanlarla örtülüdür; əl uzatmayın."
+      },
+      "en": {
+        "name": "Giant Amazon waterlily",
+        "text": "An aquatic plant with massive floating leaves reaching up to 3 meters across.",
+        "size": "Leaf diameter 2.5–3 m; can support up to 40 kg",
+        "diet": "Photosynthesis; nutrients from river water",
+        "areas": "Calm oxbow lakes and backwaters of the Amazon River",
+        "safety": "The underside of the leaves is covered in sharp spines; do not reach underneath."
+      },
+      "heightOrLengthCm": 300,
+      "firstAid": {
+        "az": "Tikan batarsa, tikanları təmiz maqqaşla çıxarın və yeri antiseptiklə silin.",
+        "en": "If pricked by spines, remove them with clean tweezers and clean the skin with antiseptic."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": ["atlantic", "amazon"],
+      "latin": "Ramphastos toco",
+      "file": "Toucan (Ramphastos toco).jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Böyük tukan",
+        "text": "Nəhəng narıncı dimdiyi ilə tanınan tropik meşə quşu.",
+        "size": "55–65 sm (dimdiyi 19 sm-ə qədər), 500–860 q",
+        "diet": "Tropik meyvələr, həşəratlar və kiçik sürünənlər",
+        "areas": "Atlantik meşələri, Serrado və Amazon kənarları",
+        "safety": "İnsanlar üçün təhlükəsizdir; yemləməyin və təbii mühitində müşahidə edin."
+      },
+      "en": {
+        "name": "Toco toucan",
+        "text": "An iconic tropical bird famous for its oversized orange bill.",
+        "size": "55–65 cm (bill up to 19 cm), 500–860 g",
+        "diet": "Tropical fruits, insects, and small reptiles",
+        "areas": "Atlantic Forest, Cerrado, and Amazon edges",
+        "safety": "Harmless to humans; do not feed and observe from a distance."
+      },
+      "heightOrLengthCm": 60,
+      "firstAid": {
+        "az": "Zərərsiz növdür; təsadüfi dimdik cızığı olarsa, sabunlu su ilə yumaq kifayətdir.",
+        "en": "Harmless species; simply wash with soap and water in case of an accidental scratch."
+      }
+    }
+  ],
+  "regions": ["amazon", "pantanal", "cerrado", "atlantic"],
+  "sim": {
+    "ui": {
+      "az": {
+        "title": "Sağqalma Simulyatoru",
+        "intro": "Amazon və Pantanal vəhşi təbiətində üç kritik an. Hər qərar üçün 12 saniyən var.",
+        "start": "Simulyasiyaya başla",
+        "hp": "Can",
+        "pulse": "Nəbz",
+        "time": "Vaxt",
+        "frozen": "Qorxudan donub qalırsan. Vaxt bitir və yaralanırsan.",
+        "next": "Davam et",
+        "finish": "Nəticəni gör",
+        "again": "Yenidən cəhd et",
+        "dead": "Təbiətə məğlub oldun",
+        "soundOn": "Səsi aç",
+        "soundOff": "Səsi bağla",
+        "ranks": [
+          "Kopakabana Çimərliyindən Ayrılmasan Yaxşıdır",
+          "Cəsur Cəngəllik Səyyahı",
+          "Əsl Amazon Bələdçisi"
+        ]
+      },
+      "en": {
+        "title": "Survival Simulator",
+        "intro": "Three critical moments in the Amazon and Pantanal wild. You have 12 seconds for each decision.",
+        "start": "Start simulation",
+        "hp": "Health",
+        "pulse": "Pulse",
+        "time": "Time",
+        "frozen": "You freeze in fear. Time runs out and you get hurt.",
+        "next": "Continue",
+        "finish": "See result",
+        "again": "Try again",
+        "dead": "Nature has beaten you",
+        "soundOn": "Sound on",
+        "soundOff": "Sound off",
+        "ranks": [
+          "Better Stay on Copacabana Beach",
+          "Cautious Jungle Explorer",
+          "True Amazon Guide"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "file": "Jaguar (Panthera onca palustris) male Rio Negro 2.jpg",
+        "answer": 1,
+        "az": {
+          "text": "Pantanal çayının kənarında alatoranlıqda irəliləyərkən sıx otların arasından iri bir yaquar çıxır və sənə tərəf baxır...",
+          "options": [
+            ["Arxamı çevirib var gücümlə qaçıram", "Yaquar saatda 80 km sürətlə qaça bilir; qaçmaq onun ov instinktini oyadır."],
+            ["Göz təmasını saxlayaraq, qollarımı qaldırıb yavaşca geri çəkilirəm", "Özünü iri göstərmək və sakitcə uzaqlaşmaq yaquarı geri çəkilməyə vadar edir."],
+            ["Yaxınlıqdakı çaya tullanıb üzməyə başlayıram", "Yaquarlar əla üzgüçüdür və suda ovlamaqda çox ustadırlar."]
+          ]
+        },
+        "en": {
+          "text": "Walking along a Pantanal riverbank at dusk, a large jaguar emerges from tall grass and locks eyes with you...",
+          "options": [
+            ["I turn my back and sprint away", "Jaguars can run up to 80 km/h; running triggers their chase instinct."],
+            ["I maintain eye contact, raise my arms, and back away slowly", "Appearing larger and retreating calmly convinces the jaguar to stand down."],
+            ["I jump into the river and swim away", "Jaguars are powerful swimmers and regularly hunt in water."]
+          ]
+        }
+      },
+      {
+        "file": "Dendrobates tinctorius - Basel Zoo 2012.jpg",
+        "answer": 2,
+        "az": {
+          "text": "Amazon cəngəlliyində nəm yarpaqların üzərində parlaq göy və sarı rəngli kiçik bir qurbağa görürsən...",
+          "options": [
+            ["Əlimə götürüb yaxından şəklini çəkirəm", "Qurbağanın dərisindəki güclü zəhər əlindəki kiçik cızıqdan qana keçir."],
+            ["Yarpaqla götürüb çantama qoyuram", "Zəhərli qurbağaya toxunmaq və onu narahat etmək həm təhlükəlidir, həm də qanunsuzdur."],
+            ["Toxunmuram və məsafədən şəklini çəkirəm", "Parlaq rənglərin xəbərdarlığına əməl edirsən və tam təhlükəsiz qalırsan."]
+          ]
+        },
+        "en": {
+          "text": "On damp leaves in the Amazon jungle, you spot a tiny, brightly colored blue-and-yellow frog...",
+          "options": [
+            ["I pick it up with my bare hand for a close-up photo", "Potent alkaloid toxins on its skin absorb through a tiny scratch on your hand."],
+            ["I scoop it with a leaf to keep it", "Handling toxic wildlife is dangerous and illegal."],
+            ["I leave it untouched and photograph from a distance", "You heed its warning colors and stay completely safe."]
+          ]
+        }
+      },
+      {
+        "file": "Iguazu Falls from Brazil.jpg",
+        "answer": 0,
+        "az": {
+          "text": "Amazon meşəsində bələdçidən bir qədər aralı düşürsən və güclü tropik leysan yağışı başlayır...",
+          "options": [
+            ["Olduğum yerdə qalıb fit və ya parlaq geyimlə siqnal verirəm", "Hərəkət etməmək bələdçinin səni tez tapmasına imkan verir və azmağın qarşısını alır."],
+            ["Qalın meşənin dərinliyinə doğru sürətlə qaçıram", "Tropik meşədə istiqaməti itirmək çox asandır və cığırdan tam uzaqlaşırsan."],
+            ["Çay suyundan içərək yoluma davam edirəm", "Təmizlənməmiş çay suyu ağır mədə-bağırsaq infeksiyalarına səbəb olur."]
+          ]
+        },
+        "en": {
+          "text": "You fall behind your guide in the Amazon rainforest just as a heavy tropical downpour begins...",
+          "options": [
+            ["I stay put and signal with a whistle or bright clothing", "Staying in one place allows your guide to locate you quickly without getting lost."],
+            ["I run deeper into the dense forest", "Orientation is easily lost in dense jungle, taking you further off the trail."],
+            ["I drink untreated river water and keep walking", "Untreated river water causes severe waterborne illness."]
+          ]
+        }
+      }
+    ]
+  },
+  "arrival": {
+    "airport": "São Paulo/Guarulhos International Airport (GRU)",
+    "az": [
+      ["0–30 dəq", "Sərhəd və gömrük nəzarəti", ["Pasport nəzarətindən keçin və giriş möhürünü yoxlayın", "10 000 BRL-dən artıq nağd pul və ya kənd təsərrüfatı məhsulları varsa bəyan edin"]],
+      ["30–45 dəq", "SİM kart və valyuta", ["Vivo, Claro və ya TIM operatorlarından turist SİM kartı / eSIM alın", "Braziliya realı (BRL) çıxarın və ya beynəlxalq bank kartınızı aktivləşdirin"]],
+      ["45–80 dəq", "Şəhər mərkəzinə", ["CPTM Airport Express qatarı və ya rəsmi hava limanı taksiləri (Guarucoop) ilə şəhərə gedin", "Təhlükəsizlik üçün yalnız rəsmi taksi və ya Uber tətbiqindən istifadə edin"]],
+      ["İlk gün", "Qızıl qaydalar", ["Təcili yardım: 192 (Tibbi yardım) və 190 (Polis)", "Amazon bölgəsinə gedirsinizsə, sarı qızdırma peyvəndi sertifikatını yanınızda saxlayın", "Yalnız qablaşdırılmış su için və ağcaqanad əleyhinə vasitələrdən istifadə edin"]]
+    ],
+    "en": [
+      ["0–30 min", "Border and customs control", ["Clear passport control and check your entry stamp", "Declare cash over 10,000 BRL or agricultural products at customs"]],
+      ["30–45 min", "SIM card and currency", ["Get a tourist SIM or eSIM from Vivo, Claro, or TIM", "Withdraw Brazilian reais (BRL) or ensure your international card is enabled"]],
+      ["45–80 min", "To the city center", ["Take the CPTM Airport Express train or official Guarucoop airport taxis", "Use official taxi stands or Uber for safe, metered rides"]],
+      ["Day one", "Golden rules", ["Emergency numbers: 192 (Ambulance) and 190 (Police)", "Carry your Yellow Fever vaccination certificate if traveling to the Amazon region", "Drink only bottled water and use insect repellent"]]
+    ]
+  }
+}
