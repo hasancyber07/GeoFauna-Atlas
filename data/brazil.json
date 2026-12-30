@@ -55,7 +55,7 @@
   },
   "flagUrl": "https://flagcdn.com",
   "hero": {
-    "file": "Iguazu Falls from Brazil.jpg",
+    "file": "Aerial view of the Statue of Christ the Redeemer.jpg",
     "credit": "Wikimedia Commons"
   },
   "stats": [
@@ -104,7 +104,7 @@
       "danger": "deadly",
       "regions": ["amazon", "pantanal"],
       "latin": "Panthera onca",
-      "file": "Jaguar (Panthera onca palustris) male Rio Negro 2.jpg",
+      "file": "Jaguar animal panthera onca.jpg",
       "credit": "Charles J. Sharp, CC BY-SA 4.0",
       "az": {
         "name": "Yaquar",
@@ -133,7 +133,7 @@
       "danger": "deadly",
       "regions": ["amazon", "pantanal"],
       "latin": "Eunectes murinus",
-      "file": "Eunectes murinus2.jpg",
+      "file": "Green-anaconda.jpg",
       "credit": "Wikimedia Commons",
       "az": {
         "name": "Yaşıl anakonda",
@@ -162,7 +162,7 @@
       "danger": "venomous",
       "regions": ["amazon"],
       "latin": "Dendrobates tinctorius",
-      "file": "Dendrobates tinctorius - Basel Zoo 2012.jpg",
+      "file": "Dendrobates azureus (Dendrobates tinctorius).jpg",
       "credit": "Wikimedia Commons",
       "az": {
         "name": "Zəhərli ağac qurbağası",
@@ -191,7 +191,7 @@
       "danger": "harmless",
       "regions": ["pantanal", "cerrado", "amazon"],
       "latin": "Hydrochoerus hydrochaeris",
-      "file": "Capybara (Hydrochoerus hydrochaeris).JPG",
+      "file": "Capybara (Hydrochoerus hydrochaeris).jpg",
       "credit": "Charles J. Sharp, CC BY-SA 4.0",
       "az": {
         "name": "Kapibara",
@@ -220,7 +220,7 @@
       "danger": "harmless",
       "regions": ["amazon"],
       "latin": "Victoria amazonica",
-      "file": "Victoria amazonica - Botanical Garden - Coimbra, Portugal - DSC02512.JPG",
+      "file": "Victoria amazonica JPG01.jpg",
       "credit": "Wikimedia Commons",
       "az": {
         "name": "Viktoriya amazonika suzanbağı",
@@ -249,7 +249,7 @@
       "danger": "harmless",
       "regions": ["atlantic", "amazon"],
       "latin": "Ramphastos toco",
-      "file": "Toucan (Ramphastos toco).jpg",
+      "file": "Toco Toucan (Ramphastos toco) - 48153967707.jpg",
       "credit": "Wikimedia Commons",
       "az": {
         "name": "Böyük tukan",
@@ -320,7 +320,7 @@
     },
     "scenes": [
       {
-        "file": "Jaguar (Panthera onca palustris) male Rio Negro 2.jpg",
+        "file": "Jaguar animal panthera onca.jpg",
         "answer": 1,
         "az": {
           "text": "Pantanal çayının kənarında alatoranlıqda irəliləyərkən sıx otların arasından iri bir yaquar çıxır və sənə tərəf baxır...",
@@ -340,7 +340,7 @@
         }
       },
       {
-        "file": "Dendrobates tinctorius - Basel Zoo 2012.jpg",
+        "file": "Dendrobates azureus (Dendrobates tinctorius).jpg",
         "answer": 2,
         "az": {
           "text": "Amazon cəngəlliyində nəm yarpaqların üzərində parlaq göy və sarı rəngli kiçik bir qurbağa görürsən...",
@@ -360,7 +360,7 @@
         }
       },
       {
-        "file": "Iguazu Falls from Brazil.jpg",
+        "file":"00 1838 Iguazu Falls from the Brazilian side.jpg",
         "answer": 0,
         "az": {
           "text": "Amazon meşəsində bələdçidən bir qədər aralı düşürsən və güclü tropik leysan yağışı başlayır...",
