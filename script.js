@@ -130,6 +130,12 @@ function renderModal() {
   const watchLabel = lang === "az" ? "🎬 Nat Geo Wild-da izlə ↗" : "🎬 Watch on Nat Geo Wild ↗";
   const ytQuery = encodeURIComponent(`Nat Geo Wild ${s.en.name} ${s.latin}`);
     const ytUrl = "https://www.youtube." + "com/results?search_query=" + ytQuery;
+      const playText = lang === "az" ? "🔊 Səsini dinlə" : "🔊 Listen to call";
+  const stopText = lang === "az" ? "⏹ Dayandır" : "⏹ Stop audio";
+  const audioBtn = s.audio
+    ? `<button type="button" id="bioAudioBtn" class="btn-audio">${esc(playText)}</button>`
+    : "";
+
 
   const rows = [
     ["latin", `<em>${esc(s.latin)}</em>`],
@@ -146,6 +152,7 @@ function renderModal() {
       <div class="aid"><h3>${esc(t.aid)}</h3><p>${esc(s.firstAid[lang])}</p></div>
       ${sizeChart(s)}
       <div class="modal-actions">
+         ${audioBtn}
         <a href="${ytUrl}" target="_blank" rel="noopener noreferrer" class="btn-natgeo">${esc(watchLabel)}</a>
       </div>
       <p class="credit">${creditLink(s)}</p>
@@ -160,6 +167,32 @@ function renderModal() {
       } catch (_) {}
     };
   }
+    const bioBtn = $("bioAudioBtn");
+  if (bioBtn && s.audio) {
+    bioBtn.onclick = () => {
+      if (activeAudio) {
+        activeAudio.pause();
+        activeAudio = null;
+        bioBtn.textContent = playText;
+        bioBtn.classList.remove("playing");
+        return;
+      }
+      activeAudio = new Audio(audioUrl(s.audio));
+      bioBtn.textContent = stopText;
+      bioBtn.classList.add("playing");
+      activeAudio.play().catch(() => {
+        bioBtn.textContent = playText;
+        bioBtn.classList.remove("playing");
+        activeAudio = null;
+      });
+      activeAudio.onended = () => {
+        bioBtn.textContent = playText;
+        bioBtn.classList.remove("playing");
+        activeAudio = null;
+      };
+    };
+  }
+
 }
 function renderArrival() {
   const t = data.ui[lang];
@@ -347,11 +380,16 @@ async function init() {
   $("quizBox").addEventListener("click", handleQuiz);
   $("closeBtn").addEventListener("click", () => $("modal").close());
   $("modal").addEventListener("close", () => {
+    if (activeAudio) {
+      activeAudio.pause();
+      activeAudio = null;
+    }
     openIndex = null;
     if (location.hash.includes("/atlas/")) {
       history.replaceState(null, "", "#atlas");
     }
   });
+
 
   window.addEventListener("hashchange", () => handleRoute().catch(fail));
   await handleRoute();

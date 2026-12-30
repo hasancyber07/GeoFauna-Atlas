@@ -141,4 +141,30 @@ body.night-vision #grid .card {
 body.night-vision #grid .card img {
   filter: sepia(100%) hue-rotate(85deg) saturate(260%) contrast(1.15) brightness(0.85);
 }
+/* Bio-Audio Səs Düyməsi */
+.btn-audio {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: 8px;
+  border: 1px solid #3fa65b;
+  background: rgba(63, 166, 91, 0.14);
+  color: #3fa65b;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+.btn-audio:hover,
+.btn-audio.playing {
+  background: #3fa65b;
+  color: #0d1a14;
+}
+.modal-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 14px 0 6px;
+}
 
