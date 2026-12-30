@@ -30,8 +30,6 @@ let lang = localStorage.getItem("lang") === "en" ? "en" : "az";
 let countryId = localStorage.getItem("country") || "australia";
 let region = "all";
 let dangerFilter = "all";
-  nightMode = false;
-  document.body.classList.remove("night-vision");
 let searchQuery = "";
 let nightMode = false;
 let openIndex = null;
@@ -250,6 +248,8 @@ async function loadCountry(id, updateHash = true) {
   region = "all";
   dangerFilter = "all";
   searchQuery = "";
+   nightMode = false;
+  document.body.classList.remove("night-vision");
   openIndex = null;
   if (typeof timerId !== "undefined") clearInterval(timerId);
   if (typeof newSim === "function") {
