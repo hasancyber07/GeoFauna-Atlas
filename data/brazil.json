@@ -135,6 +135,8 @@
       "danger": "deadly",
       "regions": ["amazon", "pantanal"],
       "latin": "Eunectes murinus",
+      
+
       "nocturnal": true,
       "file": "Green-anaconda.jpg",
       "credit": "Wikimedia Commons",
@@ -165,6 +167,7 @@
       "danger": "venomous",
       "regions": ["amazon"],
       "latin": "Dendrobates tinctorius",
+      "audio": "Frog sounds.ogg",
       "file": "Dendrobates azureus (Dendrobates tinctorius).jpg",
       "credit": "Wikimedia Commons",
       "az": {
@@ -252,6 +255,7 @@
       "danger": "harmless",
       "regions": ["atlantic", "amazon"],
       "latin": "Ramphastos toco",
+      "audio": "LaughingKookaburra.ogg",
       "file": "Toco Toucan (Ramphastos toco) - 48153967707.jpg",
       "credit": "Wikimedia Commons",
       "az": {
