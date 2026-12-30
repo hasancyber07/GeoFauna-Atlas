@@ -324,13 +324,47 @@ async function init() {
     if (!card) return;
     openIndex = Number(card.dataset.index);
     const s = data.species[openIndex];
-    renderModal();
-    $("modal").showModal();
-    history.replaceState(null, "", `#${countryId}/atlas/${slugify(s.en.name)}`);
-  });
+    function renderModal() {
+  if (openIndex === null) return;
+  const s = data.species[openIndex];
+  if (!s) return;
+  const t = data.ui[lang];
+  const copyLabel = lang === "az" ? "🔗 Linki kopyala" : "🔗 Copy link";
+  const watchLabel = lang === "az" ? "🎬 Nat Geo Wild-da izlə ↗" : "🎬 Watch on Nat Geo Wild ↗";
+  const ytQuery = encodeURIComponent(`Nat Geo Wild ${s.en.name} ${s.latin}`);
+  const ytUrl = `https://youtube.com{ytQuery}`;
 
-  $("arrivalBox").addEventListener("change", e => {
-    localStorage.setItem(e.target.dataset.key, e.target.checked ? "1" : "0");
+  const rows = [
+    ["latin", `<em>${esc(s.latin)}</em>`],
+    ...["size", "diet", "areas", "safety"].map(k => [k, esc(s[lang][k])])
+  ];
+  $("modalBody").innerHTML = `${media(s, 1000, s[lang].name)}
+    <div>
+      <div class="modal-top">
+        <span class="badge ${esc(s.danger)}">${esc(t[s.danger])}</span>
+        <button type="button" id="copySpeciesLink" class="copy-btn">${esc(copyLabel)}</button>
+      </div>
+      <h2>${esc(s[lang].name)}</h2>
+      <dl>${rows.map(([k, v]) => `<dt>${esc(t[k])}</dt><dd>${v}</dd>`).join("")}</dl>
+      <div class="aid"><h3>${esc(t.aid)}</h3><p>${esc(s.firstAid[lang])}</p></div>
+      ${sizeChart(s)}
+      <div class="modal-actions">
+        <a href="${ytUrl}" target="_blank" rel="noopener noreferrer" class="btn-natgeo">${esc(watchLabel)}</a>
+      </div>
+      <p class="credit">${creditLink(s)}</p>
+    </div>`;
+
+  const copyBtn = $("copySpeciesLink");
+  if (copyBtn) {
+    copyBtn.onclick = async () => {
+      try {
+        await navigator.clipboard.writeText(getSpeciesShareUrl(s));
+        copyBtn.textContent = lang === "az" ? "✓ Kopyalandı!" : "✓ Copied!";
+      } catch (_) {}
+    };
+  }
+}
+
     renderArrival();
   });
 

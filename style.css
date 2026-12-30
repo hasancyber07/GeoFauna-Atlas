@@ -100,3 +100,25 @@ dt { color: var(--ochre); font-weight: 600; margin-top: 12px; }
 .map-zone text { fill: #f4f1ea !important; font-size: 13px !important; font-weight: 600 !important; text-anchor: middle; dominant-baseline: middle; pointer-events: none; }
 .map-zone:hover path { fill: #244736 !important; stroke: #f6c975 !important; }
 .map-zone.active path { fill: #8c6223 !important; stroke: #ffd27d !important; stroke-width: 2.5 !important; }
+.modal-actions {
+  margin: 14px 0 6px;
+}
+.btn-natgeo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 15px;
+  border-radius: 8px;
+  border: 1px solid #d4a359;
+  background: rgba(212, 163, 89, 0.12);
+  color: #d4a359;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: background 0.2s, color 0.2s;
+}
+.btn-natgeo:hover {
+  background: #d4a359;
+  color: #0d1a14;
+}
+
