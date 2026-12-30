@@ -1,0 +1,13 @@
+<svg xmlns="http://w3.org" viewBox="0 0 64 64">
+  <!-- Tünd təbiət fonu -->
+  <rect width="64" height="64" rx="16" fill="#0d1a14"/>
+  <rect x="3" y="3" width="58" height="58" rx="13" fill="none" stroke="#d4a359" stroke-width="2.5" stroke-opacity="0.6"/>
+  
+  <!-- Qızılı-oxra kompas / yarpaq oxu -->
+  <path d="M32 10 L44 32 L32 54 L20 32 Z" fill="none" stroke="#d4a359" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M32 10 L44 32 L32 32 Z" fill="#d4a359"/>
+  <path d="M32 54 L20 32 L32 32 Z" fill="#3fa65b"/>
+  
+  <!-- Mərkəzi nöqtə -->
+  <circle cx="32" cy="32" r="4" fill="#0d1a14" stroke="#fff" stroke-width="1.5"/>
+</svg>
