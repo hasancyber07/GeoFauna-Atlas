@@ -223,6 +223,7 @@
         "coast"
       ],
       "latin": "Crocodylus porosus",
+      "nocturnal": true,
       "file": "SaltwaterCrocodile('Maximo').jpg",
       "credit": "Wikimedia Commons",
       "az": {
@@ -316,6 +317,7 @@
         "coast"
       ],
       "latin": "Hapalochlaena lunulata",
+      "nocturnal": true,
       "file": "Hapalochlaena lunulata2.JPG",
       "credit": "Jens Petersen, CC BY 2.5",
       "az": {

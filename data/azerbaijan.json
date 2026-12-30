@@ -104,6 +104,7 @@
       "danger": "deadly",
       "regions": ["caucasus", "talysh"],
       "latin": "Panthera pardus tulliana",
+      "nocturnal": true,
       "file": "Persian Leopard (Panthera pardus saxicolor).jpg",
       "credit": "Wikimedia Commons",
       "az": {
@@ -133,6 +134,7 @@
       "danger": "venomous",
       "regions": ["steppe", "caucasus"],
       "latin": "Macrovipera lebetina",
+      "nocturnal": true,
       "file": "Macrovipera lebetina obtusa.jpg",
       "credit": "Wikimedia Commons",
       "az": {

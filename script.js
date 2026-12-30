@@ -30,7 +30,10 @@ let lang = localStorage.getItem("lang") === "en" ? "en" : "az";
 let countryId = localStorage.getItem("country") || "australia";
 let region = "all";
 let dangerFilter = "all";
+  nightMode = false;
+  document.body.classList.remove("night-vision");
 let searchQuery = "";
+let nightMode = false;
 let openIndex = null;
 let loadId = 0;
 
@@ -59,6 +62,9 @@ function renderControls() {
     `<button type="button" data-region="${esc(r)}" class="${r === region ? "active" : ""}">${esc(t[r])}</button>`).join("");
   const dangerBtns = ["all", "harmless", "venomous", "deadly"].map(d =>
     `<button type="button" data-danger="${esc(d)}" class="${d === dangerFilter ? "active" : ""}">${esc(t[d])}</button>`).join("");
+      const nightLabel = lang === "az" ? "🌙 Gecə Ovçuları" : "🌙 Night Hunters";
+  const nightBtn = `<button type="button" id="nightToggle" class="night-btn ${nightMode ? "active" : ""}">${nightLabel}</button>`;
+
   const mapHtml = typeof window.renderCountryMap === "function"
     ? window.renderCountryMap(countryId, region, t, lang)
     : "";
@@ -68,6 +74,7 @@ function renderControls() {
     <div class="filter-row">${regBtns}</div>
     <div class="filter-row">
       ${dangerBtns}
+       ${nightBtn}
       <input type="search" id="speciesSearch" class="search-input" value="${esc(searchQuery)}" placeholder="${esc(placeholder)}">
     </div>`;
 }
@@ -79,6 +86,8 @@ function renderCards() {
   $("grid").innerHTML = data.species.map((s, i) => {
     if (region !== "all" && !s.regions.includes(region)) return "";
     if (dangerFilter !== "all" && s.danger !== dangerFilter) return "";
+        if (nightMode && !s.nocturnal) return "";
+
     if (q) {
       const hay = `${s.az.name} ${s.en.name} ${s.latin}`.toLowerCase();
       if (!hay.includes(q)) return "";
@@ -289,6 +298,14 @@ async function init() {
   });
 
   $("filters").addEventListener("click", e => {
+        if (e.target.id === "nightToggle") {
+      nightMode = !nightMode;
+      document.body.classList.toggle("night-vision", nightMode);
+      renderControls();
+      renderCards();
+      return;
+    }
+
     const mapZone = e.target.closest("[data-map-region]");
     if (mapZone) {
       const target = mapZone.dataset.mapRegion;

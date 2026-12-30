@@ -121,4 +121,24 @@ dt { color: var(--ochre); font-weight: 600; margin-top: 12px; }
   background: #d4a359;
   color: #0d1a14;
 }
+/* Night Vision Rejimi */
+.night-btn {
+  border-color: #2ecc71 !important;
+  color: #2ecc71 !important;
+}
+.night-btn.active {
+  background: #2ecc71 !important;
+  color: #05140a !important;
+  box-shadow: 0 0 12px rgba(46, 204, 113, 0.5);
+}
+body.night-vision {
+  background-color: #030d06;
+}
+body.night-vision #grid .card {
+  border-color: rgba(46, 204, 113, 0.45);
+  box-shadow: 0 0 18px rgba(46, 204, 113, 0.12);
+}
+body.night-vision #grid .card img {
+  filter: sepia(100%) hue-rotate(85deg) saturate(260%) contrast(1.15) brightness(0.85);
+}
 
