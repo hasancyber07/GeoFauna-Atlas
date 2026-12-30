@@ -122,7 +122,7 @@ function renderModal() {
   const copyLabel = lang === "az" ? "🔗 Linki kopyala" : "🔗 Copy link";
   const watchLabel = lang === "az" ? "🎬 Nat Geo Wild-da izlə ↗" : "🎬 Watch on Nat Geo Wild ↗";
   const ytQuery = encodeURIComponent(`Nat Geo Wild ${s.en.name} ${s.latin}`);
-  const ytUrl = "https://www." + "https://youtube.com" + ytQuery;
+    const ytUrl = "https://www.youtube." + "com/results?search_query=" + ytQuery;
 
   const rows = [
     ["latin", `<em>${esc(s.latin)}</em>`],
