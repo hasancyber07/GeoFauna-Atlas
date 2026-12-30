@@ -104,7 +104,8 @@
       "danger": "deadly",
       "regions": ["caucasus", "talysh"],
       "latin": "Panthera pardus tulliana",
-      "audio": "Panthera pardus roar.ogg",
+      "audio": "/audio/leopard.mp3",
+
       "nocturnal": true,
       "file": "Persian Leopard (Panthera pardus saxicolor).jpg",
       "credit": "Wikimedia Commons",
