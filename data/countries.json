@@ -28,19 +28,19 @@
   "countries": [
     {
       "id": "australia",
-      "flagUrl": "https://flagcdn.com",
+      "flagUrl": "https://flagcdn.com/au.svg",
       "az": { "name": "Avstraliya" },
       "en": { "name": "Australia" }
     },
     {
       "id": "azerbaijan",
-      "flagUrl": "https://flagcdn.com",
+      "flagUrl": "https://flagcdn.com/az.svg",
       "az": { "name": "Azərbaycan" },
       "en": { "name": "Azerbaijan" }
     },
     {
       "id": "brazil",
-      "flagUrl": "https://flagcdn.com",
+      "flagUrl": "https://flagcdn.com/br.svg",
       "az": { "name": "Braziliya" },
       "en": { "name": "Brazil" }
     }
