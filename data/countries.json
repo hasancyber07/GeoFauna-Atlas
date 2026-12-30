@@ -1,7 +1,48 @@
-  {
+{
+  "ui": {
+    "az": {
+      "navProfile": "Profil",
+      "navAtlas": "Atlas",
+      "navQuiz": "Simulyator",
+      "navArrival": "Giriş Bələdçisi",
+      "lang": "EN",
+      "compare": "İnsanla ölçü müqayisəsi",
+      "human": "İnsan",
+      "aid": "İlk tibbi yardım",
+      "done": "Tamamlandı",
+      "noPhoto": "Foto yoxdur"
+    },
+    "en": {
+      "navProfile": "Profile",
+      "navAtlas": "Atlas",
+      "navQuiz": "Simulator",
+      "navArrival": "Arrival Guide",
+      "lang": "AZ",
+      "compare": "Size comparison with a human",
+      "human": "Human",
+      "aid": "First aid",
+      "done": "Completed",
+      "noPhoto": "No photo"
+    }
+  },
   "countries": [
-    { "id": "australia", "flagUrl": "https://flagcdn.com", "az": { "name": "Avstraliya" }, "en": { "name": "Australia" } },
-    { "id": "azerbaijan", "flagUrl": "https://flagcdn.com", "az": { "name": "Azərbaycan" }, "en": { "name": "Azerbaijan" } },
-    { "id": "brazil", "flagUrl": "https://flagcdn.com", "az": { "name": "Braziliya" }, "en": { "name": "Brazil" } }
+    {
+      "id": "australia",
+      "flagUrl": "https://flagcdn.com",
+      "az": { "name": "Avstraliya" },
+      "en": { "name": "Australia" }
+    },
+    {
+      "id": "azerbaijan",
+      "flagUrl": "https://flagcdn.com",
+      "az": { "name": "Azərbaycan" },
+      "en": { "name": "Azerbaijan" }
+    },
+    {
+      "id": "brazil",
+      "flagUrl": "https://flagcdn.com",
+      "az": { "name": "Braziliya" },
+      "en": { "name": "Brazil" }
+    }
   ]
 }
