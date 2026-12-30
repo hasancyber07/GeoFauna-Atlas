@@ -25,6 +25,8 @@ const creditLink = item => item.file
   ? `<a href="${WIKI_BASE}File:${encodeURIComponent(item.file)}" target="_blank" rel="noopener">${esc(data.ui[lang].photo)}: ${esc(item.credit)}</a>`
   : "";
 
+const audioUrl = file => WIKI_BASE + "Special:FilePath/" + encodeURIComponent(file);
+
 let data, shared;
 let lang = localStorage.getItem("lang") === "en" ? "en" : "az";
 let countryId = localStorage.getItem("country") || "australia";
@@ -32,6 +34,7 @@ let region = "all";
 let dangerFilter = "all";
 let searchQuery = "";
 let nightMode = false;
+let activeAudio = null;
 let openIndex = null;
 let loadId = 0;
 
