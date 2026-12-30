@@ -12,6 +12,7 @@ const slugify = str => String(str ?? "")
   .replace(/ç/g, "c").replace(/ş/g, "s").replace(/ğ/g, "g")
   .replace(/[^a-z0-9]+/g, "-")
   .replace(/^-|-$/g, "");
+
 const WIKI_BASE = "https://commons." + "wikimedia.org/wiki/";
 const imgUrl = (file, width = 800) =>
   WIKI_BASE + "Special:FilePath/" + encodeURIComponent(file) + "?width=" + width;
@@ -94,7 +95,7 @@ function sizeChart(s) {
   const t = data.ui[lang];
   const size = Number(s.heightOrLengthCm) || 100;
   const scale = 180 / Math.max(175, size);
-  const human = 175 * scale;
+  const human = Math.max(175 * scale, 18);
   const creature = Math.max(size * scale, 1);
   return `<h3>${esc(t.compare)}</h3>
     <svg class="compare" viewBox="0 0 300 230" role="img" aria-label="${esc(t.compare)}">
@@ -119,6 +120,10 @@ function renderModal() {
   if (!s) return;
   const t = data.ui[lang];
   const copyLabel = lang === "az" ? "🔗 Linki kopyala" : "🔗 Copy link";
+  const watchLabel = lang === "az" ? "🎬 Nat Geo Wild-da izlə ↗" : "🎬 Watch on Nat Geo Wild ↗";
+  const ytQuery = encodeURIComponent(`Nat Geo Wild ${s.en.name} ${s.latin}`);
+  const ytUrl = "https://www." + "https://youtube.com" + ytQuery;
+
   const rows = [
     ["latin", `<em>${esc(s.latin)}</em>`],
     ...["size", "diet", "areas", "safety"].map(k => [k, esc(s[lang][k])])
@@ -132,7 +137,11 @@ function renderModal() {
       <h2>${esc(s[lang].name)}</h2>
       <dl>${rows.map(([k, v]) => `<dt>${esc(t[k])}</dt><dd>${v}</dd>`).join("")}</dl>
       <div class="aid"><h3>${esc(t.aid)}</h3><p>${esc(s.firstAid[lang])}</p></div>
-      ${sizeChart(s)}<p class="credit">${creditLink(s)}</p>
+      ${sizeChart(s)}
+      <div class="modal-actions">
+        <a href="${ytUrl}" target="_blank" rel="noopener noreferrer" class="btn-natgeo">${esc(watchLabel)}</a>
+      </div>
+      <p class="credit">${creditLink(s)}</p>
     </div>`;
 
   const copyBtn = $("copySpeciesLink");
@@ -145,7 +154,6 @@ function renderModal() {
     };
   }
 }
-
 function renderArrival() {
   const t = data.ui[lang];
   let total = 0, done = 0;
@@ -162,6 +170,7 @@ function renderArrival() {
   }).join("");
   $("arrivalBox").innerHTML = `<h2>${esc(data.arrival.airport)}</h2><p>${esc(t.done)}: ${done}/${total}</p><ol class="timeline">${steps}</ol>`;
 }
+
 function renderAll() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-i18n]").forEach(el => { el.textContent = data.ui[lang][el.dataset.i18n]; });
@@ -272,29 +281,14 @@ async function init() {
     renderAll();
   });
 
-  $("filters").addEventListener("click", e => {
-    const regBtn = e.target.closest("[data-region]");
-    if (regBtn) {
-      region = regBtn.dataset.region;
-      renderControls();
-      renderCards();
-      return;
-    }
-    const dangerBtn = e.target.closest("[data-danger]");
-    if (dangerBtn) {
-      dangerFilter = dangerBtn.dataset.danger;
-      renderControls();
-      renderCards();
-    }
-  });
-
   $("filters").addEventListener("input", e => {
     if (e.target.id === "speciesSearch") {
       searchQuery = e.target.value;
       renderCards();
     }
   });
-    $("filters").addEventListener("click", e => {
+
+  $("filters").addEventListener("click", e => {
     const mapZone = e.target.closest("[data-map-region]");
     if (mapZone) {
       const target = mapZone.dataset.mapRegion;
@@ -318,53 +312,18 @@ async function init() {
     }
   });
 
-
   $("grid").addEventListener("click", e => {
     const card = e.target.closest("[data-index]");
     if (!card) return;
     openIndex = Number(card.dataset.index);
     const s = data.species[openIndex];
-    function renderModal() {
-  if (openIndex === null) return;
-  const s = data.species[openIndex];
-  if (!s) return;
-  const t = data.ui[lang];
-  const copyLabel = lang === "az" ? "🔗 Linki kopyala" : "🔗 Copy link";
-  const watchLabel = lang === "az" ? "🎬 Nat Geo Wild-da izlə ↗" : "🎬 Watch on Nat Geo Wild ↗";
-  const ytQuery = encodeURIComponent(`Nat Geo Wild ${s.en.name} ${s.latin}`);
-  const ytUrl = `https://youtube.com{ytQuery}`;
+    renderModal();
+    $("modal").showModal();
+    history.replaceState(null, "", `#${countryId}/atlas/${slugify(s.en.name)}`);
+  });
 
-  const rows = [
-    ["latin", `<em>${esc(s.latin)}</em>`],
-    ...["size", "diet", "areas", "safety"].map(k => [k, esc(s[lang][k])])
-  ];
-  $("modalBody").innerHTML = `${media(s, 1000, s[lang].name)}
-    <div>
-      <div class="modal-top">
-        <span class="badge ${esc(s.danger)}">${esc(t[s.danger])}</span>
-        <button type="button" id="copySpeciesLink" class="copy-btn">${esc(copyLabel)}</button>
-      </div>
-      <h2>${esc(s[lang].name)}</h2>
-      <dl>${rows.map(([k, v]) => `<dt>${esc(t[k])}</dt><dd>${v}</dd>`).join("")}</dl>
-      <div class="aid"><h3>${esc(t.aid)}</h3><p>${esc(s.firstAid[lang])}</p></div>
-      ${sizeChart(s)}
-      <div class="modal-actions">
-        <a href="${ytUrl}" target="_blank" rel="noopener noreferrer" class="btn-natgeo">${esc(watchLabel)}</a>
-      </div>
-      <p class="credit">${creditLink(s)}</p>
-    </div>`;
-
-  const copyBtn = $("copySpeciesLink");
-  if (copyBtn) {
-    copyBtn.onclick = async () => {
-      try {
-        await navigator.clipboard.writeText(getSpeciesShareUrl(s));
-        copyBtn.textContent = lang === "az" ? "✓ Kopyalandı!" : "✓ Copied!";
-      } catch (_) {}
-    };
-  }
-}
-
+  $("arrivalBox").addEventListener("change", e => {
+    localStorage.setItem(e.target.dataset.key, e.target.checked ? "1" : "0");
     renderArrival();
   });
 
