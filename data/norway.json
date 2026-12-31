@@ -1,0 +1,338 @@
+{
+  "ui": {
+    "az": {
+      "tabProfile": "Ölkə Profili",
+      "tabAtlas": "Flora və Fauna",
+      "title": "Norveç",
+      "flag": "Bayraq",
+      "intro": "Norveç, rəsmi adı ilə Norveç Krallığı, Şimali Avropada Skandinaviya yarımadasının qərb və ən şimal hissələrini, uzaq Arktika adasını Jan Mayen və Şppbard arxipelaqını özündə birləşdirən Skandinaviya ölkəsidir.",
+      "cta": "Norveç Flora və Faunasını Kəşf Et →",
+      "all": "Hamısı",
+      "north": "Şimal bölgəsi",
+      "south": "Cənub bölgəsi",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Zərərsiz",
+      "venomous": "Zəhərli",
+      "deadly": "Çox təhlükəli",
+      "latin": "Elmi adı",
+      "size": "Ölçüsü/çəkisi",
+      "diet": "Qidalanması",
+      "areas": "Yaşadığı ərazilər",
+      "safety": "Təhlükəsizlik tövsiyəsi",
+      "photo": "Foto",
+      "empty": "Bu bölgə üzrə məlumat yoxdur.",
+      "close": "Bağla"
+    },
+    "en": {
+      "tabProfile": "Country Profile",
+      "tabAtlas": "Flora and Fauna",
+      "title": "Norway",
+      "flag": "Flag",
+      "intro": "Norway, officially the Kingdom of Norway, is a Nordic country comprising the western and northernmost parts of the Scandinavian Peninsula in Northern Europe, the remote Arctic island Jan Mayen and the archipelago of Svalbard.",
+      "cta": "Explore Norway's Flora and Fauna →",
+      "all": "All",
+      "north": "Northern Region",
+      "south": "Southern Region",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Harmless",
+      "venomous": "Venomous",
+      "deadly": "Very dangerous",
+      "latin": "Scientific name",
+      "size": "Size/weight",
+      "diet": "Diet",
+      "areas": "Where it lives",
+      "safety": "Safety advice",
+      "photo": "Photo",
+      "empty": "No entries for this region.",
+      "close": "Close"
+    }
+  },
+  "flagUrl": "https://flagcdn.com/no.svg",
+  "hero": {
+    "file": "Lake Bondhus Norway 2862.jpg",
+    "credit": "Wikimedia Commons"
+  },
+  "stats": [
+    {
+      "az": [
+        "Paytaxt",
+        "Oslo"
+      ],
+      "en": [
+        "Capital",
+        "Oslo"
+      ]
+    },
+    {
+      "az": [
+        "Valyuta",
+        "NOK"
+      ],
+      "en": [
+        "Currency",
+        "NOK"
+      ]
+    },
+    {
+      "az": [
+        "Rəsmi dil",
+        "Norveç dili"
+      ],
+      "en": [
+        "Official language",
+        "Norwegian"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "az": [
+        "Coğrafiya və təbiət",
+        "Norveç, rəsmi adı ilə Norveç Krallığı, Şimali Avropada Skandinaviya yarımadasının qərb və ən şimal hissələrini, uzaq Arktika adasını Jan Mayen və Şppbard arxipelaqını özündə birləşdirən Skandinaviya ölkəsidir."
+      ],
+      "en": [
+        "Geography and nature",
+        "Norway, officially the Kingdom of Norway, is a Nordic country comprising the western and northernmost parts of the Scandinavian Peninsula in Northern Europe, the remote Arctic island Jan Mayen and the archipelago of Svalbard."
+      ]
+    },
+    {
+      "az": [
+        "Ekoturizm və mühafizə",
+        "Norveç öz milli parkları, qoruqları və nadir heyvan növləri ilə təbiət kəşfiyyatçıları üçün unikal marşrutlar təqdim edir."
+      ],
+      "en": [
+        "Ecotourism and conservation",
+        "Norway offers unique routes for nature explorers with its national parks, reserves, and rare wildlife species."
+      ]
+    }
+  ],
+  "species": [
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": [
+        "north",
+        "south"
+      ],
+      "latin": "Rangifer tarandus",
+      "file": "20070818-0001-strolling reindeer.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Şimal maralı",
+        "text": "Şimal maralı və ya karibu, Şimali Avropanın, Sibirin və Şimali Amerikanın Arktika, subarktika, tundra, boreal və dağlıq bölgələrində vətəni olan sirkumpolyar yayılma ilə maral növüdür.",
+        "size": "Növə görə dəyişir",
+        "diet": "Təbii ekosistem qidası",
+        "areas": "Norveç ərazisi",
+        "safety": "Vəhşi təbiətə məsafədən baxın, yaxınlaşmayın və toxunmayın."
+      },
+      "en": {
+        "name": "Reindeer",
+        "text": "The reindeer or caribou is a species of deer with circumpolar distribution, native to the Arctic, subarctic, tundra, boreal, and mountainous regions of Northern Europe, Siberia, and North America.",
+        "size": "Varies by individual",
+        "diet": "Natural ecosystem diet",
+        "areas": "Across Norway",
+        "safety": "Observe wildlife from a safe distance; do not approach or touch."
+      },
+      "heightOrLengthCm": 110,
+      "firstAid": {
+        "az": "Yaralanma və ya təhlükə halında dərhal yerli təcili yardıma (113) müraciət edin.",
+        "en": "In case of injury or emergency, contact local emergency services (113) immediately."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": [
+        "north",
+        "south"
+      ],
+      "latin": "Gulo gulo",
+      "file": "Järv1.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Wolverine",
+        "text": "Qurd, həmçinin carcajou və ya Quickhatch adlanır, Mustelidae ailəsinin quruda yaşayan ən böyük üzvüdür.",
+        "size": "Növə görə dəyişir",
+        "diet": "Təbii ekosistem qidası",
+        "areas": "Norveç ərazisi",
+        "safety": "Vəhşi təbiətə məsafədən baxın, yaxınlaşmayın və toxunmayın."
+      },
+      "en": {
+        "name": "Wolverine",
+        "text": "The wolverine, also called the carcajou or quickhatch, is the largest land-dwelling member of the family Mustelidae.",
+        "size": "Varies by individual",
+        "diet": "Natural ecosystem diet",
+        "areas": "Across Norway",
+        "safety": "Observe wildlife from a safe distance; do not approach or touch."
+      },
+      "heightOrLengthCm": 110,
+      "firstAid": {
+        "az": "Yaralanma və ya təhlükə halında dərhal yerli təcili yardıma (113) müraciət edin.",
+        "en": "In case of injury or emergency, contact local emergency services (113) immediately."
+      }
+    },
+    {
+      "type": "flora",
+      "danger": "harmless",
+      "regions": [
+        "north",
+        "south"
+      ],
+      "latin": "Vaccinium vitis-idaea",
+      "file": "Vaccinium vitis-idaea RF.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Vaccinium vitis-idaea",
+        "text": "Vaccinium vitis-idaea Ericaceae cinsinə aid kiçik həmişəyaşıl koldur.",
+        "size": "Növə görə dəyişir",
+        "diet": "Təbii ekosistem qidası",
+        "areas": "Norveç ərazisi",
+        "safety": "Vəhşi təbiətə məsafədən baxın, yaxınlaşmayın və toxunmayın."
+      },
+      "en": {
+        "name": "Vaccinium vitis-idaea",
+        "text": "Vaccinium vitis-idaea is a small evergreen shrub in the heath family Ericaceae.",
+        "size": "Varies by individual",
+        "diet": "Natural ecosystem diet",
+        "areas": "Across Norway",
+        "safety": "Observe wildlife from a safe distance; do not approach or touch."
+      },
+      "heightOrLengthCm": 110,
+      "firstAid": {
+        "az": "Yaralanma və ya təhlükə halında dərhal yerli təcili yardıma (113) müraciət edin.",
+        "en": "In case of injury or emergency, contact local emergency services (113) immediately."
+      }
+    }
+  ],
+  "regions": [
+    "north",
+    "south"
+  ],
+  "sim": {
+    "ui": {
+      "az": {
+        "title": "Sağqalma Simulyatoru",
+        "intro": "Norveç vəhşi təbiətində kritik qərar anı. 12 saniyən var.",
+        "start": "Simulyasiyaya başla",
+        "hp": "Can",
+        "pulse": "Nəbz",
+        "time": "Vaxt",
+        "frozen": "Qorxudan donub qalırsan. Vaxt bitir!",
+        "next": "Davam et",
+        "finish": "Nəticəni gör",
+        "again": "Yenidən cəhd et",
+        "dead": "Təbiətə məğlub oldun",
+        "soundOn": "Səsi aç",
+        "soundOff": "Səsi bağla",
+        "ranks": [
+          "Şəhərdən Çıxmasan Yaxşıdır",
+          "Diqqətli Səyyah",
+          "Əsl Norveç Bələdçisi"
+        ]
+      },
+      "en": {
+        "title": "Survival Simulator",
+        "intro": "Critical decision in Norway's wild. You have 12 seconds.",
+        "start": "Start simulation",
+        "hp": "Health",
+        "pulse": "Pulse",
+        "time": "Time",
+        "frozen": "You freeze in fear. Time runs out!",
+        "next": "Continue",
+        "finish": "See result",
+        "again": "Try again",
+        "dead": "Nature has beaten you",
+        "soundOn": "Sound on",
+        "soundOff": "Sound off",
+        "ranks": [
+          "Better Stay in the City",
+          "Cautious Traveler",
+          "True Norway Guide"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "file": "Lake Bondhus Norway 2862.jpg",
+        "answer": 1,
+        "az": {
+          "text": "Norveç milli parkında cığırdan uzaqlaşırsan və hava qəfil dəyişir...",
+          "options": [
+            [
+              "Tələsik naməlum istiqamətə qaçıram",
+              "İstiqaməti itirirsən və təhlükəli əraziyə düşürsən."
+            ],
+            [
+              "Olduğum yerdə qalıb əsas cığır nişanını müəyyənləşdirirəm",
+              "Sakit qalmaq və nişanları izləmək səni təhlükəsiz geri qaytarır."
+            ],
+            [
+              "Gecəni açıq sahədə sığınacaqsız keçirirəm",
+              "Soyuq və hava şəraiti ciddi risk yaradır."
+            ]
+          ]
+        },
+        "en": {
+          "text": "You stray off the trail in a Norway national park as weather suddenly shifts...",
+          "options": [
+            [
+              "Rush blindly in an unknown direction",
+              "You lose orientation and enter hazardous terrain."
+            ],
+            [
+              "Stay put and locate the main trail marker",
+              "Staying calm and following markers brings you back safely."
+            ],
+            [
+              "Spend the night exposed in the open",
+              "Cold and weather conditions pose a severe risk."
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "arrival": {
+    "airport": "Oslo International Airport",
+    "az": [
+      [
+        "0–30 dəq",
+        "Sərhəd və gömrük",
+        [
+          "Pasport nəzarətindən keçin və giriş möhürünü yoxlayın",
+          "Qida, bitki və ya xüsusi avadanlıqları bəyan edin"
+        ]
+      ],
+      [
+        "İlk gün",
+        "Qızıl qaydalar",
+        [
+          "Təcili yardım nömrəsi: 113",
+          "Milli parklarda yalnız rəsmi cığırlarla hərəkət edin",
+          "Yalnız qablaşdırılmış su için"
+        ]
+      ]
+    ],
+    "en": [
+      [
+        "0–30 min",
+        "Border and customs",
+        [
+          "Clear passport control and check your entry stamp",
+          "Declare food, plants, or restricted gear"
+        ]
+      ],
+      [
+        "Day one",
+        "Golden rules",
+        [
+          "Emergency number: 113",
+          "Stay strictly on marked trails inside national parks",
+          "Drink only bottled water"
+        ]
+      ]
+    ]
+  }
+}

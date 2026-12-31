@@ -106,6 +106,72 @@
       "en": {
         "name": "Japan"
       }
+    },
+    {
+      "id": "canada",
+      "continent": "north_america",
+      "flagUrl": "https://flagcdn.com/ca.svg",
+      "az": {
+        "name": "Kanada"
+      },
+      "en": {
+        "name": "Canada"
+      }
+    },
+    {
+      "id": "kenya",
+      "continent": "africa",
+      "flagUrl": "https://flagcdn.com/ke.svg",
+      "az": {
+        "name": "Keniya"
+      },
+      "en": {
+        "name": "Kenya"
+      }
+    },
+    {
+      "id": "india",
+      "continent": "eurasia",
+      "flagUrl": "https://flagcdn.com/in.svg",
+      "az": {
+        "name": "Hindistan"
+      },
+      "en": {
+        "name": "India"
+      }
+    },
+    {
+      "id": "madagascar",
+      "continent": "africa",
+      "flagUrl": "https://flagcdn.com/mg.svg",
+      "az": {
+        "name": "Madaqaskar"
+      },
+      "en": {
+        "name": "Madagascar"
+      }
+    },
+    {
+      "id": "norway",
+      "continent": "eurasia",
+      "flagUrl": "https://flagcdn.com/no.svg",
+      "az": {
+        "name": "Norveç"
+      },
+      "en": {
+        "name": "Norway"
+      }
+    },
+    {
+      "id": "egypt",
+      "continent": "africa",
+      "flagUrl": "https://flagcdn.com/eg.svg",
+      "az": {
+        "name": "Misir"
+      },
+      "en": {
+        "name": "Egypt"
+      }
     }
   ]
 }

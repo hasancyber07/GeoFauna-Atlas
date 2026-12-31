@@ -1,4 +1,4 @@
-const CACHE_NAME = "geofauna-v46";
+const CACHE_NAME = "geofauna-v47";
 const CORE_ASSETS = [
   "/",
   "/index.html",
@@ -13,6 +13,12 @@ const CORE_ASSETS = [
   "/data/brazil.json",
   "/data/namibia.json",
   "/data/japan.json",
+  "/data/canada.json",
+  "/data/kenya.json",
+  "/data/india.json",
+  "/data/madagascar.json",
+  "/data/norway.json",
+  "/data/egypt.json",
   "/map.js",
   "/favicon.svg"
 ];

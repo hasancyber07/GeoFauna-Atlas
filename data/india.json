@@ -1,0 +1,274 @@
+{
+  "ui": {
+    "az": {
+      "tabProfile": "Ölkə Profili",
+      "tabAtlas": "Flora və Fauna",
+      "title": "Hindistan",
+      "flag": "Bayraq",
+      "intro": "Hindistan, rəsmi adı Hindistan Respublikası, Cənubi Asiyada bir ölkədir.",
+      "cta": "Hindistan Flora və Faunasını Kəşf Et →",
+      "all": "Hamısı",
+      "north": "Şimal bölgəsi",
+      "south": "Cənub bölgəsi",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Zərərsiz",
+      "venomous": "Zəhərli",
+      "deadly": "Çox təhlükəli",
+      "latin": "Elmi adı",
+      "size": "Ölçüsü/çəkisi",
+      "diet": "Qidalanması",
+      "areas": "Yaşadığı ərazilər",
+      "safety": "Təhlükəsizlik tövsiyəsi",
+      "photo": "Foto",
+      "empty": "Bu bölgə üzrə məlumat yoxdur.",
+      "close": "Bağla"
+    },
+    "en": {
+      "tabProfile": "Country Profile",
+      "tabAtlas": "Flora and Fauna",
+      "title": "India",
+      "flag": "Flag",
+      "intro": "India, officially the Republic of India, is a country in South Asia.",
+      "cta": "Explore India's Flora and Fauna →",
+      "all": "All",
+      "north": "Northern Region",
+      "south": "Southern Region",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Harmless",
+      "venomous": "Venomous",
+      "deadly": "Very dangerous",
+      "latin": "Scientific name",
+      "size": "Size/weight",
+      "diet": "Diet",
+      "areas": "Where it lives",
+      "safety": "Safety advice",
+      "photo": "Photo",
+      "empty": "No entries for this region.",
+      "close": "Close"
+    }
+  },
+  "flagUrl": "https://flagcdn.com/in.svg",
+  "hero": {
+    "file": "",
+    "credit": "Wikimedia Commons"
+  },
+  "stats": [
+    {
+      "az": [
+        "Paytaxt",
+        "Yeni Dehli"
+      ],
+      "en": [
+        "Capital",
+        "New Delhi"
+      ]
+    },
+    {
+      "az": [
+        "Valyuta",
+        "INR"
+      ],
+      "en": [
+        "Currency",
+        "INR"
+      ]
+    },
+    {
+      "az": [
+        "Rəsmi dil",
+        "Hind, İngilis"
+      ],
+      "en": [
+        "Official language",
+        "Hindi, English"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "az": [
+        "Coğrafiya və təbiət",
+        "Hindistan, rəsmi adı Hindistan Respublikası, Cənubi Asiyada bir ölkədir."
+      ],
+      "en": [
+        "Geography and nature",
+        "India, officially the Republic of India, is a country in South Asia."
+      ]
+    },
+    {
+      "az": [
+        "Ekoturizm və mühafizə",
+        "Hindistan öz milli parkları, qoruqları və nadir heyvan növləri ilə təbiət kəşfiyyatçıları üçün unikal marşrutlar təqdim edir."
+      ],
+      "en": [
+        "Ecotourism and conservation",
+        "India offers unique routes for nature explorers with its national parks, reserves, and rare wildlife species."
+      ]
+    }
+  ],
+  "species": [
+    {
+      "type": "flora",
+      "danger": "harmless",
+      "regions": [
+        "north",
+        "south"
+      ],
+      "latin": "Artocarpus heterophyllus",
+      "file": "Artocarpus heterophyllus A74286320241124.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Cekfrut",
+        "text": "Jakfruit və ya jakfruit Moraceae tut ailəsinə aid meyvə ağacıdır.",
+        "size": "Növə görə dəyişir",
+        "diet": "Təbii ekosistem qidası",
+        "areas": "Hindistan ərazisi",
+        "safety": "Vəhşi təbiətə məsafədən baxın, yaxınlaşmayın və toxunmayın."
+      },
+      "en": {
+        "name": "Jackfruit",
+        "text": "The jackfruit or jakfruit is a fruit tree in the mulberry family of Moraceae.",
+        "size": "Varies by individual",
+        "diet": "Natural ecosystem diet",
+        "areas": "Across India",
+        "safety": "Observe wildlife from a safe distance; do not approach or touch."
+      },
+      "heightOrLengthCm": 110,
+      "firstAid": {
+        "az": "Yaralanma və ya təhlükə halında dərhal yerli təcili yardıma (112) müraciət edin.",
+        "en": "In case of injury or emergency, contact local emergency services (112) immediately."
+      }
+    }
+  ],
+  "regions": [
+    "north",
+    "south"
+  ],
+  "sim": {
+    "ui": {
+      "az": {
+        "title": "Sağqalma Simulyatoru",
+        "intro": "Hindistan vəhşi təbiətində kritik qərar anı. 12 saniyən var.",
+        "start": "Simulyasiyaya başla",
+        "hp": "Can",
+        "pulse": "Nəbz",
+        "time": "Vaxt",
+        "frozen": "Qorxudan donub qalırsan. Vaxt bitir!",
+        "next": "Davam et",
+        "finish": "Nəticəni gör",
+        "again": "Yenidən cəhd et",
+        "dead": "Təbiətə məğlub oldun",
+        "soundOn": "Səsi aç",
+        "soundOff": "Səsi bağla",
+        "ranks": [
+          "Şəhərdən Çıxmasan Yaxşıdır",
+          "Diqqətli Səyyah",
+          "Əsl Hindistan Bələdçisi"
+        ]
+      },
+      "en": {
+        "title": "Survival Simulator",
+        "intro": "Critical decision in India's wild. You have 12 seconds.",
+        "start": "Start simulation",
+        "hp": "Health",
+        "pulse": "Pulse",
+        "time": "Time",
+        "frozen": "You freeze in fear. Time runs out!",
+        "next": "Continue",
+        "finish": "See result",
+        "again": "Try again",
+        "dead": "Nature has beaten you",
+        "soundOn": "Sound on",
+        "soundOff": "Sound off",
+        "ranks": [
+          "Better Stay in the City",
+          "Cautious Traveler",
+          "True India Guide"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "file": "",
+        "answer": 1,
+        "az": {
+          "text": "Hindistan milli parkında cığırdan uzaqlaşırsan və hava qəfil dəyişir...",
+          "options": [
+            [
+              "Tələsik naməlum istiqamətə qaçıram",
+              "İstiqaməti itirirsən və təhlükəli əraziyə düşürsən."
+            ],
+            [
+              "Olduğum yerdə qalıb əsas cığır nişanını müəyyənləşdirirəm",
+              "Sakit qalmaq və nişanları izləmək səni təhlükəsiz geri qaytarır."
+            ],
+            [
+              "Gecəni açıq sahədə sığınacaqsız keçirirəm",
+              "Soyuq və hava şəraiti ciddi risk yaradır."
+            ]
+          ]
+        },
+        "en": {
+          "text": "You stray off the trail in a India national park as weather suddenly shifts...",
+          "options": [
+            [
+              "Rush blindly in an unknown direction",
+              "You lose orientation and enter hazardous terrain."
+            ],
+            [
+              "Stay put and locate the main trail marker",
+              "Staying calm and following markers brings you back safely."
+            ],
+            [
+              "Spend the night exposed in the open",
+              "Cold and weather conditions pose a severe risk."
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "arrival": {
+    "airport": "New Delhi International Airport",
+    "az": [
+      [
+        "0–30 dəq",
+        "Sərhəd və gömrük",
+        [
+          "Pasport nəzarətindən keçin və giriş möhürünü yoxlayın",
+          "Qida, bitki və ya xüsusi avadanlıqları bəyan edin"
+        ]
+      ],
+      [
+        "İlk gün",
+        "Qızıl qaydalar",
+        [
+          "Təcili yardım nömrəsi: 112",
+          "Milli parklarda yalnız rəsmi cığırlarla hərəkət edin",
+          "Yalnız qablaşdırılmış su için"
+        ]
+      ]
+    ],
+    "en": [
+      [
+        "0–30 min",
+        "Border and customs",
+        [
+          "Clear passport control and check your entry stamp",
+          "Declare food, plants, or restricted gear"
+        ]
+      ],
+      [
+        "Day one",
+        "Golden rules",
+        [
+          "Emergency number: 112",
+          "Stay strictly on marked trails inside national parks",
+          "Drink only bottled water"
+        ]
+      ]
+    ]
+  }
+}
