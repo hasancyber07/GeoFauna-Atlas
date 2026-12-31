@@ -57,6 +57,14 @@
       "flagUrl": "https://flagcdn.com/br.svg",
       "az": { "name": "Braziliya" },
       "en": { "name": "Brazil" }
+    },
+    {
+      "id": "namibia",
+      "continent": "africa",
+      "flagUrl": "https://flagcdn.com/na.svg",
+      "az": { "name": "Namibiya" },
+      "en": { "name": "Namibia" }
     }
+
   ]
 }

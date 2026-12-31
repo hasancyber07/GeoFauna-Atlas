@@ -1,0 +1,461 @@
+{
+  "ui": {
+    "az": {
+      "tabProfile": "Ölkə Profili",
+      "tabAtlas": "Flora və Fauna",
+      "title": "Namibiya",
+      "flag": "Bayraq",
+      "intro": "Dünyanın ən qədim səhrası ilə Atlantik okeanının qovuşduğu diyar.",
+      "cta": "Namibiyanın Flora və Faunasını Kəşf Et →",
+      "all": "Hamısı",
+      "namib": "Namib səhrası",
+      "etosha": "Etoşa savannası",
+      "kalahari": "Kalahari yarımsəhrası",
+      "skeleton": "Skelet sahili",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Zərərsiz",
+      "venomous": "Zəhərli",
+      "deadly": "Çox təhlükəli",
+      "latin": "Elmi adı",
+      "size": "Ölçüsü/çəkisi",
+      "diet": "Qidalanması",
+      "areas": "Yaşadığı ərazilər",
+      "safety": "Təhlükəsizlik tövsiyəsi",
+      "photo": "Foto",
+      "empty": "Bu bölgə üzrə məlumat yoxdur.",
+      "close": "Bağla"
+    },
+    "en": {
+      "tabProfile": "Country Profile",
+      "tabAtlas": "Flora and Fauna",
+      "title": "Namibia",
+      "flag": "Flag",
+      "intro": "Where the world's oldest desert meets the Atlantic Ocean.",
+      "cta": "Explore Namibia's Flora and Fauna →",
+      "all": "All",
+      "namib": "Namib Desert",
+      "etosha": "Etosha Savanna",
+      "kalahari": "Kalahari Semi-Desert",
+      "skeleton": "Skeleton Coast",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Harmless",
+      "venomous": "Venomous",
+      "deadly": "Very dangerous",
+      "latin": "Scientific name",
+      "size": "Size/weight",
+      "diet": "Diet",
+      "areas": "Where it lives",
+      "safety": "Safety advice",
+      "photo": "Photo",
+      "empty": "No entries for this region.",
+      "close": "Close"
+    }
+  },
+  "flagUrl": "https://flagcdn.com",
+  "hero": {
+    "file": "Sossusvlei 2006.jpg",
+    "credit": "Wikimedia Commons"
+  },
+  "stats": [
+    { "az": ["Paytaxt", "Vindhuk"], "en": ["Capital", "Windhoek"] },
+    { "az": ["Ən böyük şəhərlər", "Vindhuk, Rundu və Uolfiş-Bey"], "en": ["Largest cities", "Windhoek, Rundu and Walvis Bay"] },
+    { "az": ["Əhali", "Təxminən 3,1 milyon"], "en": ["Population", "About 3.1 million"] },
+    { "az": ["Rəsmi dil", "İngilis dili"], "en": ["Official language", "English"] },
+    { "az": ["Valyuta", "Namibiya dolları (NAD)"], "en": ["Currency", "Namibian dollar (NAD)"] },
+    { "az": ["Ərazi", "825 615 km²"], "en": ["Area", "825,615 km²"] }
+  ],
+  "sections": [
+    {
+      "az": [
+        "Tarixi icmal",
+        "Namibiyanın ilk sakinləri San (Buşmen), Damara və Nama xalqları olmuşdur. 1884-cü ildə ərazi Almaniya Cənub-Qərbi Afrikası adı ilə koloniyaya çevrildi. Birinci Dünya Müharibəsindən sonra Cənubi Afrikanın idarəçiliyinə keçən ölkə uzun müstəqillik mübarizəsindən sonra 21 mart 1990-cı ildə suverenliyini elan etdi."
+      ],
+      "en": [
+        "Historical overview",
+        "Namibia's earliest inhabitants were the San, Damara, and Nama peoples. In 1884, it became a German colony known as German South West Africa. Administered by South Africa after World War I, Namibia achieved full independence on 21 March 1990 following a long liberation struggle."
+      ]
+    },
+    {
+      "az": [
+        "Coğrafiya və iqlim qurşaqları",
+        "Namibiya dünyanın ən seyrək məskunlaşmış ölkələrindən biridir. Qərbdə yaşı 55 milyon ildən çox olan qırmızı qum təpəli Namib səhrası və dumanlı Skelet sahili, şimalda zəngin vəhşi təbiəti ilə seçilən Etoşa şoranlığı və savannası, şərqdə isə Kalahari yarımsəhrası yerləşir."
+      ],
+      "en": [
+        "Geography and climate zones",
+        "Namibia is one of the most sparsely populated countries on Earth. The west features the 55-million-year-old red dunes of the Namib Desert and the foggy Skeleton Coast; the north holds the wildlife-rich Etosha salt pan and savanna; and the east stretches into the Kalahari semi-desert."
+      ]
+    },
+    {
+      "az": [
+        "Mədəniyyət və həyat tərzi",
+        "Himba, Herero, Ovambo və San icmalarının qədim ənənələri müasir şəhər həyatı ilə bir arada yaşayır. Namibiya dünyada konstitusiyasında ətraf mühitin və vəhşi təbiətin qorunmasını rəsmi öhdəlik kimi təsbit edən ilk ölkədir; ölkə ərazisinin 40%-dən çoxu mühafizə altındadır."
+      ],
+      "en": [
+        "Culture and lifestyle",
+        "Ancient traditions of the Himba, Herero, Ovambo, and San peoples coexist with modern city life. Namibia was the first country in the world to incorporate environmental and wildlife protection into its constitution, placing over 40% of its land under conservation."
+      ]
+    }
+  ],
+  "species": [
+    {
+      "type": "fauna",
+      "danger": "deadly",
+      "regions": ["etosha", "kalahari"],
+      "latin": "Dendroaspis polylepis",
+      "file": "Black mamba (Dendroaspis polylepis).jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Qara mamba",
+        "text": "Afrikanın ən sürətli və ən ölümcül zəhərli ilanı.",
+        "size": "2,5–4 m, təxminən 1,6 kq",
+        "diet": "Kiçik məməlilər, quşlar və yarasa",
+        "areas": "Savanna meşəlikləri, qayalıq təpələr və termit yuvaları",
+        "safety": "Çox utancaqdır, lakin küncə sıxışdırıldıqda yüksək sürətlə ardıcıl sancır. Hündür çəkmə geyinin və qəfil hərəkət etməyin."
+      },
+      "en": {
+        "name": "Black mamba",
+        "text": "Africa's fastest and most lethally venomous snake.",
+        "size": "2.5–4 m, about 1.6 kg",
+        "diet": "Small mammals, birds, and bats",
+        "areas": "Savanna woodlands, rocky hills, and termite mounds",
+        "safety": "Shy by nature, but strikes rapidly and repeatedly if cornered. Wear high boots and avoid sudden movements."
+      },
+      "heightOrLengthCm": 320,
+      "firstAid": {
+        "az": "Sancılan şəxsi tam sakit və hərəkətsiz saxlayın, dar paltar və zinət əşyalarını çıxarın. Zəhəri sormayın və turniket bağlamayın; dərhal 10111-ə zəng edib xəstəxanaya çatdırın.",
+        "en": "Keep the victim completely still and calm; remove tight clothing or jewelry. Do not suck venom or apply a tourniquet; call 10111 immediately for antivenom."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "deadly",
+      "regions": ["etosha", "skeleton"],
+      "latin": "Panthera leo",
+      "nocturnal": true,
+      "audio": "Lion roar.ogg",
+      "file": "Lion waiting in Namibia.jpg",
+      "credit": "Kevin Pluck, CC BY 2.0",
+      "az": {
+        "name": "Səhra aslanı",
+        "text": "Quraq səhra və savanna şəraitinə uyğunlaşmış nadir iri yırtıcı.",
+        "size": "170–250 sm (quyruqsuz), 150–225 kq",
+        "diet": "Zebra, oriks, antilop və qaban",
+        "areas": "Etoşa Milli Parkı və Skelet sahili vadiləri",
+        "safety": "Safari avtomobilindən qətiyyən düşməyin. Gecə düşərgədə tək gəzməyin; qarşılaşsanız arxanızı çevirmədən yavaşca geri çəkilin."
+      },
+      "en": {
+        "name": "Desert-adapted lion",
+        "text": "A rare apex predator uniquely adapted to arid desert and savanna conditions.",
+        "size": "170–250 cm (excluding tail), 150–225 kg",
+        "diet": "Zebras, oryx, antelopes, and warthogs",
+        "areas": "Etosha National Park and Skeleton Coast riverbeds",
+        "safety": "Never exit a safari vehicle. Do not walk alone at night; if encountered, back away slowly without turning your back."
+      },
+      "heightOrLengthCm": 210,
+      "firstAid": {
+        "az": "Hücum halında özünüzü iri göstərib səs-küy salın. Yaralanma varsa, qanaxmanı təmiz parça ilə güclü sıxın və təcili tibbi yardıma (211 111) zəng edin.",
+        "en": "If charged, appear large and shout loudly. For injuries, apply firm pressure to bleeding with a clean cloth and call emergency medical services (211 111)."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "venomous",
+      "regions": ["namib", "kalahari"],
+      "latin": "Parabuthus villosus",
+      "nocturnal": true,
+      "file": "Parabuthus villosus.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Qara tüklü qalınquyruq əqrəb",
+        "text": "Dünyanın ən iri və güclü zəhərli əqrəblərindən biri.",
+        "size": "14–18 sm",
+        "diet": "Həşəratlar, hörümçəklər və kiçik kərtənkələlər",
+        "areas": "Namib səhrası və Kalaharinin daşlıq əraziləri",
+        "safety": "Səhər ayılmadan əvvəl ayaqqabılarınızı və yataq çantanızı silkələyin. Gecə çöldə fənərsiz gəzməyin."
+      },
+      "en": {
+        "name": "Black hairy thick-tailed scorpion",
+        "text": "One of the largest and most venomous scorpions in the world.",
+        "size": "14–18 cm",
+        "diet": "Insects, spiders, and small lizards",
+        "areas": "Rocky areas of the Namib Desert and Kalahari",
+        "safety": "Shake out boots and sleeping bags before use. Never walk outside at night without a flashlight."
+      },
+      "heightOrLengthCm": 16,
+      "firstAid": {
+        "az": "Sancılan yeri sabunlu su ilə yuyub soyuq kompres qoyun. Ağrı şiddətlənərsə və ya nəfəs darlığı yaranarsa, dərhal xəstəxanaya müraciət edin.",
+        "en": "Wash the sting site with soap and water and apply a cold compress. Seek urgent medical care if severe pain or breathing difficulty develops."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": ["namib", "etosha", "kalahari"],
+      "latin": "Oryx gazella",
+      "file": "Oryx gazella - Etosha.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Cənub oriksi (Gemsbok)",
+        "text": "Namibiyanın milli simvolu olan, susuzluğa davamlı səhra antilopu.",
+        "size": "180–235 sm, 180–240 kq",
+        "diet": "Quru səhra otları, köklər və yabanı qovunlar",
+        "areas": "Namib səhrası və Etoşa düzənlikləri",
+        "safety": "İnsanlara hücum etmir, lakin yaralandıqda və ya küncə sıxışdırıldıqda 85 sm-lik iti buynuzları təhlükəli ola bilər; məsafə saxlayın."
+      },
+      "en": {
+        "name": "Gemsbok (Southern oryx)",
+        "text": "Namibia's national emblem, a desert antelope able to survive without drinking water.",
+        "size": "180–235 cm, 180–240 kg",
+        "diet": "Dry desert grasses, roots, and wild melons",
+        "areas": "Namib Desert and Etosha plains",
+        "safety": "Not aggressive toward humans, but its 85 cm spear-like horns can be dangerous if cornered; keep a safe distance."
+      },
+      "heightOrLengthCm": 200,
+      "firstAid": {
+        "az": "Buynuz zədəsi olarsa, dərin yaranı təmiz sarğı ilə sıxın və dərhal təcili yardıma müraciət edin.",
+        "en": "In case of a horn injury, apply firm pressure with a clean bandage and seek immediate emergency care."
+      }
+    },
+    {
+      "type": "flora",
+      "danger": "harmless",
+      "regions": ["namib", "skeleton"],
+      "latin": "Welwitschia mirabilis",
+      "file": "Welwitschia mirabilis (3).jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Velviçiya",
+        "text": "1000–2000 il yaşayan və ömrü boyu cəmi iki yarpaq çıxaran canlı fosil bitki.",
+        "size": "Hündürlüyü 50–150 sm, yarpaqlarının eni 4 m-ə qədər",
+        "diet": "Fotosintez; okean dumanından yarpaqlar vasitəsilə su udur",
+        "areas": "Namib səhrası və Skelet sahilinin çınqıllı düzənlikləri",
+        "safety": "Ciddi qorunan nadir növdür; üzərinə çıxmaq, yarpaqlarını kəsmək və ya zədələmək qəti qadağandır."
+      },
+      "en": {
+        "name": "Welwitschia",
+        "text": "A living fossil plant that lives 1,000–2,000 years and grows only two leaves in its entire lifetime.",
+        "size": "50–150 cm tall, leaf span up to 4 m",
+        "diet": "Photosynthesis; absorbs moisture from coastal fog through its leaves",
+        "areas": "Gravel plains of the Namib Desert and Skeleton Coast",
+        "safety": "Strictly protected species; stepping on, cutting, or damaging the plant is prohibited."
+      },
+      "heightOrLengthCm": 120,
+      "firstAid": {
+        "az": "Zəhərli deyil; səhrada günvurma və susuzlaşmadan qorunmaq üçün su ehtiyatı saxlayın.",
+        "en": "Non-toxic; carry sufficient water to prevent heatstroke and dehydration in the desert."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": ["skeleton"],
+      "latin": "Arctocephalus pusillus",
+      "audio": "Cape fur seal.ogg",
+      "file": "Cape fur seals at Cape Cross.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Kap dəniz pişiyi",
+        "text": "Skelet sahilində yüz minlərlə fərddən ibarət koloniyalar quran dəniz məməlisi.",
+        "size": "160–230 sm, 120–300 kq",
+        "diet": "Balıq, kalmar və xərçəngkimilər",
+        "areas": "Keyp-Kross və Skelet sahili boyunca Atlantik çimərlikləri",
+        "safety": "Yalnız taxta müşahidə körpülərindən baxın; erkək fərdlər çoxalma mövsümündə ərazilərini aqressiv qoruyur."
+      },
+      "en": {
+        "name": "Cape fur seal",
+        "text": "A marine mammal forming massive colonies of hundreds of thousands along the Skeleton Coast.",
+        "size": "160–230 cm, 120–300 kg",
+        "diet": "Fish, squid, and crustaceans",
+        "areas": "Atlantic beaches at Cape Cross and along the Skeleton Coast",
+        "safety": "Stay on designated wooden walkways; bulls aggressively defend territory during breeding season."
+      },
+      "heightOrLengthCm": 200,
+      "firstAid": {
+        "az": "Dişləmə halında yaranı sabunlu su ilə yuyub dezinfeksiya edin və 'seal finger' infeksiyasına qarşı həkimə müraciət edin.",
+        "en": "If bitten, wash and disinfect the wound immediately and see a doctor to prevent bacterial 'seal finger' infection."
+      }
+    }
+  ],
+  "regions": ["namib", "etosha", "kalahari", "skeleton"],
+  "sim": {
+    "ui": {
+      "az": {
+        "title": "Sağqalma Simulyatoru",
+        "intro": "Namibiya səhrası və savannasında üç təhlükəli an. Hər qərar üçün 12 saniyən var.",
+        "start": "Simulyasiyaya başla",
+        "hp": "Can",
+        "pulse": "Nəbz",
+        "time": "Vaxt",
+        "frozen": "Qorxudan donub qalırsan. Vaxt bitir və yaralanırsan.",
+        "next": "Davam et",
+        "finish": "Nəticəni gör",
+        "again": "Yenidən cəhd et",
+        "dead": "Təbiətə məğlub oldun",
+        "soundOn": "Səsi aç",
+        "soundOff": "Səsi bağla",
+        "ranks": [
+          "Vindhuk Otellərindən Çıxmasan Yaxşıdır",
+          "Ehtiyatlı Səhra Səyyahı",
+          "Əsl Namib Bələdçisi"
+        ]
+      },
+      "en": {
+        "title": "Survival Simulator",
+        "intro": "Three dangerous moments in Namibia's desert and savanna. You have 12 seconds for each decision.",
+        "start": "Start simulation",
+        "hp": "Health",
+        "pulse": "Pulse",
+        "time": "Time",
+        "frozen": "You freeze in fear. Time runs out and you get hurt.",
+        "next": "Continue",
+        "finish": "See result",
+        "again": "Try again",
+        "dead": "Nature has beaten you",
+        "soundOn": "Sound on",
+        "soundOff": "Sound off",
+        "ranks": [
+          "Better Stay in Windhoek Hotels",
+          "Cautious Desert Traveler",
+          "True Namib Guide"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "file": "Lion waiting in Namibia.jpg",
+        "answer": 1,
+        "az": {
+          "text": "Etoşa yaxınlığında alatoranlıqda düşərgə kənarında dayanarkən 25 metr irəlidə erkək səhra aslanı kolların arasından çıxıb sənə baxır...",
+          "options": [
+            ["Arxamı çevirib avtomobilə doğru qaçıram", "Aslan saatda 80 km sürətlə qaça bilir; qaçmaq onun ov instinktini işə salır."],
+            ["Göz təmasını saxlayaraq, qollarımı qaldırıb yavaşca geri çəkilirəm", "Özünü iri göstərmək və arxanı çevirmədən sakitcə geri addımlamaq aslanı dayandırır."],
+            ["Yerdən daş götürüb aslana tərəf atıram", "Bu hərəkət aslanı təxribata çəkir və dərhal hücuma keçir."]
+          ]
+        },
+        "en": {
+          "text": "Standing near camp at dusk outside Etosha, a male desert lion steps out of the scrub 25 meters away and stares at you...",
+          "options": [
+            ["I turn around and sprint toward the vehicle", "Lions can sprint up to 80 km/h; running triggers their chase instinct."],
+            ["I maintain eye contact, raise my arms, and back away slowly", "Looking larger and retreating calmly without turning your back stops the lion from charging."],
+            ["I pick up a rock and throw it at the lion", "This provokes the lion into an immediate charge."]
+          ]
+        }
+      },
+      {
+        "file": "Black mamba (Dendroaspis polylepis).jpg",
+        "answer": 0,
+        "az": {
+          "text": "Kalahari qayalıqlarında cığırla gedərkən iki metr qarşında başını yerdən qaldırıb qara ağzını açan qara mamba görürsən...",
+          "options": [
+            ["Olduğum yerdə donub qalıram, ilan sakitləşəndə yavaşca geri çəkilirəm", "Qara mamba qaçış yolu tapdıqda insana hücum etmir və sürətlə uzaqlaşır."],
+            ["Əlimdəki çubuqla ilanı kənara vurmağa çalışıram", "Qara mamba ildırım sürəti ilə irəli atılıb bir neçə dəfə sancır."],
+            ["İlanın yanından sürətlə qaçıb keçirəm", "Qəfil hərəkət ilanı qorxudur və ayağından sancmasına səbəb olur."]
+          ]
+        },
+        "en": {
+          "text": "Walking a rocky trail in the Kalahari, you see a black mamba two meters ahead raising its head and gaping its black mouth...",
+          "options": [
+            ["I freeze completely still, then back away slowly once it lowers", "Black mambas avoid confrontation when given an escape route and slither away quickly."],
+            ["I try to sweep the snake aside with a walking stick", "The mamba lunges at lightning speed and strikes multiple times."],
+            ["I dash past the snake quickly", "Sudden movement startles the snake into striking your leg."]
+          ]
+        }
+      },
+      {
+        "file": "Sossusvlei 2006.jpg",
+        "answer": 2,
+        "az": {
+          "text": "Sossusvlei qum təpələrində günorta istisində (+42°C) avtomobilin quma batıb qalır və telefon şəbəkəsi yoxdur...",
+          "options": [
+            ["Suyu götürüb ən yaxın yaşayış məntəqəsinə piyada yola düşürəm", "Qızmar səhra istisində piyada yerimək bir neçə saat içində ölümcül susuzlaşmaya səbəb olur."],
+            ["Mühərriki tam qazla işlədib təkərləri qumda fırladıram", "Təkərlər daha dərinə batır və yanacaq tez tükənir."],
+            ["Avtomobilin kölgəsində qalıram, təkərlərin havasını bir az azaldıb altına xalça qoyuram", "Avtomobil səhrada ən yaxşı sığınacaqdır və təkər təzyiqini azaltmaq qumdan çıxmağın əsas yoludur."]
+          ]
+        },
+        "en": {
+          "text": "In the midday heat (+42°C) of the Sossusvlei dunes, your vehicle gets stuck in deep sand with no cell signal...",
+          "options": [
+            ["I grab my water and walk toward the nearest town", "Walking in extreme desert heat leads to fatal dehydration within hours."],
+            ["I floor the gas pedal to spin the wheels out", "Spinning digs the tires deeper and wastes fuel."],
+            ["I stay in the vehicle's shade, slightly deflate the tires, and place floor mats under them", "Your vehicle is your primary shelter, and lowering tire pressure restores traction in sand."]
+          ]
+        }
+      }
+    ]
+  },
+  "arrival": {
+    "airport": "Hosea Kutako Beynəlxalq Aeroportu (WDH)",
+    "az": [
+      [
+        "0–25 dəq",
+        "Sərhəd və gömrük nəzarəti",
+        [
+          "Pasport nəzarətindən keçin və giriş möhüründəki tarixi dəqiq yoxlayın",
+          "10 000 NAD-dan artıq nağd pul və ya dron avadanlığı varsa (xüsusi icazə tələb olunur) bəyan edin"
+        ]
+      ],
+      [
+        "25–45 dəq",
+        "SİM kart və valyuta",
+        [
+          "Terminal zalında MTC operatorundan turist SİM kartı və internet paketi alın (şəhərdən kənarda ən yaxşı əhatə MTC-dədir)",
+          "Bankomatdan Namibiya dolları (NAD) çıxarın (Cənubi Afrika randı da 1:1 nisbətində qəbul olunur)"
+        ]
+      ],
+      [
+        "45–80 dəq",
+        "Şəhər mərkəzinə (Vindhuk)",
+        [
+          "Hava limanı şəhərdən 45 km kənardadır; əvvəlcədən sifariş edilmiş rəsmi transfer və ya LEFA taksi tətbiqindən istifadə edin",
+          "Avtomobil kirayələyirsinizsə, çınqıl yollar üçün 4x4 SUV seçin və soltərəfli hərəkətə diqqət edin"
+        ]
+      ],
+      [
+        "İlk gün",
+        "Qızıl qaydalar",
+        [
+          "Təcili polis: 10111 | Təcili tibbi yardım (E-Med Rescue): 081 924 / 211 111",
+          "Yalnız qablaşdırılmış su için və həmişə avtomobildə əlavə 5 litr içməli su saxlayın",
+          "Alatoranlıqda və gecə şəhərlərarası yollarda avtomobil sürməyin (yola iri heyvanlar çıxa bilər)"
+        ]
+      ]
+    ],
+    "en": [
+      [
+        "0–25 min",
+        "Border and customs control",
+        [
+          "Clear passport control and double-check the validity dates on your entry stamp",
+          "Declare cash over 10,000 NAD or drones (which require prior aviation permits)"
+        ]
+      ],
+      [
+        "25–45 min",
+        "SIM card and currency",
+        [
+          "Get an MTC tourist SIM and data bundle in the arrivals hall (MTC has the best rural coverage)",
+          "Withdraw Namibian dollars (NAD) from an ATM (South African Rand is also accepted 1:1)"
+        ]
+      ],
+      [
+        "45–80 min",
+        "To the city center (Windhoek)",
+        [
+          "The airport is 45 km outside Windhoek; use a pre-booked shuttle or the LEFA ride-hailing app",
+          "If renting a car, choose a 4x4 SUV for gravel roads and remember traffic drives on the left"
+        ]
+      ],
+      [
+        "Day one",
+        "Golden rules",
+        [
+          "Police emergency: 10111 | Medical rescue (E-Med): 081 924 / 211 111",
+          "Drink bottled water and always keep at least 5 liters of extra water in your vehicle",
+          "Avoid driving on rural highways at dusk or night due to wildlife crossings"
+        ]
+      ]
+    ]
+  }
+}
