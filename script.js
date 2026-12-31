@@ -38,11 +38,118 @@ let activeAudio = null;
 let openIndex = null;
 let loadId = 0;
 
-function renderCountries() {
-  $("countries").innerHTML = shared.countries.map(c =>
-    `<button type="button" data-country="${esc(c.id)}" class="${c.id === countryId ? "active" : ""}">
-      <img src="${esc(c.flagUrl)}" alt="">${esc(c[lang].name)}</button>`).join("");
+let globalIndex = [];
+
+async function buildGlobalIndex() {
+  if (globalIndex.length) return;
+  const list = [];
+  for (const c of shared.countries) {
+    try {
+      const cData = await loadJson(`data/${c.id}.json`);
+      (cData.species || []).forEach(sp => {
+        list.push({
+          ...sp,
+          countryId: c.id,
+          countryName: c,
+          flagUrl: c.flagUrl
+        });
+      });
+    } catch (_) {}
+  }
+  globalIndex = list;
 }
+
+function renderCountries() {
+  const current = shared.countries.find(c => c.id === countryId) || shared.countries[0];
+  const t = data.ui[lang];
+
+  const groupedHtml = Object.entries(shared.continents || {}).map(([contKey, contObj]) => {
+    const items = shared.countries.filter(c => c.continent === contKey);
+    if (!items.length) return "";
+    const btns = items.map(c => `
+      <button type="button" data-country="${esc(c.id)}" class="dropdown-item ${c.id === countryId ? "active" : ""}">
+        <img src="${esc(c.flagUrl)}" alt="">${esc(c[lang].name)}
+      </button>`).join("");
+    return `<div class="continent-block"><div class="continent-label">${esc(contObj[lang])}</div>${btns}</div>`;
+  }).join("");
+
+  $("countries").innerHTML = `
+    <div class="nav-controls">
+      <div class="dropdown-wrap">
+        <button type="button" id="countryMenuBtn" class="country-trigger">
+          <img src="${esc(current.flagUrl)}" alt="">
+          <span>${esc(current[lang].name)}</span> ▾
+        </button>
+        <div id="countryMenuPanel" class="dropdown-panel" hidden>
+          ${groupedHtml}
+        </div>
+      </div>
+
+      <div class="global-search-wrap">
+        <input type="search" id="globalSearchInput" class="search-input global-input" placeholder="${esc(t.globalSearch)}" autocomplete="off">
+        <div id="globalSearchDropdown" class="global-results" hidden></div>
+      </div>
+    </div>
+  `;
+
+  buildGlobalIndex();
+
+  const trigger = $("countryMenuBtn");
+  const panel = $("countryMenuPanel");
+  trigger.addEventListener("click", (e) => {
+    e.stopPropagation();
+    panel.hidden = !panel.hidden;
+  });
+
+  const gInput = $("globalSearchInput");
+  const gResults = $("globalSearchDropdown");
+
+  gInput.addEventListener("input", () => {
+    const q = gInput.value.trim().toLowerCase();
+    if (q.length < 2) {
+      gResults.hidden = true;
+      return;
+    }
+    const hits = globalIndex.filter(sp =>
+      `${sp.az.name} ${sp.en.name} ${sp.latin}`.toLowerCase().includes(q)
+    ).slice(0, 8);
+
+    if (!hits.length) {
+      gResults.innerHTML = `<div class="global-empty">${esc(t.empty)}</div>`;
+    } else {
+      gResults.innerHTML = hits.map(sp => `
+        <button type="button" class="global-hit" data-goto-country="${esc(sp.countryId)}" data-goto-slug="${esc(slugify(sp.en.name))}">
+          <div>
+            <strong>${esc(sp[lang].name)}</strong>
+            <small><em>${esc(sp.latin)}</em></small>
+          </div>
+          <span class="hit-country"><img src="${esc(sp.flagUrl)}" alt="">${esc(sp.countryName[lang].name)}</span>
+        </button>`).join("");
+    }
+    gResults.hidden = false;
+  });
+
+  gResults.addEventListener("click", async (e) => {
+    const hit = e.target.closest("[data-goto-country]");
+    if (!hit) return;
+    gResults.hidden = true;
+    gInput.value = "";
+    const targetCountry = hit.dataset.gotoCountry;
+    const targetSlug = hit.dataset.gotoSlug;
+    if (targetCountry !== countryId) {
+      await loadCountry(targetCountry, false);
+    }
+    location.hash = `#${targetCountry}/atlas/${targetSlug}`;
+  });
+}
+
+document.addEventListener("click", (e) => {
+  const panel = $("countryMenuPanel");
+  if (panel && !panel.hidden && !e.target.closest(".dropdown-wrap")) panel.hidden = true;
+  const gRes = $("globalSearchDropdown");
+  if (gRes && !gRes.hidden && !e.target.closest(".global-search-wrap")) gRes.hidden = true;
+});
+
 
 function renderProfile() {
   const t = data.ui[lang];
