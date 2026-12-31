@@ -133,7 +133,7 @@
       "danger": "deadly",
       "regions": ["coast", "okinawa"],
       "latin": "Takifugu rubripes",
-      "file": "Takifugu rubripes.jpg",
+      "file": "Takifugu rubripes AQUAS.jpg",
       "credit": "Wikimedia Commons",
       "az": {
         "name": "Pələng fuqu balığı",
@@ -163,7 +163,7 @@
       "regions": ["honshu"],
       "latin": "Macaca fuscata",
       "audio": "Macaca fuscata.ogg",
-      "file": "Macaca fuscata, Jigokudani, Nagano.jpg",
+      "file": "Macaca fuscata meditation.jpg",
       "credit": "Wikimedia Commons",
       "az": {
         "name": "Yapon makakası (Qar meymunu)",
@@ -193,7 +193,7 @@
       "regions": ["hokkaido"],
       "latin": "Ursus arctos yesoensis",
       "nocturnal": true,
-      "file": "Ursus arctos yesoensis 20090802.jpg",
+      "file": "のぼりべつクマ牧場8.jpg",
       "credit": "Wikimedia Commons",
       "az": {
         "name": "Hokkaydo qonur ayısı (Higuma)",
@@ -222,7 +222,7 @@
       "danger": "harmless",
       "regions": ["honshu", "hokkaido"],
       "latin": "Prunus serrulata",
-      "file": "Sakura at Chidorigafuchi.jpg",
+      "file": "Prunus serrulata.jpg",
       "credit": "Wikimedia Commons",
       "az": {
         "name": "Yapon albalısı (Sakura)",
@@ -252,7 +252,7 @@
       "regions": ["honshu"],
       "latin": "Nyctereutes viverrinus",
       "nocturnal": true,
-      "file": "Nyctereutes procyonoides viverrinus 1.jpg",
+      "file": "Nyctereutes viverrinus viverrinus 715400432.jpg",
       "credit": "Wikimedia Commons",
       "az": {
         "name": "Yapon yenot iti (Tanuki)",
