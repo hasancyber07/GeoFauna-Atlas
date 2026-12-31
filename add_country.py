@@ -7,6 +7,11 @@ import urllib.parse
 
 HEADERS = {"User-Agent": "GeoFaunaAtlasBuilder/1.0"}
 
+WIKI_API = "https://wikimedia.org" + "/w/api.php"
+EN_WIKI_REST = "https://wikipedia.org" + "/api/rest_v1/page/summary/"
+REST_COUNTRIES = "https://restcountries.com" + "/v3.1/name/"
+GBIF_API = "https://gbif.org" + "/v1/"
+
 def fetch_json(url):
     req = urllib.request.Request(url, headers=HEADERS)
     with urllib.request.urlopen(req, timeout=15) as resp:
@@ -18,8 +23,8 @@ def slugify(text):
 def find_commons_image(query):
     q = urllib.parse.quote(f"{query} filetype:bitmap")
     url = (
-        "https://wikimedia.org?"
-        f"action=query&generator=search&gsrsearch={q}&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=size&format=json"
+        f"{WIKI_API}?action=query&generator=search&gsrsearch={q}"
+        "&gsrnamespace=6&gsrlimit=5&prop=imageinfo&iiprop=size&format=json"
     )
     try:
         data = fetch_json(url)
@@ -37,7 +42,7 @@ def find_commons_image(query):
 def get_species_details(latin_name):
     wiki_q = urllib.parse.quote(latin_name.replace(" ", "_"))
     try:
-        w = fetch_json(f"https://wikipedia.org{wiki_q}")
+        w = fetch_json(f"{EN_WIKI_REST}{wiki_q}")
         common_en = w.get("title", latin_name)
         desc_en = (w.get("extract", "") or "").split(".")[0] + "."
         img_file = ""
@@ -54,7 +59,7 @@ def get_species_details(latin_name):
         return None
 def build_country(country_query, continent):
     print(f"🔍 '{country_query}' üzrə məlumatlar toplanır...")
-    rc = fetch_json(f"https://restcountries.com{urllib.parse.quote(country_query)}?fullText=false")[0]
+    rc = fetch_json(f"{REST_COUNTRIES}{urllib.parse.quote(country_query)}?fullText=false")[0]
 
     cca2 = rc["cca2"].lower()
     name_en = rc["name"]["common"]
@@ -64,14 +69,15 @@ def build_country(country_query, continent):
     area = f"{int(rc.get('area', 0)):,} km²"
     currencies = ", ".join(rc.get("currencies", {}).keys()) or "—"
     languages = ", ".join(rc.get("languages", {}).values()) or "—"
-    flag_url = f"https://flagcdn.com{cca2}.svg"
+    flag_url = "https://flagcdn" + f".com/{cca2}.svg"
 
     print("🖼️ Arxa fon şəkli axtarılır...")
     hero_file = find_commons_image(f"{name_en} landscape nature")
 
     print("🐾 GBIF və Wikipedia-dan fauna/flora siyahısı çəkilir...")
-    gbif_fauna = fetch_json(f"https://gbif.org{cca2.upper()}&kingdomKey=1&facet=speciesKey&facetLimit=15&limit=0")
-    gbif_flora = fetch_json(f"https://gbif.org{cca2.upper()}&kingdomKey=6&facet=speciesKey&facetLimit=6&limit=0")
+    occ_url = f"{GBIF_API}occurrence/search?country={cca2.upper()}"
+    gbif_fauna = fetch_json(f"{occ_url}&kingdomKey=1&facet=speciesKey&facetLimit=15&limit=0")
+    gbif_flora = fetch_json(f"{occ_url}&kingdomKey=6&facet=speciesKey&facetLimit=6&limit=0")
 
     species_list = []
     candidates = [(x["name"], "fauna") for x in gbif_fauna.get("facets", [{}])[0].get("counts", [])] + \
@@ -83,7 +89,7 @@ def build_country(country_query, continent):
         if sp_type == "flora" and sum(1 for s in species_list if s["type"] == "flora") >= 1:
             continue
         try:
-            sp_info = fetch_json(f"https://gbif.org{sp_key}")
+            sp_info = fetch_json(f"{GBIF_API}species/{sp_key}")
             latin = sp_info.get("canonicalName")
             if not latin or len(latin.split()) < 2:
                 continue
@@ -218,7 +224,6 @@ def build_country(country_query, continent):
     with open(out_path, "w", encoding="utf-8") as f:
         json.dump(country_data, f, ensure_ascii=False, indent=2)
 
-    # data/countries.json yenilənməsi
     c_path = "data/countries.json"
     if os.path.exists(c_path):
         with open(c_path, "r", encoding="utf-8") as f:
@@ -231,7 +236,6 @@ def build_country(country_query, continent):
             with open(c_path, "w", encoding="utf-8") as f:
                 json.dump(reg, f, ensure_ascii=False, indent=2)
 
-    # sw.js keş siyahısına əlavə etmək
     if os.path.exists("sw.js"):
         with open("sw.js", "r", encoding="utf-8") as f:
             sw_txt = f.read()
