@@ -5,12 +5,24 @@ import re
 import urllib.request
 import urllib.parse
 
-HEADERS = {"User-Agent": "GeoFaunaAtlasBuilder/1.0"}
+HEADERS = {"User-Agent": "GeoFaunaAtlasBuilder/1.0 (https://pages.dev)"}
 
-WIKI_API = "https://wikimedia.org" + "/w/api.php"
-EN_WIKI_REST = "https://wikipedia.org" + "/api/rest_v1/page/summary/"
-REST_COUNTRIES = "https://restcountries.com" + "/v3.1/name/"
-GBIF_API = "https://gbif.org" + "/v1/"
+WIKI_API = "https://commons." + "wikimedia.org/w/api.php"
+EN_WIKI_REST = "https://en." + "wikipedia.org/api/rest_v1/page/summary/"
+GBIF_API = "https://api." + "gbif.org/v1/"
+
+COUNTRY_CODES = {
+    "japan": ("JP", "Japan", "Yaponiya", "Tokyo", "Tokio", "JPY", "Japanese"),
+    "kenya": ("KE", "Kenya", "Keniya", "Nairobi", "Nayrobi", "KES", "Swahili, English"),
+    "canada": ("CA", "Canada", "Kanada", "Ottawa", "Ottava", "CAD", "English, French"),
+    "india": ("IN", "India", "Hindistan", "New Delhi", "Yeni Dehli", "INR", "Hindi, English"),
+    "madagascar": ("MG", "Madagascar", "Madaqaskar", "Antananarivo", "Antananarivo", "MGA", "Malagasy, French"),
+    "south africa": ("ZA", "South Africa", "Cənubi Afrika", "Pretoria", "Pretoriya", "ZAR", "English, Zulu, Xhosa"),
+    "indonesia": ("ID", "Indonesia", "İndoneziya", "Jakarta", "Cakarta", "IDR", "Indonesian"),
+    "peru": ("PE", "Peru", "Peru", "Lima", "Lima", "PEN", "Spanish"),
+    "norway": ("NO", "Norway", "Norveç", "Oslo", "Oslo", "NOK", "Norwegian"),
+    "egypt": ("EG", "Egypt", "Misir", "Cairo", "Qahirə", "EGP", "Arabic")
+}
 
 def fetch_json(url):
     req = urllib.request.Request(url, headers=HEADERS)
@@ -58,24 +70,25 @@ def get_species_details(latin_name):
     except Exception:
         return None
 def build_country(country_query, continent):
-    print(f"🔍 '{country_query}' üzrə məlumatlar toplanır...")
-    rc = fetch_json(f"{REST_COUNTRIES}{urllib.parse.quote(country_query)}?fullText=false")[0]
+    key = country_query.strip().lower()
+    if key not in COUNTRY_CODES:
+        print(f"❌ '{country_query}' siyahıda yoxdur. Mövcud ölkələr: {', '.join(COUNTRY_CODES.keys())}")
+        return
 
-    cca2 = rc["cca2"].lower()
-    name_en = rc["name"]["common"]
+    cca2_up, name_en, name_az, cap_en, cap_az, currencies, languages = COUNTRY_CODES[key]
+    cca2 = cca2_up.lower()
     cid = slugify(name_en)
-    capital = (rc.get("capital") or ["—"])[0]
-    pop = f"{rc.get('population', 0):,}"
-    area = f"{int(rc.get('area', 0)):,} km²"
-    currencies = ", ".join(rc.get("currencies", {}).keys()) or "—"
-    languages = ", ".join(rc.get("languages", {}).values()) or "—"
-    flag_url = "https://flagcdn" + f".com/{cca2}.svg"
+    flag_url = "https://flagcdn." + f"com/{cca2}.svg"
+    print(f"🔍 '{name_az} ({name_en})' üzrə məlumatlar toplanır...")
+
+    w_country = fetch_json(f"{EN_WIKI_REST}{urllib.parse.quote(name_en)}")
+    intro_en = (w_country.get("extract", "") or f"Nature and biodiversity of {name_en}.").split(".")[0] + "."
 
     print("🖼️ Arxa fon şəkli axtarılır...")
     hero_file = find_commons_image(f"{name_en} landscape nature")
 
     print("🐾 GBIF və Wikipedia-dan fauna/flora siyahısı çəkilir...")
-    occ_url = f"{GBIF_API}occurrence/search?country={cca2.upper()}"
+    occ_url = f"{GBIF_API}occurrence/search?country={cca2_up}"
     gbif_fauna = fetch_json(f"{occ_url}&kingdomKey=1&facet=speciesKey&facetLimit=15&limit=0")
     gbif_flora = fetch_json(f"{occ_url}&kingdomKey=6&facet=speciesKey&facetLimit=6&limit=0")
 
@@ -109,7 +122,7 @@ def build_country(country_query, continent):
                     "text": desc_en,
                     "size": "Məlumat yenilənir",
                     "diet": "Təbii ekosistem qidası",
-                    "areas": name_en,
+                    "areas": name_az,
                     "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
                 },
                 "en": {
@@ -133,9 +146,9 @@ def build_country(country_query, continent):
     country_data = {
         "ui": {
             "az": {
-                "tabProfile": "Ölkə Profili", "tabAtlas": "Flora və Fauna", "title": name_en,
-                "flag": "Bayraq", "intro": f"{name_en} təbiəti və biomüxtəlifliyi.",
-                "cta": f"{name_en} Flora və Faunasını Kəşf Et →",
+                "tabProfile": "Ölkə Profili", "tabAtlas": "Flora və Fauna", "title": name_az,
+                "flag": "Bayraq", "intro": f"{name_az} təbiəti və biomüxtəlifliyi.",
+                "cta": f"{name_az} Flora və Faunasını Kəşf Et →",
                 "all": "Hamısı", "north": "Şimal bölgəsi", "south": "Cənub bölgəsi",
                 "fauna": "Fauna", "flora": "Flora", "harmless": "Zərərsiz",
                 "venomous": "Zəhərli", "deadly": "Çox təhlükəli", "latin": "Elmi adı",
@@ -145,7 +158,7 @@ def build_country(country_query, continent):
             },
             "en": {
                 "tabProfile": "Country Profile", "tabAtlas": "Flora and Fauna", "title": name_en,
-                "flag": "Flag", "intro": f"Nature and biodiversity of {name_en}.",
+                "flag": "Flag", "intro": intro_en,
                 "cta": f"Explore {name_en}'s Flora and Fauna →",
                 "all": "All", "north": "Northern Region", "south": "Southern Region",
                 "fauna": "Fauna", "flora": "Flora", "harmless": "Harmless",
@@ -158,16 +171,14 @@ def build_country(country_query, continent):
         "flagUrl": flag_url,
         "hero": {"file": hero_file, "credit": "Wikimedia Commons"},
         "stats": [
-            {"az": ["Paytaxt", capital], "en": ["Capital", capital]},
-            {"az": ["Əhali", pop], "en": ["Population", pop]},
-            {"az": ["Ərazi", area], "en": ["Area", area]},
+            {"az": ["Paytaxt", cap_az], "en": ["Capital", cap_en]},
             {"az": ["Valyuta", currencies], "en": ["Currency", currencies]},
             {"az": ["Rəsmi dil", languages], "en": ["Official language", languages]}
         ],
         "sections": [
             {
-                "az": ["Coğrafiya və təbiət", f"{name_en} özünəməxsus iqlim qurşaqları və zəngin ekosistemi ilə seçilir."],
-                "en": ["Geography and nature", f"{name_en} features distinct climate zones and diverse ecosystems."]
+                "az": ["Coğrafiya və təbiət", f"{name_az} özünəməxsus iqlim qurşaqları və zəngin ekosistemi ilə seçilir."],
+                "en": ["Geography and nature", intro_en]
             }
         ],
         "species": species_list,
@@ -194,26 +205,26 @@ def build_country(country_query, continent):
                     "file": hero_file,
                     "answer": 1,
                     "az": {
-                      "text": f"{name_en} təbiətində cığırdan kənara çıxırsan və hava qəfil pisləşir...",
-                      "options": [
-                        ["Tələsik naməlum istiqamətə qaçıram", "İstiqaməti tam itirirsən."],
-                        ["Olduğum yerdə qalıb əsas cığırı müəyyənləşdirirəm", "Doğru qərar! Təhlükəsiz şəkildə geri qayıdırsan."],
-                        ["Gecəni açıq sahədə keçirirəm", "Soyuq və külək təhlükə yaradır."]
-                      ]
+                        "text": f"{name_az} təbiətində cığırdan kənara çıxırsan və hava qəfil pisləşir...",
+                        "options": [
+                            ["Tələsik naməlum istiqamətə qaçıram", "İstiqaməti tam itirirsən."],
+                            ["Olduğum yerdə qalıb əsas cığırı müəyyənləşdirirəm", "Doğru qərar! Təhlükəsiz şəkildə geri qayıdırsan."],
+                            ["Gecəni açıq sahədə keçirirəm", "Soyuq və külək təhlükə yaradır."]
+                        ]
                     },
                     "en": {
-                      "text": f"You step off the trail in {name_en} as weather suddenly worsens...",
-                      "options": [
-                        ["Rush blindly in an unknown direction", "You lose orientation completely."],
-                        ["Stay put and locate the main trail marker", "Good choice! You safely find your way back."],
-                        ["Wait exposed in the open", "Wind and cold pose a serious risk."]
-                      ]
+                        "text": f"You step off the trail in {name_en} as weather suddenly worsens...",
+                        "options": [
+                            ["Rush blindly in an unknown direction", "You lose orientation completely."],
+                            ["Stay put and locate the main trail marker", "Good choice! You safely find your way back."],
+                            ["Wait exposed in the open", "Wind and cold pose a serious risk."]
+                        ]
                     }
                 }
             ]
         },
         "arrival": {
-            "airport": f"{capital} International Airport",
+            "airport": f"{cap_en} International Airport",
             "az": [["İlk gün", "Qızıl qaydalar", ["Yerli təcili yardım nömrələrini qeyd edin", "Milli parklarda yalnız icazəli cığırlarla hərəkət edin"]]],
             "en": [["Day one", "Golden rules", ["Save local emergency numbers", "Stay on marked trails inside national parks"]]]
         }
@@ -231,7 +242,7 @@ def build_country(country_query, continent):
         if not any(c["id"] == cid for c in reg["countries"]):
             reg["countries"].append({
                 "id": cid, "continent": continent, "flagUrl": flag_url,
-                "az": {"name": name_en}, "en": {"name": name_en}
+                "az": {"name": name_az}, "en": {"name": name_en}
             })
             with open(c_path, "w", encoding="utf-8") as f:
                 json.dump(reg, f, ensure_ascii=False, indent=2)
