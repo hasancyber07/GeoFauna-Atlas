@@ -5,11 +5,13 @@
       "tabAtlas": "Flora və Fauna",
       "title": "Yaponiya",
       "flag": "Bayraq",
-      "intro": "Yaponiya təbiəti və biomüxtəlifliyi.",
-      "cta": "Yaponiya Flora və Faunasını Kəşf Et →",
+      "intro": "Gündoğar ölkə: vulkanik dağlardan subarktik adalara uzanan unikal təbiət.",
+      "cta": "Yaponiyanın Flora və Faunasını Kəşf Et →",
       "all": "Hamısı",
-      "north": "Şimal bölgəsi",
-      "south": "Cənub bölgəsi",
+      "hokkaido": "Hokkaydo və şimal",
+      "honshu": "Honşu dağları",
+      "okinawa": "Okinava və cənub",
+      "coast": "Sakit okean sahili",
       "fauna": "Fauna",
       "flora": "Flora",
       "harmless": "Zərərsiz",
@@ -29,11 +31,13 @@
       "tabAtlas": "Flora and Fauna",
       "title": "Japan",
       "flag": "Flag",
-      "intro": "Japan is an island country in East Asia.",
+      "intro": "Land of the Rising Sun: unique nature from volcanic peaks to subtropical islands.",
       "cta": "Explore Japan's Flora and Fauna →",
       "all": "All",
-      "north": "Northern Region",
-      "south": "Southern Region",
+      "hokkaido": "Hokkaido & North",
+      "honshu": "Honshu Mountains",
+      "okinawa": "Okinawa & South",
+      "coast": "Pacific Coast",
       "fauna": "Fauna",
       "flora": "Flora",
       "harmless": "Harmless",
@@ -51,354 +55,404 @@
   },
   "flagUrl": "https://flagcdn.com/jp.svg",
   "hero": {
-    "file": "",
+    "file": "Mount Fuji from Yamanaka.jpg",
     "credit": "Wikimedia Commons"
   },
   "stats": [
-    {
-      "az": [
-        "Paytaxt",
-        "Tokio"
-      ],
-      "en": [
-        "Capital",
-        "Tokyo"
-      ]
-    },
-    {
-      "az": [
-        "Valyuta",
-        "JPY"
-      ],
-      "en": [
-        "Currency",
-        "JPY"
-      ]
-    },
-    {
-      "az": [
-        "Rəsmi dil",
-        "Japanese"
-      ],
-      "en": [
-        "Official language",
-        "Japanese"
-      ]
-    }
+    { "az": ["Paytaxt", "Tokio"], "en": ["Capital", "Tokyo"] },
+    { "az": ["Ən böyük şəhərlər", "Tokio, Yokohama və Osaka"], "en": ["Largest cities", "Tokyo, Yokohama and Osaka"] },
+    { "az": ["Əhali", "Təxminən 123,8 milyon"], "en": ["Population", "About 123.8 million"] },
+    { "az": ["Rəsmi dil", "Yapon dili"], "en": ["Official language", "Japanese"] },
+    { "az": ["Valyuta", "Yapon yeni (JPY)"], "en": ["Currency", "Japanese yen (JPY)"] },
+    { "az": ["Ərazi", "377 975 km² (14 125 ada)"], "en": ["Area", "377,975 km² (14,125 islands)"] }
   ],
   "sections": [
     {
       "az": [
-        "Coğrafiya və təbiət",
-        "Yaponiya özünəməxsus iqlim qurşaqları və zəngin ekosistemi ilə seçilir."
+        "Tarixi icmal",
+        "Yaponiya arxipelaqında ilk məskənlər Comon dövrünə (e.ə. 14 000-ci illər) gedib çıxır. Əsrlər boyu imperator sarayı və samuray şoqunluqları tərəfindən idarə olunan ölkə 1868-ci ildə Meyci islahatları ilə sürətli modernləşməyə başladı. Bu gün Yaponiya qədim ənənələri ilə yüksək texnologiyanı birləşdirən qlobal liderdir."
       ],
       "en": [
-        "Geography and nature",
-        "Japan is an island country in East Asia."
+        "Historical overview",
+        "Human settlement in the Japanese archipelago dates back to the Jōmon period (c. 14,000 BCE). Ruled for centuries by imperial courts and samurai shogunates, Japan rapidly modernized following the 1868 Meiji Restoration. Today it stands as a global leader blending ancient traditions with advanced technology."
+      ]
+    },
+    {
+      "az": [
+        "Coğrafiya və iqlim qurşaqları",
+        "Yaponiya Sakit okean Odlu Qövsü üzərində yerləşən dağlıq ada ölkəsidir; ərazisinin 70%-dən çoxu meşəlik dağlardan ibarətdir. Şimalda Hokkaydo subarktik qarlı qışı, mərkəzi Honşuda Fuci vulkanı (3776 m) və Yapon Alpları, cənubda Okinava isə subtropik mərcan rifləri ilə seçilir."
+      ],
+      "en": [
+        "Geography and climate zones",
+        "Japan is a mountainous island nation along the Pacific Ring of Fire, with over 70% of its land covered by forested peaks. Hokkaido in the north experiences subarctic snowy winters, central Honshu features Mount Fuji (3,776 m) and the Japanese Alps, and Okinawa in the south boasts subtropical coral reefs."
+      ]
+    },
+    {
+      "az": [
+        "Mədəniyyət və həyat tərzi",
+        "Təbiətə dərin hörmət (Şinto ənənələri), sakura çiçəklənməsi, çay mərasimləri və minimalist memarlıq Yapon mədəniyyətinin özəyidir. Dünyanın ən dəqiq Şinkansen sürət qatarları, təhlükəsiz küçələri və zəngin dəniz mətbəxi gündəlik həyatı unikal edir."
+      ],
+      "en": [
+        "Culture and lifestyle",
+        "Deep reverence for nature rooted in Shinto traditions, cherry blossom viewing, tea ceremonies, and minimalist design define Japanese culture. Punctual Shinkansen bullet trains, remarkably safe cities, and renowned seafood cuisine shape everyday life."
       ]
     }
   ],
   "species": [
     {
       "type": "fauna",
-      "danger": "harmless",
-      "regions": [
-        "north",
-        "south"
-      ],
-      "latin": "Hypsipetes amaurotis",
-      "file": "The_brown-eared_bulbul_after_playing_with_water.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "danger": "deadly",
+      "regions": ["honshu", "okinawa"],
+      "latin": "Vespa mandarinia",
+      "file": "Vespa mandarinia japonica.jpg",
       "credit": "Wikimedia Commons",
       "az": {
-        "name": "Brown-eared bulbul",
-        "text": "The brown-eared bulbul is a medium-sized bulbul native to eastern Asia.",
-        "size": "Məlumat yenilənir",
-        "diet": "Təbii ekosistem qidası",
-        "areas": "Yaponiya",
-        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
+        "name": "Asiya nəhəng eşşəkarısı (Suzumebaçi)",
+        "text": "Dünyanın ən iri və ən təhlükəli eşşəkarısı; zəhəri toxumaları parçalayır və güclü allergik şok yaradır.",
+        "size": "4,5–5,5 sm, qanad açıqlığı 7,5 sm",
+        "diet": "İri həşəratlar, bal arıları və ağac şirəsi",
+        "areas": "Honşu, Kyuşu və Şikoku meşəlikləri",
+        "safety": "Meşədə qara paltar geyinməyin və ətir vurmayın. Yuva gördükdə əl yelləmədən sakitcə uzaqlaşın."
       },
       "en": {
-        "name": "Brown-eared bulbul",
-        "text": "The brown-eared bulbul is a medium-sized bulbul native to eastern Asia.",
-        "size": "Data pending",
-        "diet": "Natural ecosystem diet",
-        "areas": "Japan",
-        "safety": "Observe wildlife from a safe distance and do not touch."
+        "name": "Asian giant hornet (Suzumebachi)",
+        "text": "The world's largest hornet; its potent venom destroys tissue and can trigger fatal anaphylaxis.",
+        "size": "4.5–5.5 cm, wingspan up to 7.5 cm",
+        "diet": "Large insects, honeybees, and tree sap",
+        "areas": "Woodlands of Honshu, Kyushu, and Shikoku",
+        "safety": "Avoid wearing black clothing or strong perfume in forests. If you spot a nest, back away quietly without waving."
       },
-      "heightOrLengthCm": 100,
+      "heightOrLengthCm": 5,
       "firstAid": {
-        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
-        "en": "In case of emergency, contact local emergency services."
+        "az": "Sancılan yeri təmiz su ilə yuyub zəhəri sıxıb çıxarmağa çalışın (ağızla sormayın). Soyuq kompres qoyun; başgicəllənmə və ya nəfəs darlığı olarsa dərhal 119-a zəng edin.",
+        "en": "Wash the sting with clean water and gently squeeze out venom (never suck by mouth). Apply a cold pack; call 119 immediately if dizziness or breathing trouble occurs."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "deadly",
+      "regions": ["coast", "okinawa"],
+      "latin": "Takifugu rubripes",
+      "file": "Takifugu rubripes.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Pələng fuqu balığı",
+        "text": "Daxili orqanlarında siyaniddən 1200 dəfə güclü tetrodotoksin zəhəri daşıyan məşhur dəniz balığı.",
+        "size": "40–70 sm, 3–6 kq",
+        "diet": "Xərçəngkimilər, molyuskalar və kiçik balıqlar",
+        "areas": "Yapon dənizi və Sakit okeanın sahil suları",
+        "safety": "Heç vaxt özünüz ovlayıb bişirməyin; yalnız xüsusi dövlət lisenziyası olan aşpazların hazırladığı restoranlarda yeyin."
+      },
+      "en": {
+        "name": "Tiger pufferfish (Fugu)",
+        "text": "An iconic marine fish whose organs contain tetrodotoxin, a poison 1,200 times deadlier than cyanide.",
+        "size": "40–70 cm, 3–6 kg",
+        "diet": "Crustaceans, mollusks, and small fish",
+        "areas": "Coastal waters of the Sea of Japan and Pacific Ocean",
+        "safety": "Never catch or prepare it yourself; consume only at licensed restaurants certified by Japanese authorities."
+      },
+      "heightOrLengthCm": 55,
+      "firstAid": {
+        "az": "Tetrodotoksinin antidotu yoxdur. Dodaqlarda keyimə və ya udqunma çətinliyi hiss edilən kimi dərhal 119-a zəng edin; xəstəxanada süni tənəffüs dəstəyi həyati vacibdir.",
+        "en": "There is no antidote for tetrodotoxin. Call 119 at the very first sign of lip numbness or swallowing difficulty; immediate hospital respiratory support saves lives."
       }
     },
     {
       "type": "fauna",
       "danger": "harmless",
-      "regions": [
-        "north",
-        "south"
-      ],
-      "latin": "Passer montanus",
-      "file": "Tree_Sparrow_August_2007_Osaka_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "regions": ["honshu"],
+      "latin": "Macaca fuscata",
+      "audio": "Macaca fuscata.ogg",
+      "file": "Macaca fuscata, Jigokudani, Nagano.jpg",
       "credit": "Wikimedia Commons",
       "az": {
-        "name": "Eurasian tree sparrow",
-        "text": "The tree sparrow is a passerine bird in the sparrow family with a rich chestnut crown and nape and a black patch on each pure white cheek.",
-        "size": "Məlumat yenilənir",
-        "diet": "Təbii ekosistem qidası",
-        "areas": "Yaponiya",
-        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
+        "name": "Yapon makakası (Qar meymunu)",
+        "text": "Qışda isti termal bulaqlarda (onsen) çimməsi ilə məşhur olan ən şimalda yaşayan primat.",
+        "size": "50–60 sm, 8–14 kq",
+        "diet": "Meyvələr, toxumlar, ağac qabığı və cücülər",
+        "areas": "Naqano (Ciqokudani) və Honşunun dağ meşələri",
+        "safety": "Gözlərinin içinə dik baxmayın (bunu təhdid sayır), yemləməyin və çantanızı açıq qoymayın."
       },
       "en": {
-        "name": "Eurasian tree sparrow",
-        "text": "The tree sparrow is a passerine bird in the sparrow family with a rich chestnut crown and nape and a black patch on each pure white cheek.",
-        "size": "Data pending",
-        "diet": "Natural ecosystem diet",
-        "areas": "Japan",
-        "safety": "Observe wildlife from a safe distance and do not touch."
+        "name": "Japanese macaque (Snow monkey)",
+        "text": "The northernmost-living non-human primate, famous for bathing in natural hot springs during winter.",
+        "size": "50–60 cm, 8–14 kg",
+        "diet": "Fruits, seeds, tree bark, and insects",
+        "areas": "Nagano (Jigokudani) and mountain forests of Honshu",
+        "safety": "Avoid direct eye contact (perceived as aggression), never feed them, and keep bags zipped."
       },
-      "heightOrLengthCm": 100,
+      "heightOrLengthCm": 57,
       "firstAid": {
-        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
-        "en": "In case of emergency, contact local emergency services."
+        "az": "Dişləmə və ya cırmaqlama halında yaranı sabunlu su ilə yaxşıca yuyun, dezinfeksiya edin və həkimə müraciət edin.",
+        "en": "If bitten or scratched, wash the wound thoroughly with soap and water, disinfect, and consult a doctor."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "deadly",
+      "regions": ["hokkaido"],
+      "latin": "Ursus arctos yesoensis",
+      "nocturnal": true,
+      "file": "Ursus arctos yesoensis 20090802.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Hokkaydo qonur ayısı (Higuma)",
+        "text": "Yaponiyanın ən iri quruda yaşayan yırtıcısı; Hokkaydo adasının meşə və dağlarında yaşayır.",
+        "size": "190–230 sm, 150–400 kq",
+        "diet": "Qızılbalıq, giləmeyvələr, palıd qozası və maral",
+        "areas": "Şiretoko yarımadası və Hokkaydonun dağ meşələri",
+        "safety": "Meşədə ayı zınqırovu (bear bell) gəzdirin, yemək qalıqlarını açıqda qoymayın və balalı ayıya yaxınlaşmayın."
+      },
+      "en": {
+        "name": "Ussuri brown bear (Higuma)",
+        "text": "Japan's largest land predator, inhabiting the forests and mountains of Hokkaido.",
+        "size": "190–230 cm, 150–400 kg",
+        "diet": "Salmon, berries, acorns, and deer",
+        "areas": "Shiretoko Peninsula and mountain forests of Hokkaido",
+        "safety": "Carry a bear bell while hiking, never leave food scraps outdoors, and keep far from cubs."
+      },
+      "heightOrLengthCm": 210,
+      "firstAid": {
+        "az": "Hücum zamanı üzüqoylu uzanıb əllərinizlə boynunuzu və başınızı qoruyun. Təhlükə keçdikdən sonra dərhal 119-a zəng edin.",
+        "en": "If attacked, lie face down and protect your neck and head with your hands. Call 119 once the bear leaves."
+      }
+    },
+    {
+      "type": "flora",
+      "danger": "harmless",
+      "regions": ["honshu", "hokkaido"],
+      "latin": "Prunus serrulata",
+      "file": "Sakura at Chidorigafuchi.jpg",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Yapon albalısı (Sakura)",
+        "text": "Yazın gəlişini və həyatın keçiciliyini simvolizə edən Yaponiyanın milli çiçəkli ağacı.",
+        "size": "8–12 m hündürlük",
+        "diet": "Fotosintez; mülayim rütubətli torpaqdan minerallar",
+        "areas": "Honşu, Kyuşu və Hokkaydo parkları və dağ yamacları",
+        "safety": "İnsanlar üçün tam təhlükəsizdir; parklarda budaqlarını qırmaq və ağaca dırmaşmaq qadağandır."
+      },
+      "en": {
+        "name": "Japanese cherry blossom (Sakura)",
+        "text": "Japan's iconic flowering tree symbolizing spring renewal and the fleeting beauty of life.",
+        "size": "8–12 m tall",
+        "diet": "Photosynthesis; nutrients from temperate moist soil",
+        "areas": "Parks and mountain slopes across Honshu, Kyushu, and Hokkaido",
+        "safety": "Completely harmless to humans; breaking branches or climbing trees in parks is prohibited."
+      },
+      "heightOrLengthCm": 1000,
+      "firstAid": {
+        "az": "Zəhərli deyil; yaz aylarında çiçək tozcuqlarına qarşı mövsümi allergiyanız varsa maska taxın.",
+        "en": "Non-toxic; wear a mask during spring bloom if you suffer from seasonal pollen allergies."
       }
     },
     {
       "type": "fauna",
       "danger": "harmless",
-      "regions": [
-        "north",
-        "south"
-      ],
-      "latin": "Corvus macrorhynchos",
-      "file": "3840px-Jungle_crow_(Close-up_of_the_head_area),_Tennōji_Park,_Osaka_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "regions": ["honshu"],
+      "latin": "Nyctereutes viverrinus",
+      "nocturnal": true,
+      "file": "Nyctereutes procyonoides viverrinus 1.jpg",
       "credit": "Wikimedia Commons",
       "az": {
-        "name": "Large-billed crow",
-        "text": "The large-billed crow, formerly referred to widely as the jungle crow, is a widespread Asian species of crow.",
-        "size": "Məlumat yenilənir",
-        "diet": "Təbii ekosistem qidası",
-        "areas": "Yaponiya",
-        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
+        "name": "Yapon yenot iti (Tanuki)",
+        "text": "Yapon folklorunun məşhur qəhrəmanı olan gecə həyatı sürən meşə məməlisi.",
+        "size": "50–65 sm, 4–6 kq",
+        "diet": "Meyvələr, qurbağalar, həşəratlar və xərçəngkimilər",
+        "areas": "Honşu, Şikoku və Kyuşu meşəlikləri və şəhərətrafı bağlar",
+        "safety": "Utancaq və zərərsizdir; yemləməyin və gecə avtomobil sürərkən yola çıxa biləcəyinə diqqət edin."
       },
       "en": {
-        "name": "Large-billed crow",
-        "text": "The large-billed crow, formerly referred to widely as the jungle crow, is a widespread Asian species of crow.",
-        "size": "Data pending",
-        "diet": "Natural ecosystem diet",
-        "areas": "Japan",
-        "safety": "Observe wildlife from a safe distance and do not touch."
+        "name": "Japanese raccoon dog (Tanuki)",
+        "text": "A nocturnal forest canid celebrated throughout Japanese folklore.",
+        "size": "50–65 cm, 4–6 kg",
+        "diet": "Fruits, frogs, insects, and crustaceans",
+        "areas": "Woodlands and suburban hills of Honshu, Shikoku, and Kyushu",
+        "safety": "Shy and harmless; do not feed them and drive cautiously on rural roads at night."
       },
-      "heightOrLengthCm": 100,
+      "heightOrLengthCm": 55,
       "firstAid": {
-        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
-        "en": "In case of emergency, contact local emergency services."
-      }
-    },
-    {
-      "type": "fauna",
-      "danger": "harmless",
-      "regions": [
-        "north",
-        "south"
-      ],
-      "latin": "Anas platyrhynchos",
-      "file": "Anas_platyrhynchos_male_female_quadrat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
-      "credit": "Wikimedia Commons",
-      "az": {
-        "name": "Mallard",
-        "text": "The mallard or wild duck is a dabbling duck that breeds throughout temperate and subtropical North America, Eurasia, and North Africa.",
-        "size": "Məlumat yenilənir",
-        "diet": "Təbii ekosistem qidası",
-        "areas": "Yaponiya",
-        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
-      },
-      "en": {
-        "name": "Mallard",
-        "text": "The mallard or wild duck is a dabbling duck that breeds throughout temperate and subtropical North America, Eurasia, and North Africa.",
-        "size": "Data pending",
-        "diet": "Natural ecosystem diet",
-        "areas": "Japan",
-        "safety": "Observe wildlife from a safe distance and do not touch."
-      },
-      "heightOrLengthCm": 100,
-      "firstAid": {
-        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
-        "en": "In case of emergency, contact local emergency services."
-      }
-    },
-    {
-      "type": "fauna",
-      "danger": "harmless",
-      "regions": [
-        "north",
-        "south"
-      ],
-      "latin": "Streptopelia orientalis",
-      "file": "3840px-2026-08-27_Streptopelia_orientalis_in_Chitose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "credit": "Wikimedia Commons",
-      "az": {
-        "name": "Oriental turtle dove",
-        "text": "The Oriental turtle dove or rufous turtle dove is a member of the bird family Columbidae.",
-        "size": "Məlumat yenilənir",
-        "diet": "Təbii ekosistem qidası",
-        "areas": "Yaponiya",
-        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
-      },
-      "en": {
-        "name": "Oriental turtle dove",
-        "text": "The Oriental turtle dove or rufous turtle dove is a member of the bird family Columbidae.",
-        "size": "Data pending",
-        "diet": "Natural ecosystem diet",
-        "areas": "Japan",
-        "safety": "Observe wildlife from a safe distance and do not touch."
-      },
-      "heightOrLengthCm": 100,
-      "firstAid": {
-        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
-        "en": "In case of emergency, contact local emergency services."
-      }
-    },
-    {
-      "type": "fauna",
-      "danger": "harmless",
-      "regions": [
-        "north",
-        "south"
-      ],
-      "latin": "Corvus corone",
-      "file": "3840px-Carrion_crow_2022_04_05_05_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
-      "credit": "Wikimedia Commons",
-      "az": {
-        "name": "Carrion crow",
-        "text": "The carrion crow is a passerine bird of the family Corvidae, native to western Europe and the eastern Palearctic.",
-        "size": "Məlumat yenilənir",
-        "diet": "Təbii ekosistem qidası",
-        "areas": "Yaponiya",
-        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
-      },
-      "en": {
-        "name": "Carrion crow",
-        "text": "The carrion crow is a passerine bird of the family Corvidae, native to western Europe and the eastern Palearctic.",
-        "size": "Data pending",
-        "diet": "Natural ecosystem diet",
-        "areas": "Japan",
-        "safety": "Observe wildlife from a safe distance and do not touch."
-      },
-      "heightOrLengthCm": 100,
-      "firstAid": {
-        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
-        "en": "In case of emergency, contact local emergency services."
+        "az": "Təhlükə yaratmır; təsadüfi dişləmə olarsa, yaranı sabunlu su ilə yuyub həkimə müraciət edin.",
+        "en": "Poses no danger; in the rare event of a bite, wash with soap and water and consult a physician."
       }
     }
   ],
-  "regions": [
-    "north",
-    "south"
-  ],
+  "regions": ["hokkaido", "honshu", "okinawa", "coast"],
   "sim": {
     "ui": {
       "az": {
         "title": "Sağqalma Simulyatoru",
-        "intro": "Təbiətdə kritik qərar anı. 12 saniyən var.",
+        "intro": "Yaponiya təbiətində üç kritik an. Hər qərar üçün 12 saniyən var.",
         "start": "Simulyasiyaya başla",
         "hp": "Can",
         "pulse": "Nəbz",
         "time": "Vaxt",
-        "frozen": "Vaxt bitdi!",
+        "frozen": "Qorxudan donub qalırsan. Vaxt bitir və yaralanırsan.",
         "next": "Davam et",
         "finish": "Nəticəni gör",
         "again": "Yenidən cəhd et",
-        "dead": "Məğlub oldun",
+        "dead": "Təbiətə məğlub oldun",
         "soundOn": "Səsi aç",
         "soundOff": "Səsi bağla",
         "ranks": [
-          "Təcrübəsiz",
-          "Ehtiyatlı Səyyah",
-          "Peşəkar Bələdçi"
+          "Şibuya Keçidindən Uzaqlaşmasan Yaxşıdır",
+          "Diqqətli Səyyah",
+          "Əsl Yaponiya Bələdçisi"
         ]
       },
       "en": {
         "title": "Survival Simulator",
-        "intro": "Critical decision in the wild. You have 12 seconds.",
+        "intro": "Three critical moments in Japan's nature. You have 12 seconds for each decision.",
         "start": "Start simulation",
         "hp": "Health",
         "pulse": "Pulse",
         "time": "Time",
-        "frozen": "Time ran out!",
+        "frozen": "You freeze in fear. Time runs out and you get hurt.",
         "next": "Continue",
         "finish": "See result",
         "again": "Try again",
-        "dead": "Defeated",
+        "dead": "Nature has beaten you",
         "soundOn": "Sound on",
         "soundOff": "Sound off",
         "ranks": [
-          "Beginner",
+          "Better Stay at Shibuya Crossing",
           "Cautious Traveler",
-          "Expert Guide"
+          "True Japan Guide"
         ]
       }
     },
     "scenes": [
       {
-        "file": "",
+        "file": "Vespa mandarinia japonica.jpg",
         "answer": 1,
         "az": {
-          "text": "Yaponiya təbiətində cığırdan kənara çıxırsan və hava qəfil pisləşir...",
+          "text": "Honşu dağ meşəsində gəzərkən başının ətrafında barmaq boyda Asiya nəhəng eşşəkarısı fırlanır və çənəsini şaqqıldadır...",
           "options": [
-            [
-              "Tələsik naməlum istiqamətə qaçıram",
-              "İstiqaməti tam itirirsən."
-            ],
-            [
-              "Olduğum yerdə qalıb əsas cığırı müəyyənləşdirirəm",
-              "Doğru qərar! Təhlükəsiz şəkildə geri qayıdırsan."
-            ],
-            [
-              "Gecəni açıq sahədə keçirirəm",
-              "Soyuq və külək təhlükə yaradır."
-            ]
+            ["Əlimlə və ya papağımla vurub onu qovuram", "Bu, həyəcan feromonu buraxır və bütün yuva sənə hücum edir."],
+            ["Başımı aşağı əyib səs çıxarmadan yavaşca geri çəkilirəm", "Qəfil hərəkət etmədikdə eşşəkarısı təhlükə görmür və uçub gedir."],
+            ["Qışqıraraq meşənin içinə doğru qaçıram", "Eşşəkarısı saatda 40 km sürətlə uçur və qaçan hədəfi təqib edir."]
           ]
         },
         "en": {
-          "text": "You step off the trail in Japan as weather suddenly worsens...",
+          "text": "Hiking a mountain trail in Honshu, a thumb-sized Asian giant hornet hovers near your head clicking its mandibles...",
           "options": [
-            [
-              "Rush blindly in an unknown direction",
-              "You lose orientation completely."
-            ],
-            [
-              "Stay put and locate the main trail marker",
-              "Good choice! You safely find your way back."
-            ],
-            [
-              "Wait exposed in the open",
-              "Wind and cold pose a serious risk."
-            ]
+            ["I swat at it with my hand or hat", "Swatting triggers an alarm pheromone that summons the entire colony to attack."],
+            ["I lower my head and back away slowly without sudden moves", "Without rapid motion, the hornet loses interest and flies away."],
+            ["I scream and sprint through the forest", "Giant hornets fly up to 40 km/h and chase fast-moving targets."]
+          ]
+        }
+      },
+      {
+        "file": "Ursus arctos yesoensis 20090802.jpg",
+        "answer": 0,
+        "az": {
+          "text": "Hokkaydoda Şiretoko meşə cığırında 40 metr irəlidə nəhəng qonur ayı (Higuma) səni görüb dayanır...",
+          "options": [
+            ["Sakit səslə danışaraq, gözümü ayırmadan yavaşca geri çəkilirəm", "Ayı sənin insan olduğunu anlayır və təhlükə hiss etmədiyi üçün uzaqlaşır."],
+            ["Arxamı çevirib var gücümlə qaçıram", "Qaçmaq ayının ov instinktini oyadır və sənə asanlıqla çatır."],
+            ["Çantamdakı yeməyi ayıya tərəf atıram", "Yemək atmaq ayını daha da yaxınlaşmağa həvəsləndirir."]
+          ]
+        },
+        "en": {
+          "text": "On a forest trail in Shiretoko, Hokkaido, a massive brown bear (Higuma) spots you 40 meters ahead and freezes...",
+          "options": [
+            ["I speak calmly and back away slowly while keeping it in sight", "The bear recognizes you are human and retreats peacefully when unprovoked."],
+            ["I turn around and run as fast as possible", "Running triggers the bear's predatory chase instinct."],
+            ["I toss food from my backpack toward the bear", "Throwing food encourages the bear to approach closer."]
+          ]
+        }
+      },
+      {
+        "file": "Mount Fuji from Yamanaka.jpg",
+        "answer": 2,
+        "az": {
+          "text": "Kyotoda qədim məbədi ziyarət edərkən qəfil güclü yeraltı təkanlar (zəlzələ) başlayır...",
+          "options": [
+            ["Tələsik qapıya doğru qaçıb küçəyə atılıram", "Çölə qaçarkən dam örtükləri və şüşə qırıntıları üzərinə düşə bilər."],
+            ["Liftə minib ən aşağı mərtəbəyə enirəm", "Zəlzələ zamanı liftlər avtomatik dayanır və içəridə qala bilərsən."],
+            ["Möhkəm masanın altına girib başımı qoruyuram, təkanlar bitəndə açıq sahəyə çıxıram", "Yaponiyanın 'Çök, Qorun, Tutun' qaydası ən təhlükəsiz davranışdır."]
+          ]
+        },
+        "en": {
+          "text": "While visiting a historic temple building in Kyoto, strong earthquake tremors suddenly begin...",
+          "options": [
+            ["I rush outside toward the street immediately", "Falling roof tiles and shattered glass make doorways and streets hazardous during shaking."],
+            ["I take the elevator down to the ground floor", "Elevators automatically lock during earthquakes, trapping passengers inside."],
+            ["I drop under a sturdy table, cover my head, and evacuate to an open area after shaking stops", "Japan's 'Drop, Cover, and Hold On' protocol provides maximum protection."]
           ]
         }
       }
     ]
   },
   "arrival": {
-    "airport": "Tokyo International Airport",
+    "airport": "Tokio Narita (NRT) / Haneda (HND) Beynəlxalq Aeroportları",
     "az": [
+      [
+        "0–25 dəq",
+        "Sərhəd və gömrük nəzarəti",
+        [
+          "Visit Japan Web vasitəsilə əvvəlcədən doldurulmuş QR kodları göstərib pasport və gömrük nəzarətindən keçin",
+          "Ət məhsulları, təzə meyvə və bəzi tərkibli dərmanların ölkəyə gətirilməsi qəti qadağandır"
+        ]
+      ],
+      [
+        "25–45 dəq",
+        "İnternet (Pocket Wi-Fi / eSIM) və nəqliyyat kartı",
+        [
+          "Terminal zalında turist eSIM və ya Pocket Wi-Fi aktivləşdirin (Naviqasiya üçün Google Maps və Japan Travel tətbiqləri vacibdir)",
+          "Metro və qatarlar üçün Suica / Pasmo kartı alın (iPhone istifadəçiləri Apple Wallet-ə birbaşa rəqəmsal Suica əlavə edə bilər)"
+        ]
+      ],
+      [
+        "45–80 dəq",
+        "Şəhər mərkəzinə (Tokio)",
+        [
+          "Narita aeroportundan Narita Express (N'EX) və ya Keisei Skyliner sürət qatarı ilə 40–60 dəqiqəyə mərkəzə çatın",
+          "Haneda aeroportundan Tokyo Monorail və ya Keikyu xətti ilə 20 dəqiqəyə şəhərə gedin (taksi çox bahadır)"
+        ]
+      ],
       [
         "İlk gün",
         "Qızıl qaydalar",
         [
-          "Yerli təcili yardım nömrələrini qeyd edin",
-          "Milli parklarda yalnız icazəli cığırlarla hərəkət edin"
+          "Təcili tibbi yardım və yanğınsöndürmə: 119 | Polis: 110",
+          "Yaponiya əsasən nağdsız olsa da, kiçik kafelər və məbədlər üçün üzərinizdə həmişə nağd Yapon yeni (JPY) saxlayın",
+          "Telefonunuza zəlzələ xəbərdarlığı üçün 'NERV' və ya 'Safety tips' tətbiqini yükləyin"
         ]
       ]
     ],
     "en": [
       [
+        "0–25 min",
+        "Border and customs control",
+        [
+          "Present your pre-registered Visit Japan Web QR codes at immigration and customs",
+          "Importing meat products, fresh fruit, and certain restricted medications is strictly prohibited"
+        ]
+      ],
+      [
+        "25–45 min",
+        "Connectivity (eSIM / Pocket Wi-Fi) & IC card",
+        [
+          "Activate a tourist eSIM or pick up a Pocket Wi-Fi in the arrivals hall",
+          "Get a Suica or Pasmo IC card for trains and subways (iPhone users can add a digital Suica directly to Apple Wallet)"
+        ]
+      ],
+      [
+        "45–80 min",
+        "To central Tokyo",
+        [
+          "From Narita, take the Narita Express (N'EX) or Keisei Skyliner (40–60 min to central Tokyo)",
+          "From Haneda, take the Tokyo Monorail or Keikyu Line (20 min; taxis are very expensive)"
+        ]
+      ],
+      [
         "Day one",
         "Golden rules",
         [
-          "Save local emergency numbers",
-          "Stay on marked trails inside national parks"
+          "Ambulance & Fire: 119 | Police: 110",
+          "Carry some Japanese yen (JPY) cash for small eateries, temples, and rural ticket machines",
+          "Install the 'Safety tips' or 'NERV' app for real-time earthquake and weather alerts"
         ]
       ]
     ]

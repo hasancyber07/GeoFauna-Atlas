@@ -1,4 +1,4 @@
-const CACHE_NAME = "geofauna-v42";
+const CACHE_NAME = "geofauna-v43";
 const CORE_ASSETS = [
   "/",
   "/index.html",
