@@ -30,41 +30,82 @@
     }
   },
   "continents": {
-    "oceania": { "az": "Avstraliya və Okeaniya", "en": "Australia & Oceania" },
-    "eurasia": { "az": "Avrasiya", "en": "Eurasia" },
-    "south_america": { "az": "Cənubi Amerika", "en": "South America" },
-    "africa": { "az": "Afrika", "en": "Africa" },
-    "north_america": { "az": "Şimali Amerika", "en": "North America" }
+    "oceania": {
+      "az": "Avstraliya və Okeaniya",
+      "en": "Australia & Oceania"
+    },
+    "eurasia": {
+      "az": "Avrasiya",
+      "en": "Eurasia"
+    },
+    "south_america": {
+      "az": "Cənubi Amerika",
+      "en": "South America"
+    },
+    "africa": {
+      "az": "Afrika",
+      "en": "Africa"
+    },
+    "north_america": {
+      "az": "Şimali Amerika",
+      "en": "North America"
+    }
   },
   "countries": [
     {
       "id": "australia",
       "continent": "oceania",
       "flagUrl": "https://flagcdn.com/au.svg",
-      "az": { "name": "Avstraliya" },
-      "en": { "name": "Australia" }
+      "az": {
+        "name": "Avstraliya"
+      },
+      "en": {
+        "name": "Australia"
+      }
     },
     {
       "id": "azerbaijan",
       "continent": "eurasia",
       "flagUrl": "https://flagcdn.com/az.svg",
-      "az": { "name": "Azərbaycan" },
-      "en": { "name": "Azerbaijan" }
+      "az": {
+        "name": "Azərbaycan"
+      },
+      "en": {
+        "name": "Azerbaijan"
+      }
     },
     {
       "id": "brazil",
       "continent": "south_america",
       "flagUrl": "https://flagcdn.com/br.svg",
-      "az": { "name": "Braziliya" },
-      "en": { "name": "Brazil" }
+      "az": {
+        "name": "Braziliya"
+      },
+      "en": {
+        "name": "Brazil"
+      }
     },
     {
       "id": "namibia",
       "continent": "africa",
       "flagUrl": "https://flagcdn.com/na.svg",
-      "az": { "name": "Namibiya" },
-      "en": { "name": "Namibia" }
+      "az": {
+        "name": "Namibiya"
+      },
+      "en": {
+        "name": "Namibia"
+      }
+    },
+    {
+      "id": "japan",
+      "continent": "eurasia",
+      "flagUrl": "https://flagcdn.com/jp.svg",
+      "az": {
+        "name": "Yaponiya"
+      },
+      "en": {
+        "name": "Japan"
+      }
     }
-
   ]
 }

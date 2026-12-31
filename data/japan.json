@@ -1,0 +1,406 @@
+{
+  "ui": {
+    "az": {
+      "tabProfile": "Ölkə Profili",
+      "tabAtlas": "Flora və Fauna",
+      "title": "Yaponiya",
+      "flag": "Bayraq",
+      "intro": "Yaponiya təbiəti və biomüxtəlifliyi.",
+      "cta": "Yaponiya Flora və Faunasını Kəşf Et →",
+      "all": "Hamısı",
+      "north": "Şimal bölgəsi",
+      "south": "Cənub bölgəsi",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Zərərsiz",
+      "venomous": "Zəhərli",
+      "deadly": "Çox təhlükəli",
+      "latin": "Elmi adı",
+      "size": "Ölçüsü/çəkisi",
+      "diet": "Qidalanması",
+      "areas": "Yaşadığı ərazilər",
+      "safety": "Təhlükəsizlik tövsiyəsi",
+      "photo": "Foto",
+      "empty": "Bu bölgə üzrə məlumat yoxdur.",
+      "close": "Bağla"
+    },
+    "en": {
+      "tabProfile": "Country Profile",
+      "tabAtlas": "Flora and Fauna",
+      "title": "Japan",
+      "flag": "Flag",
+      "intro": "Japan is an island country in East Asia.",
+      "cta": "Explore Japan's Flora and Fauna →",
+      "all": "All",
+      "north": "Northern Region",
+      "south": "Southern Region",
+      "fauna": "Fauna",
+      "flora": "Flora",
+      "harmless": "Harmless",
+      "venomous": "Venomous",
+      "deadly": "Very dangerous",
+      "latin": "Scientific name",
+      "size": "Size/weight",
+      "diet": "Diet",
+      "areas": "Where it lives",
+      "safety": "Safety advice",
+      "photo": "Photo",
+      "empty": "No entries for this region.",
+      "close": "Close"
+    }
+  },
+  "flagUrl": "https://flagcdn.com/jp.svg",
+  "hero": {
+    "file": "",
+    "credit": "Wikimedia Commons"
+  },
+  "stats": [
+    {
+      "az": [
+        "Paytaxt",
+        "Tokio"
+      ],
+      "en": [
+        "Capital",
+        "Tokyo"
+      ]
+    },
+    {
+      "az": [
+        "Valyuta",
+        "JPY"
+      ],
+      "en": [
+        "Currency",
+        "JPY"
+      ]
+    },
+    {
+      "az": [
+        "Rəsmi dil",
+        "Japanese"
+      ],
+      "en": [
+        "Official language",
+        "Japanese"
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "az": [
+        "Coğrafiya və təbiət",
+        "Yaponiya özünəməxsus iqlim qurşaqları və zəngin ekosistemi ilə seçilir."
+      ],
+      "en": [
+        "Geography and nature",
+        "Japan is an island country in East Asia."
+      ]
+    }
+  ],
+  "species": [
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": [
+        "north",
+        "south"
+      ],
+      "latin": "Hypsipetes amaurotis",
+      "file": "The_brown-eared_bulbul_after_playing_with_water.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Brown-eared bulbul",
+        "text": "The brown-eared bulbul is a medium-sized bulbul native to eastern Asia.",
+        "size": "Məlumat yenilənir",
+        "diet": "Təbii ekosistem qidası",
+        "areas": "Yaponiya",
+        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
+      },
+      "en": {
+        "name": "Brown-eared bulbul",
+        "text": "The brown-eared bulbul is a medium-sized bulbul native to eastern Asia.",
+        "size": "Data pending",
+        "diet": "Natural ecosystem diet",
+        "areas": "Japan",
+        "safety": "Observe wildlife from a safe distance and do not touch."
+      },
+      "heightOrLengthCm": 100,
+      "firstAid": {
+        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
+        "en": "In case of emergency, contact local emergency services."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": [
+        "north",
+        "south"
+      ],
+      "latin": "Passer montanus",
+      "file": "Tree_Sparrow_August_2007_Osaka_Japan.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Eurasian tree sparrow",
+        "text": "The tree sparrow is a passerine bird in the sparrow family with a rich chestnut crown and nape and a black patch on each pure white cheek.",
+        "size": "Məlumat yenilənir",
+        "diet": "Təbii ekosistem qidası",
+        "areas": "Yaponiya",
+        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
+      },
+      "en": {
+        "name": "Eurasian tree sparrow",
+        "text": "The tree sparrow is a passerine bird in the sparrow family with a rich chestnut crown and nape and a black patch on each pure white cheek.",
+        "size": "Data pending",
+        "diet": "Natural ecosystem diet",
+        "areas": "Japan",
+        "safety": "Observe wildlife from a safe distance and do not touch."
+      },
+      "heightOrLengthCm": 100,
+      "firstAid": {
+        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
+        "en": "In case of emergency, contact local emergency services."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": [
+        "north",
+        "south"
+      ],
+      "latin": "Corvus macrorhynchos",
+      "file": "3840px-Jungle_crow_(Close-up_of_the_head_area),_Tennōji_Park,_Osaka_II.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Large-billed crow",
+        "text": "The large-billed crow, formerly referred to widely as the jungle crow, is a widespread Asian species of crow.",
+        "size": "Məlumat yenilənir",
+        "diet": "Təbii ekosistem qidası",
+        "areas": "Yaponiya",
+        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
+      },
+      "en": {
+        "name": "Large-billed crow",
+        "text": "The large-billed crow, formerly referred to widely as the jungle crow, is a widespread Asian species of crow.",
+        "size": "Data pending",
+        "diet": "Natural ecosystem diet",
+        "areas": "Japan",
+        "safety": "Observe wildlife from a safe distance and do not touch."
+      },
+      "heightOrLengthCm": 100,
+      "firstAid": {
+        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
+        "en": "In case of emergency, contact local emergency services."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": [
+        "north",
+        "south"
+      ],
+      "latin": "Anas platyrhynchos",
+      "file": "Anas_platyrhynchos_male_female_quadrat.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Mallard",
+        "text": "The mallard or wild duck is a dabbling duck that breeds throughout temperate and subtropical North America, Eurasia, and North Africa.",
+        "size": "Məlumat yenilənir",
+        "diet": "Təbii ekosistem qidası",
+        "areas": "Yaponiya",
+        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
+      },
+      "en": {
+        "name": "Mallard",
+        "text": "The mallard or wild duck is a dabbling duck that breeds throughout temperate and subtropical North America, Eurasia, and North Africa.",
+        "size": "Data pending",
+        "diet": "Natural ecosystem diet",
+        "areas": "Japan",
+        "safety": "Observe wildlife from a safe distance and do not touch."
+      },
+      "heightOrLengthCm": 100,
+      "firstAid": {
+        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
+        "en": "In case of emergency, contact local emergency services."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": [
+        "north",
+        "south"
+      ],
+      "latin": "Streptopelia orientalis",
+      "file": "3840px-2026-08-27_Streptopelia_orientalis_in_Chitose.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Oriental turtle dove",
+        "text": "The Oriental turtle dove or rufous turtle dove is a member of the bird family Columbidae.",
+        "size": "Məlumat yenilənir",
+        "diet": "Təbii ekosistem qidası",
+        "areas": "Yaponiya",
+        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
+      },
+      "en": {
+        "name": "Oriental turtle dove",
+        "text": "The Oriental turtle dove or rufous turtle dove is a member of the bird family Columbidae.",
+        "size": "Data pending",
+        "diet": "Natural ecosystem diet",
+        "areas": "Japan",
+        "safety": "Observe wildlife from a safe distance and do not touch."
+      },
+      "heightOrLengthCm": 100,
+      "firstAid": {
+        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
+        "en": "In case of emergency, contact local emergency services."
+      }
+    },
+    {
+      "type": "fauna",
+      "danger": "harmless",
+      "regions": [
+        "north",
+        "south"
+      ],
+      "latin": "Corvus corone",
+      "file": "3840px-Carrion_crow_2022_04_05_05_02.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "credit": "Wikimedia Commons",
+      "az": {
+        "name": "Carrion crow",
+        "text": "The carrion crow is a passerine bird of the family Corvidae, native to western Europe and the eastern Palearctic.",
+        "size": "Məlumat yenilənir",
+        "diet": "Təbii ekosistem qidası",
+        "areas": "Yaponiya",
+        "safety": "Vəhşi təbiətə məsafədən baxın və toxunmayın."
+      },
+      "en": {
+        "name": "Carrion crow",
+        "text": "The carrion crow is a passerine bird of the family Corvidae, native to western Europe and the eastern Palearctic.",
+        "size": "Data pending",
+        "diet": "Natural ecosystem diet",
+        "areas": "Japan",
+        "safety": "Observe wildlife from a safe distance and do not touch."
+      },
+      "heightOrLengthCm": 100,
+      "firstAid": {
+        "az": "Təhlükəli halda yerli təcili yardım xidmətinə müraciət edin.",
+        "en": "In case of emergency, contact local emergency services."
+      }
+    }
+  ],
+  "regions": [
+    "north",
+    "south"
+  ],
+  "sim": {
+    "ui": {
+      "az": {
+        "title": "Sağqalma Simulyatoru",
+        "intro": "Təbiətdə kritik qərar anı. 12 saniyən var.",
+        "start": "Simulyasiyaya başla",
+        "hp": "Can",
+        "pulse": "Nəbz",
+        "time": "Vaxt",
+        "frozen": "Vaxt bitdi!",
+        "next": "Davam et",
+        "finish": "Nəticəni gör",
+        "again": "Yenidən cəhd et",
+        "dead": "Məğlub oldun",
+        "soundOn": "Səsi aç",
+        "soundOff": "Səsi bağla",
+        "ranks": [
+          "Təcrübəsiz",
+          "Ehtiyatlı Səyyah",
+          "Peşəkar Bələdçi"
+        ]
+      },
+      "en": {
+        "title": "Survival Simulator",
+        "intro": "Critical decision in the wild. You have 12 seconds.",
+        "start": "Start simulation",
+        "hp": "Health",
+        "pulse": "Pulse",
+        "time": "Time",
+        "frozen": "Time ran out!",
+        "next": "Continue",
+        "finish": "See result",
+        "again": "Try again",
+        "dead": "Defeated",
+        "soundOn": "Sound on",
+        "soundOff": "Sound off",
+        "ranks": [
+          "Beginner",
+          "Cautious Traveler",
+          "Expert Guide"
+        ]
+      }
+    },
+    "scenes": [
+      {
+        "file": "",
+        "answer": 1,
+        "az": {
+          "text": "Yaponiya təbiətində cığırdan kənara çıxırsan və hava qəfil pisləşir...",
+          "options": [
+            [
+              "Tələsik naməlum istiqamətə qaçıram",
+              "İstiqaməti tam itirirsən."
+            ],
+            [
+              "Olduğum yerdə qalıb əsas cığırı müəyyənləşdirirəm",
+              "Doğru qərar! Təhlükəsiz şəkildə geri qayıdırsan."
+            ],
+            [
+              "Gecəni açıq sahədə keçirirəm",
+              "Soyuq və külək təhlükə yaradır."
+            ]
+          ]
+        },
+        "en": {
+          "text": "You step off the trail in Japan as weather suddenly worsens...",
+          "options": [
+            [
+              "Rush blindly in an unknown direction",
+              "You lose orientation completely."
+            ],
+            [
+              "Stay put and locate the main trail marker",
+              "Good choice! You safely find your way back."
+            ],
+            [
+              "Wait exposed in the open",
+              "Wind and cold pose a serious risk."
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "arrival": {
+    "airport": "Tokyo International Airport",
+    "az": [
+      [
+        "İlk gün",
+        "Qızıl qaydalar",
+        [
+          "Yerli təcili yardım nömrələrini qeyd edin",
+          "Milli parklarda yalnız icazəli cığırlarla hərəkət edin"
+        ]
+      ]
+    ],
+    "en": [
+      [
+        "Day one",
+        "Golden rules",
+        [
+          "Save local emergency numbers",
+          "Stay on marked trails inside national parks"
+        ]
+      ]
+    ]
+  }
+}
